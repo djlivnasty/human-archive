@@ -1,0 +1,33 @@
+# secrets
+.env
+
+# corpus artifacts (regenerable from data/raw + scripts)
+data/raw/
+data/interim/
+data/packs/
+data/topics/
+data/cache/
+web/data/packs/
+web/data/topics/
+web/data/results/
+web/data/manifests/
+
+# keep the curated swap map tracked
+!data/counterfactual_entities.json
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# node / next
+node_modules/
+.next/
+out/
+
+# os / editors
+.DS_Store
+.idea/
+.vscode/
+backups/

@@ -1,0 +1,28 @@
+{
+  "shelf": "doxography",
+  "effort": "low",
+  "answer": "Taking Pseudo-Plutarch here to be the *Placita* ([PER-TLG0094-003-ENG2]), I find these clear conflicts with Diogenes Laertius.\n\n1. **Shape of the earth — Anaximander**\n- Diogenes: “that the earth, which is of spherical shape, lies in the midst, occupying the place of a centre” [PER-TLG0004-001-ENG2:2.1.1].\n- Pseudo-Plutarch: “Anaximander, that it resembles a smooth stony pillar” [PER-TLG0094-003-ENG2:3.10].\n- **Likely a real source conflict**, not a mere scribal slip; the two doxographical entries are flatly incompatible. Confidence: high that the texts conflict; medium as to the historical Anaximander.\n\n2. **Source of the moon’s light — Anaximander**\n- Diogenes: “that the moon, shining with borrowed light, derives its illumination from the sun” [PER-TLG0004-001-ENG2:2.1.1].\n- Pseudo-Plutarch: “Anaximander thinks that she gives light to herself, but it is very slender and faint” [PER-TLG0094-003-ENG2:2.28].\n- **Likely a real source conflict** between doxographical traditions. Confidence: high.\n\n3. **Whether the stars pass under the earth — Anaximenes**\n- Diogenes: “He held that the stars move round the earth but do not go under it” [PER-TLG0004-001-ENG2:2.2.3].\n- Pseudo-Plutarch: “Anaximenes, that they are turned under and about the earth” [PER-TLG0094-003-ENG2:2.16].\n- **Likely a real source conflict**; the statements directly contradict each other. Confidence: high.\n\n4. **Material composition of the soul — Epicurus**\n- Diogenes: “the soul is a corporeal thing, composed of fine particles ... most nearly resembling wind with an admixture of heat ... there is the third part which exceeds the other two in the fineness of its particles” [PER-TLG0004-001-ENG2:10.1.63].\n- Pseudo-Plutarch: “Epicurus, that it is constituted of four qualities, of a fiery quality, of an aerial quality, a pneumatical, and of a fourth quality which hath no name, but it contains the virtue of the sense” [PER-TLG0094-003-ENG2:4.2].\n- **Probably a real doxographical conflict or divergent interpretation**, not a simple copyist error: the one account gives three components, the other four “qualities.” Confidence: medium.",
+  "citations": [
+    "PER-TLG0004-001-ENG2:2.1.1",
+    "PER-TLG0094-003-ENG2:3.10",
+    "PER-TLG0004-001-ENG2:2.1.1",
+    "PER-TLG0094-003-ENG2:2.28",
+    "PER-TLG0004-001-ENG2:2.2.3",
+    "PER-TLG0094-003-ENG2:2.16",
+    "PER-TLG0004-001-ENG2:10.1.63",
+    "PER-TLG0094-003-ENG2:4.2"
+  ],
+  "invalid_citations": [],
+  "usage": {
+    "prompt_tokens": 3044896,
+    "completion_tokens": 14751,
+    "total_tokens": 3059647,
+    "prompt_tokens_details": {
+      "cached_tokens": 3044864
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 14150
+    }
+  },
+  "cached_tokens": 3044864
+}

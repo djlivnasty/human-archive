@@ -1,0 +1,62 @@
+{
+  "query_id": "DE-01",
+  "pack": "3500k",
+  "rag_sections": 413,
+  "stage_a_retrieval": {
+    "answer": "I cannot make that comparison from the material here. The Greek side is present: Andocides' accuser urges the jurors to punish him, saying that in ridding themselves of him \"you are cleansing the city, you are solemnly purifying it from pollution, you are dispatching a foul scapegoat, you are getting rid of a reprobate; for this man is all of them in one\" [PER-TLG0540-006-ENG2:53]. That is a rhetorical use of a purificatory expulsion: one man is treated as a concentration of pollution whose removal restores the community.\n\nOn the Assyrian side, the archive contains royal inscriptions, queries and letters, and treaties such as [ORA-SAA-12-P336728:tr.r.5] and [ORA-SAA-02-P336039:tr.iii.19], but none of these passages describes the substitute-king procedure. The closest material is a query about whether the king will be \"troubled and angry\" [ORA-SAA-04-P238979:tr.12], and that is merely an omen query, not an account of a substitute king. Because the archive does not support the Assyrian half of the question, I cannot responsibly set out structural resemblances or differences; doing so would be guessing rather than analyzing the sources. If you can supply a text on the Assyrian procedure, I can compare its structure with the Greek passage above.",
+    "citations": [
+      "PER-TLG0540-006-ENG2:53",
+      "ORA-SAA-12-P336728:tr.r.5",
+      "ORA-SAA-02-P336039:tr.iii.19",
+      "ORA-SAA-04-P238979:tr.12"
+    ],
+    "latency_s": 6.0,
+    "usage": {
+      "prompt_tokens": 94557,
+      "completion_tokens": 550,
+      "total_tokens": 95107,
+      "prompt_tokens_details": {
+        "cached_tokens": 94464
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 247
+      }
+    },
+    "declined": true
+  },
+  "escalated": true,
+  "stage_b_native": {
+    "answer": "**Resemblances**\n\n- Both make one person the surrogate bearer of a collective peril. In the Assyrian letters the “substitute king” sits on the throne and spends the night in the king’s palace, “on account of whom the eclipse took place” [ORA-SAA-10-P334434:tr.5]. In the Attic speech, the orator tells the jury that in punishing Andocides they are “cleansing the city,” “solemnly purifying it from pollution,” and “dispatching a foul scapegoat” [PER-TLG0540-006-ENG2:53].\n- Both are tied to ritual timing and purity. The Assyrian scholar reports waiting for a solar eclipse and says that if the gods are seen together on the 15th day, “he may go to his fate on the 16th” [ORA-SAA-10-P334235:tr.10]; another letter raises the timing of the ritual *Bīt salā' mê* in connection with a substitute king [ORA-SAA-10-P313464:tr.7]. The Greek passage likewise frames the act as purification from pollution [PER-TLG0540-006-ENG2:53].\n- Both are public, collective acts that mark a boundary between danger/pollution and safety/purity. The Assyrian substitute’s tenure is a matter of royal decision: the king asks “How many days should he sit (on the throne)?” with an option to “complete the 100 days” [ORA-SAA-10-P334235:tr.7], [ORA-SAA-10-P334235:tr.r.4]. The Greek orator presents the removal of one man as the city’s purification [PER-TLG0540-006-ENG2:53].\n\n**Differences**\n\n- **Enthronement versus expulsion.** The Assyrian figure is installed at the centre of power: he “sat on the throne in Nineveh,” entered Akkad, and “sat upon the throne” [ORA-SAA-10-P334434:tr.5]. The Greek “scapegoat” is the man to be driven out or “got rid of”: the orator speaks of “punishing Andocides,” “ridding yourselves of him,” and “getting rid of a reprobate” [PER-TLG0540-006-ENG2:53].\n- **Protection of the ruler versus purification of the city.** The Assyrian procedure is calibrated to the eclipse and the king’s safety [ORA-SAA-10-P334235:tr.10], [ORA-SAA-10-P334434:tr.5]. The Greek speech makes the defendant the pollution that must leave for the city’s sake [PER-TLG0540-006-ENG2:53].\n- **Documentary ritual versus forensic rhetoric.** The Assyrian evidence is in scholars’ letters to the king [ORA-SAA-10-P334235:tr.7], [ORA-SAA-10-P313464:tr.7]. The Greek evidence is an orator’s invective in a trial, where “scapegoat” is applied to Andocides as a rhetorical characterisation [PER-TLG0540-006-ENG2:53].",
+    "citations": [
+      "ORA-SAA-10-P334434:tr.5",
+      "PER-TLG0540-006-ENG2:53",
+      "ORA-SAA-10-P334235:tr.10",
+      "ORA-SAA-10-P313464:tr.7",
+      "PER-TLG0540-006-ENG2:53",
+      "ORA-SAA-10-P334235:tr.7",
+      "ORA-SAA-10-P334235:tr.r.4",
+      "PER-TLG0540-006-ENG2:53",
+      "ORA-SAA-10-P334434:tr.5",
+      "PER-TLG0540-006-ENG2:53",
+      "ORA-SAA-10-P334235:tr.10",
+      "ORA-SAA-10-P334434:tr.5",
+      "PER-TLG0540-006-ENG2:53",
+      "ORA-SAA-10-P334235:tr.7",
+      "ORA-SAA-10-P313464:tr.7",
+      "PER-TLG0540-006-ENG2:53"
+    ],
+    "latency_s": 156.3,
+    "usage": {
+      "prompt_tokens": 3091650,
+      "completion_tokens": 5392,
+      "total_tokens": 3097042,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4706
+      }
+    },
+    "declined": false
+  }
+}

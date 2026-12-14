@@ -1,0 +1,39 @@
+{
+  "id": "H-ATTR-PHERC1667-COL16",
+  "title": "VC-PHERC1667:col.16: a parallel in Plato",
+  "claim": "The argument of VC-PHERC1667:col.16 has a substantive parallel in Plato.",
+  "query": "Which author is the closest parallel to VC-PHERC1667:col.16?",
+  "status": "unresolved",
+  "badge": "red",
+  "confidence": {
+    "min": 0.0525,
+    "mean": 0.0977
+  },
+  "citations": [
+    {
+      "citation": "VC-PHERC1667:col.16",
+      "resolved": true,
+      "badge": "red",
+      "support": 0.0525,
+      "passage": "col. 16 transcription: lost margin γέ-] γονε̣ν, δ̣ι̣[ὰ τὴν φρό]νη- ς̣ι̣ν̣ ἐ̣γ̣γίζους̣ι̣ τῆς ςυντελείας. ἀ[π]ὸ̣ τού- 5 των δὲ μεταβα̣ί- ν̣ουςα ἐπὶ τὸ μι̣κ̣ρ̣όν, τὰ μὲν καθ’ αὑτὴν ἐν ἡμῖν ςυντετέλε- κεν πάντα οὐ δ̣υ̣να- 10 μένη ς̣υμπληρῶ\\ι\\- ςαι τὴν φύς̣ιν, πα- ρέδωκε δὲ ὑπὸ πρα- note: 12 ὑπὸ πρα||[γμάτων or ὑπὸ πρά||[ξεως translation: « ... happened, by means of wisdom they approach completion. Moving from these things to the small [detail?], it [a τέχνη?] has accomplished within us all that pertains to it, even though it cannot fully complete [our?] nature, and it provided ... »"
+    },
+    {
+      "citation": "PER-TLG0059-035-ENG2:987",
+      "resolved": true,
+      "badge": "red",
+      "support": 0.054,
+      "passage": "Ath. for it was an ancient custom that nurtured those who first remarked these things owing to the fairness of the summer season which Egypt and Syria amply possess, so that they constantly beheld the whole mass, one may say, of stars revealed to their sight, since they had got then, continually without obstruction of clouds and rains in the sky; whence they have emerged in every direction and in ours likewise, after having been examined for thousands of years, nay, for an infinite time. And therefore we should not hesitate to include them in the scope of our laws; for to have divine things lacking honor, while other things are honored, is clearly a sign of witlessness; and as to their having got no names, the cause of it should be stated as we have done. For indeed they have received titles of gods: thus, that Lucifer, or Hesperus (which is the same), should almost belong to Aphrodite, is reasonable, and quite befitting a Syrian lawgiver ; and that that which follows the same course as the sun and this together should almost belong to Hermes. Let us also note three motions of bodies travelling to the right with the moon and the sun. One must be mentioned, the eighth, which we may especially address as the world-order, and which travels in opposition to the whole company of the others, not impelling them, as might appear to mankind in the scant knowledge that they have of these matters. But we are bound to state, and do state, so much as adequate knowledge tells us. For real wisdom shows herself in some such way as this to him who has got even a little share of right and divine meditation. And now there remain three stars, of which one is distinguished from the others by its slowness, and some speak of it under the title of Saturn; the next after it in slowness is to be cited as Jupiter; and the next after this, as Mars, which has the ruddiest hue of all. Nothing in all this is hard to understand when someone expresses it; but it is through learning, as we declare, that one must believe it. But there is one point which every Greek should bear in mind—that of all Greeks we have a situation which is about the most favorable to human excellence. The praiseworthy thing in it that we have to mention is that it may be taken as midway between a wintry and a summery climate; and our climate, being inferior in its summer to that in the region over there, as we said, has been so much later in imparting the cognizance of these cosmic deities. And let us note that whatever Greeks acquire from foreigners is finally turned by them into something nobler;"
+    },
+    {
+      "citation": "PER-TLG0059-035-ENG2:973",
+      "resolved": true,
+      "badge": "red",
+      "support": 0.1867,
+      "passage": "Cl. True to our agreement, good sir, we have come all three—you and I and Megillus here—to consider in what terms we ought to describe that part of understanding which we say produces, when it so intends, the most excellent disposition of the human being for wisdom which is possible for man. For we claim that we have described all the other matters connected with law-giving; but the most important thing for us to discover and state—what it is that mortal man should learn in order to be wise—this we have neither stated nor discovered. Let us, however, now try to make good this defect: else we shall practically leave incomplete the quest on which we all set out, with the purpose of making our subject clear from beginning to end. Ath. My dear Cleinias, you are quite right, yet I think you are about to hear a strange statement; and, in a sense, one that is not so strange either. For many on becoming acquainted with life have the same account to give—that the human race will not be blessed or happy. So follow me now and apprehend if you conceive me, as well as them, to be giving a proper account of this matter. I say it is impossible for men to be blessed and happy, except a few; that is, so long as we are living: I limit it to that. But one may rightly hope to attain after death all the things for whose sake one may strive both in life to live as nobly as one can and in death to find a noble end. What I say is no subtle doctrine, but a thing that all of us, Greeks and foreigners alike, in some way perceive—that from the beginning existence is difficult for every live creature: first, partaking of the state of things conceived, then again, being born, and further, being reared and educated—all these processes involve a vast amount of toil, we all agree."
+    }
+  ],
+  "unresolved": [],
+  "metrics": {},
+  "provenance": "attribution-generated hypothesis (dense, english-only); ranking score 0.5839; citations audited by subq-snap-1.3",
+  "pack": "3500k"
+}

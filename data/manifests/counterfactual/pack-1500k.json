@@ -1,0 +1,32 @@
+{
+  "pack": "1500k",
+  "file": "data/packs/counterfactual/pack-1500k.jsonl",
+  "target_tokens": 1500000,
+  "sections": 13683,
+  "tokens_proxy": 1502167,
+  "tokenizer": "max(o200k_base, cl100k_base) x 1.05",
+  "headroom": 1.05,
+  "sources": {
+    "greek_wit": 623,
+    "oracc_eng": 6706,
+    "perseus_eng": 6336,
+    "vesuvius": 18
+  },
+  "source_tokens": {
+    "greek_wit": 213023,
+    "oracc_eng": 255782,
+    "perseus_eng": 1026962,
+    "vesuvius": 6400
+  },
+  "licenses": [
+    "CC BY-SA 3.0 (SAAo editions)",
+    "CC BY-SA 4.0",
+    "arXiv 2606.29085v1 (see DATA_LICENSES.md)",
+    "per text (see DATA_LICENSES.md)"
+  ],
+  "sha256": "25b04dcf061c4cc743d768d46e6f6523e0fed03ff4176622ec4214e32926a4da",
+  "counterfactual": true,
+  "swap_map": "data/counterfactual_entities.json",
+  "swap_map_sha256": "391e9ceb2fbda8b085e75ad461438a281c520e107e457358fc20945cd486bb38",
+  "token_delta_vs_base": 0.0016
+}

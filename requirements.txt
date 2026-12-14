@@ -1,0 +1,3 @@
+# Optional but recommended: tokenizer proxies for corpus packing.
+# The pipeline falls back to a conservative character heuristic without it.
+tiktoken>=0.7

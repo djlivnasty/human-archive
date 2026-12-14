@@ -1,0 +1,23 @@
+# PHerc. Paris 4 (Scroll 1) -- draft transcription excerpts
+# Source: https://scrollprize.org/grandprize (Vesuvius Challenge, CC BY-NC 4.0)
+# 2023 Grand Prize. Greek is the papyrologists' preliminary transcription;
+# the English in quotes is the summary published with it.
+# Scholarly context: likely Philodemus, Epicurean, on pleasure and music;
+# Xenophantus is named in col. -8.
+# NOT yet part of the corpus: staged for the next rebuild.
+
+col. -8
+transcription: ...]ι̣μ̣εν τοὺϲ̣ [πα]ρ̣[ὰ Ξ]ε- νοφάντωι το̣ιούτου[ϲ, ὃ καὶ ὑπ’ ἄ̣λλων δοκεῖ 5 γείνεϲθαι, παραπλη- ϲίωϲ δ̣’ ο̣ὐδὲ παρ̣’ ἑτέρωι ἴδι̣ον το̣ῦ δ̣οκοῦ̣ντοϲ̣ εἶναι καὶ παρὰ πλε̣ί- οϲ̣ι̣ν̣ ἥδιο̣ν, ἀλλ’ ὡ̣ϲ̣ καὶ 10 ἐ̣π̣ὶ τῶν βρω̣μ̣άτ̣ων ο̣ὐ̣κ ἤδ̣η τὰ ϲπάνια πάντωϲ̣ καὶ ἡδ̣ίω τῶν δ̣αψιλῶν̣ ε̣ἶναι̣ 14 νομίζ̣ο̣με̣ν· οὐ γ̣ὰρ̣
+translation: « ... as too in the case of food, we do not right away believe things that are scarce to be absolutely more pleasant than those which are abundant. »
+
+col. -7
+transcription: λ̣ει παρὰ τὰ δαψιλῆ. 5 θεωρηθήϲεται δὲ τὰ τοιαῦθ’ οὕτω{ι} πολ̣λά- κιϲ πότερον ὅ̣ταν πα- ρῇ τὸ δαψιλέϲτερον ἡ φύϲιϲ ἥδιον ἀπαλλάτ- 10 τει το̣ύ̣τ̣ο̣υ̣ καὶ πάλ̣ι̣ν̣ ̣ ̣
+translation: « ... Such questions will be considered frequently. »
+
+col. -2
+transcription: ἑ̣κάϲτηϲ κριτηρίων θεωροῦνται. πρὸϲ δὲ οὔτε καθόλου περὶ 5 ἡδονῆϲ ἐχόντων τι λέγειν οὔτε περὶ τῆϲ κατὰ μ̣έ̣ρο̣ϲ̣, ὅ̣τε ὡ- 8 ριϲμένον τι, ἀλλ’ οὖν
+translation: « ... the adversaries have nothing to say about pleasure, either in general or in particular, when it is a question of definition. »
+
+col. -1
+transcription: ὰρ ἀπ̣εχόμ̣ε̣θ̣α̣ τὰ μὲν κρίνειν, τὰ δὲ κατέχειν καὶ ἐμφαί νoιθ’ ἡμῖν ἀληθῆ λέ- 5 γειν ὥϲπερ πολλά̣κιϲ ἂν ἐ̣μφανε̣ίη̣{ι}.
+translation: « ... for we do [not] refrain from questioning some things, but understanding/remembering others. And may it be evident to us to say true things, as they might have often appeared evident! »

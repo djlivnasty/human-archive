@@ -1,0 +1,32 @@
+{
+  "id": "H-ARISTO",
+  "title": "PHerc. 1667 belongs to the Stoic circle of Chrysippus",
+  "claim": "The PHerc. 1667 treatise belongs to the Stoic circle of Chrysippus: it names Aristocreon, and Chrysippus addressed works to Aristocreon.",
+  "query": "Does the archive connect PHerc. 1667 to Chrysippus?",
+  "status": "contested",
+  "badge": "amber",
+  "confidence": {
+    "min": 0.9644,
+    "mean": 0.9699
+  },
+  "citations": [
+    {
+      "citation": "VC-PHERC1667:col.22",
+      "resolved": true,
+      "badge": "amber",
+      "support": 0.9754,
+      "passage": "col. 22 transcription: lost margin ̣ων ε̣ἰ̣ςέτι ςυνα̣ ̣ ̣ ̣ ̣[ ̣ ̣] ̣ ̣ Ἀριςτοκ̣ρέω̣ν τα̣ ̣ ̣ ̣ ̣ ̣ ̣ ̣( ̣) τ̣οῖς ἐ̣χομένοις̣ ̣ ̣ note: 1 ςυνα̣γ̣ or ςυνα̣π̣ 2-3 perhaps τὰ̣ς̣ β̣ί|β̣λ̣ο̣υ̣ς̣?\\ Janko 3-4 β̣ι̣|[βλίοις]? Blank translation: « ... still ... Aristocreon [nominative/vocative] ... to the following ... »"
+    },
+    {
+      "citation": "PER-TLG0004-001-ENG2:7.7.197",
+      "resolved": true,
+      "badge": "amber",
+      "support": 0.9644,
+      "passage": "To those who solve the Mentiens by dissecting it, addressed to Aristocreon, two books. Proofs showing that Indefinite Arguments ought not to be dissected, one book. Reply to Objections urged against those who condemn the Dissection of Indefinite Arguments, addressed to Pasylus, three books. Solution in the Style of the Ancients, addressed to Dioscurides, one book. On the Solution of the Mentiens, addressed to Aristocreon, three books. Solutions of the Hypothetical Arguments of Hedylus, addressed to Aristocreon and Apollas, one book. Seventh series: To those who maintain that the Premisses of the Mentiens are false, one book. Of the Sceptic who denies, addressed to Aristocreon, two books. Negative Arguments, to serve as Logical Exercises, one book. Of the Argument from Small Increments, addressed to Stesagoras, two books. Of the Arguments affecting Ordinary Suppositions and on those who are Inactive or Silent, addressed to Onetor, two books. Of the Fallacy of the Veiled Person, addressed to Aristobulus, two books."
+    }
+  ],
+  "unresolved": [],
+  "metrics": {},
+  "provenance": "curated hypothesis, 3500k archive; citations audited by subq-snap-1.3",
+  "pack": "3500k"
+}

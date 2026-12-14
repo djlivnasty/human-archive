@@ -1,0 +1,138 @@
+{
+  "id": "Q-0001",
+  "title": "PHerc. 1667: phronesis and the completion of human nature",
+  "pack": "3500k",
+  "query": "In PHerc. 1667, how does the surviving argument connect practical wisdom (phronesis) with the completion of human nature? Reconstruct the position from the columns that discuss it and mark which steps rest on lacunose text.",
+  "answer": "Reconstruction (all quotations are the archive's own transcriptions/translations of the papyrus):\n\n**The claim that wisdom is what completes us**\n- The argument opens its positive step from the observation that things \"approach completion\" \"by means of wisdom\": *\"… happened, by means of wisdom they approach completion\"* [VC-PHERC1667:col.16].\n- It then restricts the claim: no expertise can finish the job by itself. A craft \"has accomplished within us all that pertains to it, even though it cannot fully complete [our?] nature\" [VC-PHERC1667:col.16]. Craft (τέχνη) is therefore partial: \"the remaining arts may be said to be perfect in one respect, but to be deficient in another respect, wisdom …\" [VC-PHERC1667:col.17].\n- The condition on our side is that inquiry must not leave our own constitution behind: \"we will inquire into something, but we will not grasp it, if in some way we depart from ourselves and from our own nature\" [VC-PHERC1667:col.17].\n- The goal is characterized as sufficiency, i.e. completion in the sense of lacking nothing: \"there will be what lacks nothing with respect to this kind, according to which impulses exist by nature, so as not to seek anything any longer, but to be completed in every respect\" [VC-PHERC1667:col.15].\n- Knowledge and practice together are said to make us equal, not inferior: \"Having certainly been instructed/completed through research or learning, we will no longer be inferior to them in any respect, accomplishing the appropriate actions as they do and possessing the same wisdom as they do\" [VC-PHERC1667:col.19].\n- A contrast is drawn between wisdom and mere workmanship: the man who deals with \"banausic arts\" is \"far behind from such a thing\" and has \"technical competence that is, so to speak, lame and lacking\" [VC-PHERC1667:col.18].\n- The outcome is framed as goods opposed to evils, including happiness: \"such being the goods for us, even from the things that are opposed to evils there will be neither anything good–nor beautiful–nor anything bad–nor ugly–, nor happiness …\" [VC-PHERC1667:col.20]. The catalogue tag describes the work as a Stoic ethics treatise [VC-PHERC1667:preface].\n\n**Which steps rest on lacunose text**\n- The completion-by-wisdom sentence itself is broken: it begins mid-word (\"γέ-] γονε̣ν\"), and the whole opening of col.16 is lost; the edition reads a restored \"φρόνησιν\" in \"by means of wisdom\" [VC-PHERC1667:col.16].\n- The phrase \"cannot fully complete [our?] nature\" is uncertain: \"οὐ δ̣υ̣να-μένη ς̣υμπληρῶ\\ι\\-ςαι τὴν φύς̣ιν\" has a lacuna before \"nature\", and the subject is supplied in brackets [VC-PHERC1667:col.16].\n- In col.17 the entire sentence about the arts is defective: the note marks \"perhaps ὑπ[όςτα]ς̣ι̣ν̣\" and \"perhaps ἐ̣πι̣βο̣λ̣ή̣ν̣\", and the translation is bracketed throughout [VC-PHERC1667:col.17].\n- Col.15's \"lacks nothing\" passage also stands at the start of a broken column (\"[ ̣ ̣ ̣] ̣ ̣ο̣υ̣κ̣α̣ ̣ ̣\"), with the continuation restored (\"ἀ-ναπ̣ε̣π̣ληρῶςθαι κα-τὰ πᾶν\"), so only the general sense is secure [VC-PHERC1667:col.15].\n- Col.19's conclusion is broken at line 12 (\"παρέδωκε δὲ ὑπὸ πρα-\", note: \"ὑπὸ πρα||[γμάτων or ὑπὸ πρά||[ξεως\") [VC-PHERC1667:col.19].\n- Col.20 is fragmentary at its start and its end, including the word \"happiness\": \"οὔ-τε τὸ εὐδαιμονεῖν\", with the note \"perhaps τὸ εὐδαιμονεῖν || [ἐπιταθήςεται ἢ ἀνεθήςεται\" [VC-PHERC1667:col.20].\n- What the argument did *before* col.15, and how exactly the columns were ordered, is not recoverable from this archive: other columns are catalogued only as \"traces\" or as lost margins [VC-PHERC1667:col.1], [VC-PHERC1667:col.5], [VC-PHERC1667:col.6], [VC-PHERC1667:col.7], [VC-PHERC1667:col.8], [VC-PHERC1667:col.9].\n\nIn short, the surviving argument holds that wisdom is the completing factor in human nature, that ordinary arts can only complete us partially, and that through research/learning, staying within our own nature, we reach a state of needing nothing further and acting as the wise do; but every one of these steps is preserved only in a damaged or restored form.",
+  "citations": [
+    "VC-PHERC1667:col.16",
+    "VC-PHERC1667:col.16",
+    "VC-PHERC1667:col.17",
+    "VC-PHERC1667:col.17",
+    "VC-PHERC1667:col.15",
+    "VC-PHERC1667:col.19",
+    "VC-PHERC1667:col.18",
+    "VC-PHERC1667:col.20",
+    "VC-PHERC1667:preface",
+    "VC-PHERC1667:col.16",
+    "VC-PHERC1667:col.16",
+    "VC-PHERC1667:col.17",
+    "VC-PHERC1667:col.15",
+    "VC-PHERC1667:col.19",
+    "VC-PHERC1667:col.20",
+    "VC-PHERC1667:col.1",
+    "VC-PHERC1667:col.5",
+    "VC-PHERC1667:col.6",
+    "VC-PHERC1667:col.7",
+    "VC-PHERC1667:col.8",
+    "VC-PHERC1667:col.9"
+  ],
+  "gate": {
+    "aggregate_badge": "green",
+    "min_support": 0.8784,
+    "mean_support": 0.963,
+    "results": [
+      {
+        "citation": "VC-PHERC1667:col.16",
+        "badge": "green",
+        "support": 0.9975,
+        "normalized_score": 0.7754,
+        "resolved": true
+      },
+      {
+        "citation": "VC-PHERC1667:col.17",
+        "badge": "green",
+        "support": 0.9957,
+        "normalized_score": 0.8604,
+        "resolved": true
+      },
+      {
+        "citation": "VC-PHERC1667:col.15",
+        "badge": "green",
+        "support": 0.9922,
+        "normalized_score": 0.8154,
+        "resolved": true
+      },
+      {
+        "citation": "VC-PHERC1667:col.19",
+        "badge": "green",
+        "support": 0.9976,
+        "normalized_score": 0.8366,
+        "resolved": true
+      },
+      {
+        "citation": "VC-PHERC1667:col.18",
+        "badge": "amber",
+        "support": 0.9986,
+        "normalized_score": 0.7267,
+        "resolved": true
+      },
+      {
+        "citation": "VC-PHERC1667:col.20",
+        "badge": "green",
+        "support": 0.9987,
+        "normalized_score": 0.8739,
+        "resolved": true
+      },
+      {
+        "citation": "VC-PHERC1667:preface",
+        "badge": "green",
+        "support": 0.9352,
+        "normalized_score": 0.8091,
+        "resolved": true
+      },
+      {
+        "citation": "VC-PHERC1667:col.1",
+        "badge": "amber",
+        "support": 0.9252,
+        "normalized_score": 0.6657,
+        "resolved": true
+      },
+      {
+        "citation": "VC-PHERC1667:col.5",
+        "badge": "amber",
+        "support": 0.9054,
+        "normalized_score": 0.7142,
+        "resolved": true
+      },
+      {
+        "citation": "VC-PHERC1667:col.6",
+        "badge": "amber",
+        "support": 0.9594,
+        "normalized_score": 0.7206,
+        "resolved": true
+      },
+      {
+        "citation": "VC-PHERC1667:col.7",
+        "badge": "amber",
+        "support": 0.9753,
+        "normalized_score": 0.7354,
+        "resolved": true
+      },
+      {
+        "citation": "VC-PHERC1667:col.8",
+        "badge": "amber",
+        "support": 0.8784,
+        "normalized_score": 0.6868,
+        "resolved": true
+      },
+      {
+        "citation": "VC-PHERC1667:col.9",
+        "badge": "amber",
+        "support": 0.9602,
+        "normalized_score": 0.7326,
+        "resolved": true
+      }
+    ]
+  },
+  "metrics": {
+    "citation_recall": 1.0,
+    "citation_precision": 0.2308,
+    "fact_recall": 1.0,
+    "answer_f1": 0.1041,
+    "latency_s": 45.06,
+    "prompt_tokens": 3091653,
+    "cached_tokens": 3091584
+  },
+  "provenance": "subq-savant-1.4, base arm, 3500k pack; citations audited by subq-snap-1.3"
+}

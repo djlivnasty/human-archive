@@ -1,0 +1,54 @@
+# Contest entry worksheet
+
+The Contextmaxxing Competition (SubQ): deadline **Tuesday, Dec 15, 2026,
+11:59 p.m. PT**. An entry is complete only with **all three**: a public repo, an
+X post, and the entry form.
+
+## Entry requirements → our status
+
+| Requirement | Status |
+|---|---|
+| Uses SubQ Savant for core long-context work | done (`subq-savant-1.4` over 3.5M-token packs) |
+| Public code repository | **needs your GitHub account** |
+| README explains how Savant is used | `README.md` + `SUBMISSION.md` |
+| X post: repo link, demo, `@subquadratic`, `#BuiltWithSavant #contest` | **needs your X account** |
+| Entry form (name, email, X handle, country, post, repo) | **needs you** |
+| 18+ and eligible (not Quebec / Italy / Brazil / sanctioned regions) | **confirm** |
+
+Entries: up to 3 projects. This is one entry.
+
+## X post draft
+
+> The Human Archive: a 4M-token reading instrument for ancient texts.
+>
+> 3.5M-token archive of Perseus, Oracc and Herculaneum texts. Every answer
+> cites [DOC:SECTION], and a second model audits each citation.
+>
+> - counterfactual control: answers survive renaming every entity
+> - RAG baseline roughly halves citation recall
+>
+> Built with @subquadratic Savant. Repo: <REPO_URL>
+>
+> #BuiltWithSavant #contest
+
+Attach 2–3 screenshots from `docs/screenshots/`.
+
+## Entry form fields
+
+- **Project name:** The Human Archive
+- **Short description (≤500 chars):** A macro-scale AI archaeology platform. A
+  deterministically tagged 3.5M-token corpus of Mediterranean and Near Eastern
+  antiquity is held in one Savant request for keyword-free inference, with a
+  four-control benchmark (zero-context, counterfactual entity swap, RAG
+  baseline, 100K→3.5M ladder) and a Snap citation gate that badges every
+  hypothesis. Repo: <REPO_URL>
+- **Public repo link:** <REPO_URL>
+- **X post link:** <POST_URL>
+- **Country of residence:** you
+
+## What still needs a human
+
+1. Create a public GitHub repo and push (`git remote add origin …`).
+2. Post on X with the screenshots.
+3. Fill the form at subq.ai/contextmax.
+4. Confirm eligibility in your country.

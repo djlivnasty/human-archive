@@ -1,0 +1,18 @@
+{
+  "shelf": "plato-testimony",
+  "target_tokens": 3500000,
+  "tokens_proxy": 1367149,
+  "sections": 3204,
+  "documents": 41,
+  "selected_documents": 41,
+  "languages": [
+    "eng"
+  ],
+  "sources": [
+    "shelf"
+  ],
+  "licenses": [
+    "CC BY-SA 4.0",
+    "per text (see DATA_LICENSES.md)"
+  ]
+}

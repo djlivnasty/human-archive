@@ -1,0 +1,32 @@
+{
+  "id": "H-PLATO",
+  "title": "PHerc. 1667 on wisdom parallels Plato's Laws",
+  "claim": "The account of wisdom and human completion in PHerc. 1667 parallels Plato's discussion in the Laws of the most excellent disposition of a human being for wisdom.",
+  "query": "Is PHerc. 1667's phronesis argument parallel to Plato?",
+  "status": "contested",
+  "badge": "amber",
+  "confidence": {
+    "min": 0.7304,
+    "mean": 0.8354
+  },
+  "citations": [
+    {
+      "citation": "VC-PHERC1667:col.16",
+      "resolved": true,
+      "badge": "amber",
+      "support": 0.7304,
+      "passage": "col. 16 transcription: lost margin γέ-] γονε̣ν, δ̣ι̣[ὰ τὴν φρό]νη- ς̣ι̣ν̣ ἐ̣γ̣γίζους̣ι̣ τῆς ςυντελείας. ἀ[π]ὸ̣ τού- 5 των δὲ μεταβα̣ί- ν̣ουςα ἐπὶ τὸ μι̣κ̣ρ̣όν, τὰ μὲν καθ’ αὑτὴν ἐν ἡμῖν ςυντετέλε- κεν πάντα οὐ δ̣υ̣να- 10 μένη ς̣υμπληρῶ\\ι\\- ςαι τὴν φύς̣ιν, πα- ρέδωκε δὲ ὑπὸ πρα- note: 12 ὑπὸ πρα||[γμάτων or ὑπὸ πρά||[ξεως translation: « ... happened, by means of wisdom they approach completion. Moving from these things to the small [detail?], it [a τέχνη?] has accomplished within us all that pertains to it, even though it cannot fully complete [our?] nature, and it provided ... »"
+    },
+    {
+      "citation": "PER-TLG0059-035-ENG2:973",
+      "resolved": true,
+      "badge": "green",
+      "support": 0.9404,
+      "passage": "Cl. True to our agreement, good sir, we have come all three—you and I and Megillus here—to consider in what terms we ought to describe that part of understanding which we say produces, when it so intends, the most excellent disposition of the human being for wisdom which is possible for man. For we claim that we have described all the other matters connected with law-giving; but the most important thing for us to discover and state—what it is that mortal man should learn in order to be wise—this we have neither stated nor discovered. Let us, however, now try to make good this defect: else we shall practically leave incomplete the quest on which we all set out, with the purpose of making our subject clear from beginning to end. Ath. My dear Cleinias, you are quite right, yet I think you are about to hear a strange statement; and, in a sense, one that is not so strange either. For many on becoming acquainted with life have the same account to give—that the human race will not be blessed or happy. So follow me now and apprehend if you conceive me, as well as them, to be giving a proper account of this matter. I say it is impossible for men to be blessed and happy, except a few; that is, so long as we are living: I limit it to that. But one may rightly hope to attain after death all the things for whose sake one may strive both in life to live as nobly as one can and in death to find a noble end. What I say is no subtle doctrine, but a thing that all of us, Greeks and foreigners alike, in some way perceive—that from the beginning existence is difficult for every live creature: first, partaking of the state of things conceived, then again, being born, and further, being reared and educated—all these processes involve a vast amount of toil, we all agree."
+    }
+  ],
+  "unresolved": [],
+  "metrics": {},
+  "provenance": "curated hypothesis, 3500k archive; citations audited by subq-snap-1.3",
+  "pack": "3500k"
+}

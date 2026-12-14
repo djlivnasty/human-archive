@@ -1,0 +1,39 @@
+{
+  "id": "H-ATTR-PHERC1667-COL18",
+  "title": "VC-PHERC1667:col.18: a parallel in Plato",
+  "claim": "The argument of VC-PHERC1667:col.18 has a substantive parallel in Plato.",
+  "query": "Which author is the closest parallel to VC-PHERC1667:col.18?",
+  "status": "unresolved",
+  "badge": "red",
+  "confidence": {
+    "min": 0.0743,
+    "mean": 0.2416
+  },
+  "citations": [
+    {
+      "citation": "VC-PHERC1667:col.18",
+      "resolved": true,
+      "badge": "red",
+      "support": 0.0743,
+      "passage": "col. 18 transcription: lost margin περὶ ἐ-] κείνην τ̣ὴ̣[ν φ]ρόνη- ςιν οὖςαν, καὶ περὶ αὐ- τὴν εἶναι, τοῦτον δὲ 5 περὶ τὰς βαναύςους ὄντα τέχν̣α̣ς̣ ἀ̣πολε- λεῖφθαι πολὺ τοῦ τοι- ούτου καὶ ὥςπερ χω- λὸν τὸ τεχνικὸν ἔ- 10 χειν καὶ ἐνλελειμ- μένον, τοιοῦτό τι μοι δοκεῖ καὶ ἐπὶ τῶν translation: « [If we say that] ... being wisdom about that [or being ... about that wisdom], is also about it, whereas this [person?] that deals with banausic arts is far behind from such a thing and has technical competence that is, so to speak, lame and lacking, something similar seems to me also in regard to ... »"
+    },
+    {
+      "citation": "PER-TLG0059-023-ENG2:460",
+      "resolved": true,
+      "badge": "red",
+      "support": 0.4034,
+      "passage": "Gorg. Why, I suppose, Socrates, if he happens not to know these things he will learn them too from me. Soc. Stop there: I am glad of that statement. If you make a man a rhetorician he must needs know what is just and unjust either previously or by learning afterwards from you. Gorg. Quite so. Soc. Well now, a man who has learnt building is a builder, is he not? Gorg. Yes. Soc. And he who has learnt music, a musician? Gorg. Yes. Soc. Then he who has learnt medicine is a medical man, and so on with the rest on the same principle; anyone who has learnt a certain art has the qualification acquired by his particular knowledge? Gorg. Certainly. Soc. And so, on this principle, he who has learnt what is just is just? Gorg. Absolutely, I presume. Soc. And the just man, I suppose, does what is just. Gorg. Yes. Soc. Now the just man must wish to do what is just? Gorg. Apparently. Soc. Hence the just man will never wish to act unjustly? Gorg. That must needs be so. Soc. But it follows from our statements that the rhetorician must be just. Gorg. Yes. Soc. Hence the rhetorician will never wish to do wrong. Gorg. Apparently not. Soc. Then do you remember saying a little while ago that we ought not to complain against the trainers or expel them from our cities, if a boxer makes not merely use, but an unfair use, of his boxing? So in just the same way, if an orator uses his rhetoric unfairly, we should not complain against his teacher or banish him from our city, but the man who does the wrong and misuses his rhetoric. Was that said or not? Gorg. It was. Soc. But now we find that this very person, the rhetorician, could never be guilty of wrongdoing, do we not? Gorg. We do. Soc. And in our first statements, Gorgias, we said that rhetoric dealt with speech, not on even and odd, but on the just and unjust, did we not? Gorg. Yes."
+    },
+    {
+      "citation": "PER-TLG0059-029-ENG2:410",
+      "resolved": true,
+      "badge": "red",
+      "support": 0.247,
+      "passage": "Cleit. Now when we were at this point in the argument and at our wits’ end, the bystanders were ready to fall upon the man and to cry that the argument had circled round to the same point as at first; and they declared that: Medicine also is a kind of unanimity, as are all the arts, and they are able to explain what it is they deal with; but as for the justice or unanimity which you talk of, it has no comprehension of what its own aim is, and what the effect of it is remains quite obscure. Finally, Socrates, I put these questions to you yourself also, and you told me that it belonged to justice to injure one’s enemies and to do well to one’s friends. But later on it appeared that the just man never injures anyone, for in all his acts he aims at benefiting all. So after repeated questionings—not once only or twice but spending quite a long time at it—I gave it up, concluding that though you were better than any man at the task of exhorting men to devote themselves to virtue, yet of these two alternatives one must be true: either you are capable of effecting thus much only and nothing more,—a thing which might happen also in respect of any other art whatsoever, as for example a man who was no steersman might practice composing an eulogy of that art as one of high value to mankind, and so too with all the other arts; so against you too one might perhaps bring the same charge in regard to justice, that you are none the more an expert about justice because you eulogize it finely. Not that this is the complaint I make myself; but it must be one or other of these two alternatives,—either you do not possess the knowledge or else you refuse to let me share it. Consequently, methinks I will betake myself, in my perplexity, to Thrasymachus and to everyone else I can. However, if you are really willing to refrain at last from addressing to me these hortatory discourses, and just as you would have followed up the hortatory discourse, suppose you had been exhorting me in respect of gymnastics that I should not neglect my body, by explaining the nature of the body and the nature of the treatment it requires—so let the same course be followed in the present case. Assume that Cleitophon agrees that it is ridiculous to expend care on everything else and to neglect the soul, for the sake of which all the other labour is incurred; and suppose also that I have made all the other subsequent statements which I rehearsed just now. And I entreat you, as I speak, by no means to act otherwise, lest I should do, as I do now, praise you in part to Lysias and to the others, and also in part blame you. For I shall maintain, Socrates, that while you are of untold value to a man who has not been exhorted, to him who has been exhorted you are almost an actual hindrance in the way of his attaining the goal of virtue and becoming a happy man."
+    }
+  ],
+  "unresolved": [],
+  "metrics": {},
+  "provenance": "attribution-generated hypothesis (dense, english-only); ranking score 1.3597; citations audited by subq-snap-1.3",
+  "pack": "3500k"
+}

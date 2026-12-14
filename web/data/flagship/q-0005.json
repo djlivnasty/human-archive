@@ -1,0 +1,90 @@
+{
+  "id": "Q-0005",
+  "title": "Eclipse in Adar: the substitute-king ritual",
+  "pack": "3500k",
+  "query": "In SAA 08 P237852, what eclipse is predicted, what does it mean for the king and the land, and what ritual does the text prescribe?",
+  "answer": "**The eclipse predicted.** [ORA-SAA-08-P237852:tr.1] states simply: \"In Adar (XII) on the 14th day the moon will make an eclipse.\" The elaboration at [ORA-SAA-08-P237852:tr.2] adds that, if the eclipse falls in the evening watch, \"it gives its decision for the king of the world, for Ur and the Westland\"; [ORA-SAA-08-P237852:tr.5] notes that in the moon's eclipse \"Jupiter and Venus [will not stand] there.\"\n\n**What it means for the king and the land.** The omens are grave:\n- \"If the moon makes an eclipse in Adar (XII): the king of Elam [will die]\" [ORA-SAA-08-P237852:tr.6].\n- \"If [there is] an eclipse in Adar (XII) in the eve[ning watch: bad for Akkad]\" [ORA-SAA-08-P237852:tr.7].\n- \"If (the moon) [makes an eclipse] in Adar (XII) from the 1st to [the 30th day]: the reign of the king will end; [there will be] hostility [in the land]\" [ORA-SAA-08-P237852:tr.r.1].\n\nAgainst this, [ORA-SAA-08-P237852:tr.r.3] offers a qualified reassurance: \"If you perform (the observation) for the well-being of the king, the city, and his people, [they] will be well. At the beginning of the year the flood will come, and dikes will be broken.\"\n\n**The ritual prescribed.** [ORA-SAA-08-P237852:tr.r.5]: \"When the moon will have made the eclipse, let the king write, and let (someone) cut dikes in Babylonia at night as substitute for the king; nobody [must] hear (it).\" That is, the king issues a written order, and the breaking of the dikes in Babylonia is performed by night as a substitute rite for the king, performed in secrecy.",
+  "citations": [
+    "ORA-SAA-08-P237852:tr.1",
+    "ORA-SAA-08-P237852:tr.2",
+    "ORA-SAA-08-P237852:tr.5",
+    "ORA-SAA-08-P237852:tr.6",
+    "ORA-SAA-08-P237852:tr.7",
+    "ORA-SAA-08-P237852:tr.r.1",
+    "ORA-SAA-08-P237852:tr.r.3",
+    "ORA-SAA-08-P237852:tr.r.5"
+  ],
+  "gate": {
+    "aggregate_badge": "green",
+    "min_support": 0.9894,
+    "mean_support": 0.9967,
+    "results": [
+      {
+        "citation": "ORA-SAA-08-P237852:tr.1",
+        "badge": "green",
+        "support": 0.9985,
+        "normalized_score": 0.845,
+        "resolved": true
+      },
+      {
+        "citation": "ORA-SAA-08-P237852:tr.2",
+        "badge": "green",
+        "support": 0.9963,
+        "normalized_score": 0.861,
+        "resolved": true
+      },
+      {
+        "citation": "ORA-SAA-08-P237852:tr.5",
+        "badge": "green",
+        "support": 0.9935,
+        "normalized_score": 0.7713,
+        "resolved": true
+      },
+      {
+        "citation": "ORA-SAA-08-P237852:tr.6",
+        "badge": "green",
+        "support": 0.9991,
+        "normalized_score": 0.9226,
+        "resolved": true
+      },
+      {
+        "citation": "ORA-SAA-08-P237852:tr.7",
+        "badge": "green",
+        "support": 0.9995,
+        "normalized_score": 0.9724,
+        "resolved": true
+      },
+      {
+        "citation": "ORA-SAA-08-P237852:tr.r.1",
+        "badge": "green",
+        "support": 0.999,
+        "normalized_score": 0.9679,
+        "resolved": true
+      },
+      {
+        "citation": "ORA-SAA-08-P237852:tr.r.3",
+        "badge": "green",
+        "support": 0.9894,
+        "normalized_score": 0.7771,
+        "resolved": true
+      },
+      {
+        "citation": "ORA-SAA-08-P237852:tr.r.5",
+        "badge": "green",
+        "support": 0.9981,
+        "normalized_score": 0.8336,
+        "resolved": true
+      }
+    ]
+  },
+  "metrics": {
+    "citation_recall": 1.0,
+    "citation_precision": 0.75,
+    "fact_recall": 1.0,
+    "answer_f1": 0.5569,
+    "latency_s": 43.0,
+    "prompt_tokens": 3091637,
+    "cached_tokens": 3091584
+  },
+  "provenance": "subq-savant-1.4, base arm, 3500k pack; citations audited by subq-snap-1.3"
+}

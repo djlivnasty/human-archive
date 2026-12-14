@@ -1,0 +1,108 @@
+{
+  "per_question": {
+    "DE-01": {
+      "native": {
+        "aggregate": "amber",
+        "mean_support": 0.9308,
+        "gated": 13,
+        "unsupported": 0,
+        "weak": 2,
+        "strong": 11
+      },
+      "hybrid": {
+        "aggregate": "green",
+        "mean_support": 0.9874,
+        "gated": 5,
+        "unsupported": 0,
+        "weak": 0,
+        "strong": 5
+      }
+    },
+    "DE-02": {
+      "native": {
+        "aggregate": "green",
+        "mean_support": 0.9978,
+        "gated": 8,
+        "unsupported": 0,
+        "weak": 0,
+        "strong": 8
+      },
+      "hybrid": {
+        "aggregate": "green",
+        "mean_support": 0.9971,
+        "gated": 17,
+        "unsupported": 0,
+        "weak": 0,
+        "strong": 17
+      }
+    },
+    "DE-03": {
+      "native": {
+        "aggregate": "red",
+        "mean_support": 0.5273,
+        "gated": 23,
+        "unsupported": 13,
+        "weak": 1,
+        "strong": 9
+      },
+      "hybrid": {
+        "aggregate": "red",
+        "mean_support": 0.879,
+        "gated": 18,
+        "unsupported": 1,
+        "weak": 2,
+        "strong": 14
+      }
+    },
+    "DE-04": {
+      "native": {
+        "aggregate": "amber",
+        "mean_support": 0.7561,
+        "gated": 7,
+        "unsupported": 1,
+        "weak": 2,
+        "strong": 4
+      },
+      "hybrid": {
+        "aggregate": "green",
+        "mean_support": 0.9609,
+        "gated": 2,
+        "unsupported": 0,
+        "weak": 0,
+        "strong": 2
+      }
+    },
+    "DE-05": {
+      "native": {
+        "aggregate": "red",
+        "mean_support": 0.4064,
+        "gated": 18,
+        "unsupported": 11,
+        "weak": 6,
+        "strong": 1
+      },
+      "hybrid": {
+        "aggregate": "green",
+        "mean_support": 0.9919,
+        "gated": 1,
+        "unsupported": 0,
+        "weak": 0,
+        "strong": 1
+      }
+    }
+  },
+  "aggregate": {
+    "native": {
+      "gated": 69,
+      "unsupported": 25,
+      "weak": 11,
+      "strong": 33
+    },
+    "hybrid": {
+      "gated": 43,
+      "unsupported": 1,
+      "weak": 2,
+      "strong": 39
+    }
+  }
+}

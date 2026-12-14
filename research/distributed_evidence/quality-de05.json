@@ -1,0 +1,98 @@
+[
+  {
+    "query_id": "DE-05",
+    "citation_quality": {
+      "statements": 2,
+      "statement_citation_recall": 0.5,
+      "statement_citation_precision": 0.5,
+      "unresolved_tags": 0,
+      "rows": [
+        {
+          "statement": "1667 occurs in the archive only as fragmentary columns of a Stoic ethical treatise: the preface metadata describes it as a \"Stoic ethics treatise\" [VC-PHERC1667:preface], and the surviving columns contain ethical and phy",
+          "citations": [
+            "VC-PHERC1667:preface",
+            "VC-PHERC1667:col.5",
+            "VC-PHERC1667:col.6",
+            "VC-PHERC1667:col.7",
+            "VC-PHERC1667:col.9",
+            "VC-PHERC1667:col.10",
+            "VC-PHERC1667:col.11",
+            "VC-PHERC1667:col.12",
+            "VC-PHERC1667:col.13",
+            "VC-PHERC1667:col.14",
+            "VC-PHERC1667:col.15",
+            "VC-PHERC1667:col.16",
+            "VC-PHERC1667:col.17",
+            "VC-PHERC1667:col.18",
+            "VC-PHERC1667:col.20",
+            "VC-PHERC1667:col.21"
+          ],
+          "unresolved": [],
+          "support_max": 0.9965,
+          "citation_precision": 1.0
+        },
+        {
+          "statement": "The archive itself acknowledges this state of affairs for such texts elsewhere: where an author is not identifiable, manuscript headings are simply given as they stand [F1K-TLG0557-005-1ST1K-GRC1:1] [F1K-TLG0557-005-1ST1",
+          "citations": [
+            "F1K-TLG0557-005-1ST1K-GRC1:1",
+            "F1K-TLG0557-005-1ST1K-GRC1:57"
+          ],
+          "unresolved": [],
+          "support_max": 0.1478,
+          "citation_precision": 0.0
+        }
+      ]
+    },
+    "fact_precision": {
+      "facts": 11,
+      "supported": 8,
+      "atomic_fact_precision": 0.7273,
+      "checked": [
+        {
+          "fact": "PHerc. 1667 occurs in the archive only as fragmentary columns of a Stoic ethical treatise.",
+          "support": 0.9913
+        },
+        {
+          "fact": "The preface metadata describes PHerc. 1667 as a Stoic ethics treatise.",
+          "support": 0.9992
+        },
+        {
+          "fact": "The surviving columns of PHerc. 1667 contain ethical and physical argument.",
+          "support": 0.6798
+        },
+        {
+          "fact": "The surviving columns include columns 5, 6, 7, and 9.",
+          "support": 0.9793
+        },
+        {
+          "fact": "Further surviving columns include columns 10 through 18, 20, and 21.",
+          "support": 0.9912
+        },
+        {
+          "fact": "Neither the ancient title of the roll nor the name of any author is recorded in these entries.",
+          "support": 0.6724
+        },
+        {
+          "fact": "The ancient title and author-name would have stood in the lost beginning or end of the papyrus.",
+          "support": 0.023
+        },
+        {
+          "fact": "The lost beginning or end of the papyrus is not preserved here.",
+          "support": 0.6302
+        },
+        {
+          "fact": "The archive gives manuscript headings as they stand where an author is not identifiable.",
+          "support": 0.0916
+        },
+        {
+          "fact": "The scroll's own title is unknown from these fragments.",
+          "support": 0.4793
+        },
+        {
+          "fact": "The scroll's author-name is unknown from these fragments.",
+          "support": 0.9062
+        }
+      ]
+    }
+  }
+]

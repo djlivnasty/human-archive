@@ -1,0 +1,28 @@
+{
+  "pack": "3500k",
+  "file": "data/packs/pack-3500k.jsonl",
+  "target_tokens": 3500000,
+  "sections": 34343,
+  "tokens_proxy": 3499903,
+  "tokenizer": "max(o200k_base, cl100k_base) x 1.05",
+  "headroom": 1.05,
+  "sources": {
+    "greek_wit": 1494,
+    "oracc_eng": 15566,
+    "perseus_eng": 17263,
+    "vesuvius": 20
+  },
+  "source_tokens": {
+    "greek_wit": 499209,
+    "oracc_eng": 598774,
+    "perseus_eng": 2395004,
+    "vesuvius": 6916
+  },
+  "licenses": [
+    "CC BY-SA 3.0 (SAAo editions)",
+    "CC BY-SA 4.0",
+    "arXiv 2606.29085v1 (see DATA_LICENSES.md)",
+    "per text (see DATA_LICENSES.md)"
+  ],
+  "sha256": "f3681cc1d685311d99e65228249593e947997cb111145a24bbd00de1ea04955a"
+}

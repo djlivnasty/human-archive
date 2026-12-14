@@ -1,0 +1,28 @@
+{
+  "pack": "100k",
+  "file": "data/packs/pack-100k.jsonl",
+  "target_tokens": 100000,
+  "sections": 882,
+  "tokens_proxy": 99956,
+  "tokenizer": "max(o200k_base, cl100k_base) x 1.05",
+  "headroom": 1.05,
+  "sources": {
+    "greek_wit": 60,
+    "oracc_eng": 408,
+    "perseus_eng": 412,
+    "vesuvius": 2
+  },
+  "source_tokens": {
+    "greek_wit": 14521,
+    "oracc_eng": 16985,
+    "perseus_eng": 67859,
+    "vesuvius": 591
+  },
+  "licenses": [
+    "CC BY-SA 3.0 (SAAo editions)",
+    "CC BY-SA 4.0",
+    "arXiv 2606.29085v1 (see DATA_LICENSES.md)",
+    "per text (see DATA_LICENSES.md)"
+  ],
+  "sha256": "aac6c065004068c784e598644f57de27c8a6c915092fbaf007882c50a06ad118"
+}

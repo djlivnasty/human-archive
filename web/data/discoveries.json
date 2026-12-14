@@ -1,0 +1,260 @@
+{
+  "note": "Leads from whole-shelf source collation. Each is labelled by its literature status; none is presented as a new discovery.",
+  "leads": [
+    {
+      "id": "D-01",
+      "title": "Who first saw that the evening star is the morning star?",
+      "doctrine": "Hesperus (evening star) and Phosphorus (morning star) are the same body.",
+      "status": "established in modern scholarship",
+      "note": "Diogenes himself reports both, and the Suda entry quotes him. Burnet and Calenda discuss it.",
+      "falsifier": "A contemporary source naming a third discoverer, or evidence that one report is merely copied from the other.",
+      "sides": [
+        {
+          "citation": "PER-TLG0004-001-ENG2:8.1.14",
+          "attribution": "Pythagoras",
+          "passage": "He was the first, they say, to declare that the soul, bound now in this creature, now in that, thus goes on a round ordained of necessity. He too, according to Aristoxenus the musician, was the first to introduce weights and measures into Greece. It was he who first declared that the Evening and Morning Stars are the same, as Parmenides maintains. So greatly was he admired that his disciples used to be called prophets to declare the voice of God, besides which he himself says in a written work that after two hundred and seven years in Hades he has returned to the land of the living. Thus it was that they remained his staunch adherents, and men came to hear his words from afar, among them Lucanians, Peucetians, Messapians and Romans."
+        },
+        {
+          "citation": "PER-TLG0004-001-ENG2:9.3.23",
+          "attribution": "Parmenides (Favorinus); others say Pythagoras",
+          "passage": "Hence Timon says of him: And the strength of high-souled Parmenides, of no diverse opinions, who introduced thought instead of imagination’s deceit. It was about him that Plato wrote a dialogue with the title Parmenides or Concerning Ideas. He flourished in the 69th Olympiad. He is believed to have been the first to detect the identity of Hesperus, the evening-star, and Phosphorus, the morning-star; so Favorinus in the fifth book of his Memorabilia; but others attribute this to Pythagoras, whereas Callimachus holds that the poem in question was not the work of Pythagoras. Parmenides is said to have served his native city as a legislator: so we learn from Speusippus in his book On Philosophers. Also to have been the first to use the argument known as Achilles [and the tortoise]: so Favorinus tells us in his Miscellaneous History. There was also another Parmenides, a rhetorician who wrote a treatise on his art."
+        }
+      ]
+    },
+    {
+      "id": "D-02",
+      "title": "Who sacrificed the ox for a geometry theorem?",
+      "doctrine": "A geometer sacrificed an ox after proving a theorem about the right-angled triangle or the circle.",
+      "status": "established in modern scholarship",
+      "note": "Heath, Dicks and the Loeb notes treat it as a stock anecdote transferred between figures.",
+      "falsifier": "An early source tying the ox specifically to one theorem.",
+      "sides": [
+        {
+          "citation": "PER-TLG0004-001-ENG2:1.1.24",
+          "attribution": "Thales (Pamphila)",
+          "passage": "And some, including Choerilus the poet, declare that he was the first to maintain the immortality of the soul. He was the first to determine the sun’s course from solstice to solstice, and according to some the first to declare the size of the sun to be one seven hundred and twentieth part of the solar circle, and the size of the moon to be the same fraction of the lunar circle. He was the first to give the last day of the month the name of Thirtieth, and the first, some say, to discuss physical problems. Aristotle and Hippias affirm that, arguing from the magnet and from amber, he attributed a soul or life even to inanimate objects. Pamphila states that, having learnt geometry from the Egyptians, he was the first to inscribe a right-angled triangle in a circle, whereupon he sacrificed an ox."
+        },
+        {
+          "citation": "PER-TLG0004-001-ENG2:1.1.25",
+          "attribution": "Pythagoras (Apollodorus)",
+          "passage": "Others tell this tale of Pythagoras, amongst them Apollodorus the arithmetician. (It was Pythagoras who developed to their furthest extent the discoveries attributed by Callimachus in his Iambics to Euphorbus the Phrygian, I mean scalene triangles and whatever else has to do with theoretical geometry.) Thales is also credited with having given excellent advice on political matters. For instance, when Croesus sent to Miletus offering terms of alliance, he frustrated the plan; and this proved the salvation of the city when Cyrus obtained the victory. Heraclides makes Thales himself say that he had always lived in solitude as a private individual and kept aloof from State affairs."
+        },
+        {
+          "citation": "PER-TLG0004-001-ENG2:8.1.12",
+          "attribution": "Pythagoras (Apollodorus, hypotenuse theorem)",
+          "passage": "and further that Pythagoras spent most of his time upon the arithmetical aspect of geometry; he also discovered the musical intervals on the monochord. Nor did he neglect even medicine. We are told by Apollodorus the calculator that he offered a sacrifice of oxen on finding that in a right-angled triangle the square on the hypotenuse is equal to the squares on the sides containing the right angle. And there is an epigram running as follows: What time Pythagoras that famed figure found, For which the noble offering he brought. He is also said to have been the first to diet athletes on meat, trying first with Eurymenes— so we learn from Favorinus in the third book of his Memorabilia—whereas in former times they had trained on dried figs, on butter, and even on wheatmeal, as we are told by the same Favorinus in the eighth book of his Miscellaneous History."
+        }
+      ]
+    },
+    {
+      "id": "D-03",
+      "title": "Was Epicurus taught by Nausiphanes?",
+      "doctrine": "Whether Epicurus studied under Nausiphanes and Praxiphanes.",
+      "status": "obscure but documented",
+      "note": "The Loeb note doubts the Praxiphanes link on chronological grounds; Beghini 2019 argues it is a textual corruption.",
+      "falsifier": "A contemporary witness to the teaching relationship.",
+      "sides": [
+        {
+          "citation": "PER-TLG0004-001-ENG2:10.1.13",
+          "attribution": "Apollodorus: pupil of Nausiphanes and Praxiphanes; Epicurus: self-taught",
+          "passage": "Apollodorus in his Chronology tells us that our philosopher was a pupil of Nausiphanes and Praxiphanes; but in his letter to Eurylochus, Epicurus himself denies it and says that he was self-taught. Both Epicurus and Hermarchus deny the very existence of Leucippus the philosopher, though by some and by Apollodorus the Epicurean he is said to have been the teacher of Democritus. Demetrius the Magnesian affirms that Epicurus also attended the lectures of Xenocrates. The terms he used for things were the ordinary terms, and Aristophanes the grammarian credits him with a very characteristic style. He was so lucid a writer that in the work On Rhetoric he makes clearness the sole requisite."
+        }
+      ]
+    },
+    {
+      "id": "D-04",
+      "title": "Was the earth's sphericity Pythagoras's or Parmenides's idea?",
+      "doctrine": "Who first declared the earth spherical.",
+      "status": "obscure but documented",
+      "note": "Diogenes records rival authorities within the same text.",
+      "falsifier": "An early doxographic source settling the attribution.",
+      "sides": [
+        {
+          "citation": "PER-TLG0004-001-ENG2:8.1.48",
+          "attribution": "Pythagoras (Theophrastus: Parmenides; Zeno: Hesiod)",
+          "passage": "this is declared by Theaetetus’s epigram: Know’st one Pythagoras, long-haired Pythagoras, The far-fam’d boxer of the Samians? I am Pythagoras; ask the Elians What were my feats, thou’lt not believe the tale. Favorinus says that our philosopher used definitions throughout the subject matter of mathematics; their use was extended by Socrates and his disciples, and afterwards by Aristotle and the Stoics. Further, we are told that he was the first to call the heaven the universe and the earth spherical, though Theophrastus says it was Parmenides, and Zeno that it was Hesiod."
+        },
+        {
+          "citation": "PER-TLG0004-001-ENG2:9.3.21",
+          "attribution": "Parmenides",
+          "passage": "Parmenides, a native of Elea, son of Pyres, was a pupil of Xenophanes (Theophrastus in his Epitome makes him a pupil of Anaximander). Parmenides, however, though he was instructed by Xenophanes, was no follower of his. According to Sotion he also associated with Ameinias the Pythagorean, who was the son of Diochaetas and a worthy gentleman though poor. This Ameinias he was more inclined to follow, and on his death he built a shrine to him, being himself of illustrious birth and possessed of great wealth; moreover it was Ameinias and not Xenophanes who led him to adopt the peaceful life of a student. He was the first to declare that the earth is spherical and is situated in the centre of the universe. He held that there were two elements, fire and earth, and that the former discharged the function of a craftsman, the latter of his material."
+        }
+      ]
+    },
+    {
+      "id": "D-05",
+      "title": "Who began ethical philosophy?",
+      "doctrine": "Whether Socrates invented ethics or improved an inquiry begun by Archelaus.",
+      "status": "not yet checked against the literature",
+      "note": "The Archelaus notice reads like a correction of the standard Socratic account.",
+      "falsifier": "A source attributing ethical treatises to Archelaus, or to an earlier thinker.",
+      "sides": [
+        {
+          "citation": "PER-TLG0004-001-ENG2:2.4.16",
+          "attribution": "Archelaus treated ethics first; Socrates improved it",
+          "passage": "Archelaus, the son of Apollodorus, or as some say of Midon, was a citizen of Athens or of Miletus; he was a pupil of Anaxagoras, who first brought natural philosophy from Ionia to Athens. Archelaus was the teacher of Socrates. He was called the physicist inasmuch as with him natural philosophy came to an end, as soon as Socrates had introduced ethics. It would seem that Archelaus himself also treated of ethics, for he has discussed laws and goodness and justice; Socrates took the subject from him and, having improved it to the utmost, was regarded as its inventor. Archelaus laid down that there were two causes of growth or becoming, heat and cold; that living things were produced from slime; and that what is just and what is base depends not upon nature but upon convention."
+        },
+        {
+          "citation": "PER-TLG0004-001-ENG2:2.5.20",
+          "attribution": "Socrates first discoursed on the conduct of life",
+          "passage": "And Aristophanes attacks him in his plays for making the worse appear the better reason. For Favorinus in his Miscellaneous History says Socrates and his pupil Aeschines were the first to teach rhetoric; and this is confirmed by Idomeneus in his work on the Socratic circle. Again, he was the first who discoursed on the conduct of life, and the first philosopher who was tried and put to death. Aristoxenus, the son of Spintharus, says of him that he made money; he would at all events invest sums, collect the interest accruing, and then, when this was expended, put out the principal again. Demetrius of Byzantium relates that Crito removed him from his workshop and educated him, being struck by his beauty of soul;"
+        },
+        {
+          "citation": "PER-TLG0004-001-ENG2:1.prol.18",
+          "attribution": "ethics started with Socrates",
+          "passage": "Philosophy has three parts, physics, ethics, and dialectic or logic. Physics is the part concerned with the universe and all that it contains; ethics that concerned with life and all that has to do with us; while the processes of reasoning employed by both form the province of dialectic. Physics flourished down to the time of Archelaus; ethics, as we have said, started with Socrates; while dialectic goes as far back as Zeno of Elea. In ethics there have been ten schools: the Academic, the Cyrenaic, the Elian, the Megarian, the Cynic, the Eretrian, the Dialectic, the Peripatetic, the Stoic, and the Epicurean."
+        }
+      ]
+    },
+    {
+      "id": "D-06",
+      "title": "Who taught Empedocles?",
+      "doctrine": "Empedocles's philosophical master.",
+      "status": "not yet checked against the literature",
+      "note": "Three named ancient authorities disagree within one biography.",
+      "falsifier": "A source showing that two of the reports derive from one intermediary.",
+      "sides": [
+        {
+          "citation": "PER-TLG0004-001-ENG2:8.2.54",
+          "attribution": "Pythagoras (Timaeus)",
+          "passage": "That he belonged to Agrigentum in Sicily he himself testifies at the beginning of his Purifications: My friends, who dwell in the great city sloping down to yellow Acragas, hard by the citadel. So much for his family. Timaeus in the ninth book of his Histories says he was a pupil of Pythagoras, adding that, having been convicted at that time of stealing his discourses, he was, like Plato, excluded from taking part in the discussions of the school; and further, that Empedocles himself mentions Pythagoras in the lines: And there lived among them a man of superhuman knowledge, who verily possessed the greatest wealth of wisdom. Others say that it is to Parmenides that he is here referring."
+        },
+        {
+          "citation": "PER-TLG0004-001-ENG2:8.2.55",
+          "attribution": "Parmenides (Theophrastus)",
+          "passage": "Neanthes states that down to the time of Philolaus and Empedocles all Pythagoreans were admitted to the discussions. But when Empedocles himself made them public property by his poem, they made a law that they should not be imparted to any poet. He says the same thing also happened to Plato, for he too was excommunicated. But which of the Pythagoreans it was who had Empedocles for a pupil he did not say. For the epistle commonly attributed to Telauges and the statement that Empedocles was the pupil of both Hippasus and Brontinus he held to be unworthy of credence. Theophrastus affirms that he was an admirer of Parmenides and imitated him in his verses, for Parmenides too had published his treatise On Nature in verse."
+        },
+        {
+          "citation": "PER-TLG0004-001-ENG2:8.2.56",
+          "attribution": "Xenophanes (Hermippus)",
+          "passage": "But Hermippus’s account is that he was an admirer not so much of Parmenides as of Xenophanes, with whom in fact he lived and whose writing of poetry he imitated, and that his meeting with the Pythagoreans was subsequent. Alcidamas tells us in his treatise on Physics that Zeno and Empedocles were pupils of Parmenides about the same time, that afterwards they left him, and that, while Zeno framed his own system, Empedocles became the pupil of Anaxagoras and Pythagoras, emulating the latter in dignity of life and bearing, and the former in his physical investigations."
+        }
+      ]
+    },
+    {
+      "id": "D-07",
+      "title": "How did Empedocles die?",
+      "doctrine": "Volcano or ordinary death in the Peloponnese.",
+      "status": "obscure but documented",
+      "note": "Chitwood 1986 and the Stanford Encyclopedia treat the volcano leap as legend.",
+      "falsifier": "An early independent historian reporting the volcano.",
+      "sides": [
+        {
+          "citation": "PER-TLG0004-001-ENG2:8.2.69",
+          "attribution": "Hippobotus: leapt into Etna; a bronze slipper was thrown back",
+          "passage": "Hermippus tells us that Empedocles cured Panthea, a woman of Agrigentum, who had been given up by the physicians, and this was why he was offering sacrifice, and that those invited were about eighty in number. Hippobotus, again, asserts that, when he got up, he set out on his way to Etna; then, when he had reached it, he plunged into the fiery craters and disappeared, his intention being to confirm the report that he had become a god. Afterwards the truth was known, because one of his slippers was thrown up in the flames; it had been his custom to wear slippers of bronze. To this story Pausanias is made (by Heraclides) to take exception."
+        },
+        {
+          "citation": "PER-TLG0004-001-ENG2:8.2.73",
+          "attribution": "Fell from a carriage, broke his thigh, died in Megara",
+          "passage": "Moreover, from his abundant means he bestowed dowries upon many of the maidens of the city who had no dowry. No doubt it was the same means that enabled him to don a purple robe and over it a golden girdle, as Favorinus relates in his Memorabilia, and again slippers of bronze and a Delphic laurel-wreath. He had thick hair, and a train of boy attendants. He himself was always grave, and kept this gravity of demeanour unshaken. In such sort would he appear in public; when the citizens met him, they recognized in this demeanour the stamp, as it were, of royalty. But afterwards, as he was going in a carriage to Messene to attend some festival, he fell and broke his thigh; this brought an illness which caused his death at the age of seventy-seven. Moreover, his tomb is in Megara."
+        }
+      ]
+    },
+    {
+      "id": "D-08",
+      "title": "How did Pythagoras die?",
+      "doctrine": "Killed at a bean field, or starved at Metapontum.",
+      "status": "obscure but documented",
+      "note": "Burkert and Riedweg discuss the rival traditions; the bean story may originate with Neanthes.",
+      "falsifier": "A source showing the accounts are not independent.",
+      "sides": [
+        {
+          "citation": "PER-TLG0004-001-ENG2:8.1.39",
+          "attribution": "Killed by pursuers when he refused to cross a bean field",
+          "passage": "Pythagoras met his death in this wise. As he sat one day among his acquaintances at the house of Milo, it chanced that the house was set ablaze out of jealousy by one of the people who were not accounted worthy of admittance to his presence, though some say it was the work of the inhabitants of Croton anxious to safeguard themselves against the setting-up of a tyranny. Pythagoras was caught as he tried to escape; he got as far as a certain field of beans, where he stopped, saying he would be captured rather than cross it, and be killed rather than prate about his doctrines; and so his pursuers cut his throat. So also were murdered more than half of his disciples, to the number of forty or thereabouts; but a very few escaped, including Archippus of Tarentum and Lysis, already mentioned."
+        },
+        {
+          "citation": "PER-TLG0004-001-ENG2:8.1.40",
+          "attribution": "Dicaearchus and Heraclides: died of starvation at Metapontum",
+          "passage": "Dicaearchus, however, says that Pythagoras died a fugitive in the temple of the Muses at Metapontum after forty days’ starvation. Heraclides, in his Epitome of the Lives of Satyrus, says that, after burying Pherecydes at Delos, he returned to Italy and, when he found Cylon of Croton giving a luxurious banquet to all and sundry, retired to Metapontum to end his days there by starvation, having no wish to live longer. On the other hand, Hermippus relates that, when the men of Agrigentum and Syracuse were at war, Pythagoras and his disciples went out and fought in the van of the army of the Agrigentines, and, their line being turned, he was killed by the Syracusans as he was trying to avoid the beanfield; the rest, about thirty-five in number, were burned at the stake in Tarentum for trying to set up a government in opposition to those in power."
+        }
+      ]
+    },
+    {
+      "id": "D-09",
+      "title": "What shape is the earth? Anaximander, two doxographers",
+      "doctrine": "Spherical (Diogenes) or a pillar-like drum (Pseudo-Plutarch).",
+      "status": "established in modern scholarship",
+      "note": "Modern treatments regard Diogenes as suspect and the cylindrical earth as Anaximander's actual view.",
+      "falsifier": "A source earlier than the Roman doxographers.",
+      "sides": [
+        {
+          "citation": "PER-TLG0004-001-ENG2:2.1.1",
+          "attribution": "Diogenes: spherical, at the centre",
+          "passage": "Anaximander, the son of Praxiades, was a native of Miletus. He laid down as his principle and element that which is unlimited without defining it as air or water or anything else. He held that the parts undergo change, but the whole is unchangeable; that the earth, which is of spherical shape, lies in the midst, occupying the place of a centre; that the moon, shining with borrowed light, derives its illumination from the sun; further, that the sun is as large as the earth and consists of the purest fire. He was the first inventor of the gnomon and set it up for a sundial in Lacedaemon, as is stated by Favorinus in his Miscellaneous History, in order to mark the solstices and the equinoxes; he also constructed clocks to tell the time."
+        },
+        {
+          "citation": "PER-TLG0094-003-ENG2:3.10",
+          "attribution": "Pseudo-Plutarch: smooth stone pillar",
+          "passage": "Chapter X. OF THE FIGURE OF THE EARTH. THALES, the Stoics, and their followers say that the earth is globular. Anaximander, that it resembles a smooth stony pillar. Anaximenes, that it hath the shape of a table. Leucippus, of a drum. Democritus, that it is like a quoit in its surface, and hollow in the middle."
+        }
+      ]
+    },
+    {
+      "id": "D-10",
+      "title": "Of what is the soul made? Epicurus, two doxographers",
+      "doctrine": "Three components (Diogenes) or four (Pseudo-Plutarch, Aetius, Lucretius).",
+      "status": "established in modern scholarship",
+      "note": "The four-part scheme is the standard one in Aetius and Lucretius.",
+      "falsifier": "An Epicurean text showing the three-part summary is original.",
+      "sides": [
+        {
+          "citation": "PER-TLG0004-001-ENG2:10.1.63",
+          "attribution": "Diogenes: fine particles like breath with heat, plus a third",
+          "passage": "Next, keeping in view our perceptions and feelings (for so shall we have the surest grounds for belief), we must recognize generally that the soul is a corporeal thing, composed of fine particles, dispersed all over the frame, most nearly resembling wind with an admixture of heat, in some respects like wind, in others like heat. But, again, there is the third part which exceeds the other two in the fineness of its particles and thereby keeps in closer touch with the rest of the frame. And this is shown by the mental faculties and feelings, by the ease with which the mind moves, and by thoughts, and by all those things the loss of which causes death. Further, we must keep in mind that soul has the greatest share in causing sensation."
+        },
+        {
+          "citation": "PER-TLG0094-003-ENG2:4.2",
+          "attribution": "Pseudo-Plutarch: fire, air, breath and an unnamed fourth",
+          "passage": "Chapter II. OF THE SOUL. THALES first pronounced that the soul is that being which is in a perpetual motion, or that whose motion proceeds from itself. Pythagoras, that it is a number moving itself; he takes a number to be the same thing with a mind. Plato, that it is an intellectual substance moving itself, and that motion is in a numerical harmony. Aristotle, that it is the first actuality (ἐντελέχεια) of a natural organical body which has life potentially; and this actuality must be understood to be the same thing with energy or operation. Dicaearchus, that it is the harmony of the four elements. Asclepiades the physician, that it is the concurrent exercitation of the senses."
+        }
+      ]
+    },
+    {
+      "id": "D-11",
+      "title": "Plato's principles: two (God and matter) or three (God, matter, Idea)?",
+      "doctrine": "Diogenes gives Plato two universal principles in one place, but says he assumes the Ideas to be principles in another; the Timaeus distinguishes three.",
+      "status": "established in modern scholarship",
+      "note": "Scholarship treats Diogenes' two-principle scheme as Stoicized/Antiochan Platonism; doxographical modernization of Platonic tenets is discussed in the Stanford Encyclopedia entry on doxography.",
+      "falsifier": "A source showing Diogenes' two accounts come from one coherent scheme.",
+      "sides": [
+        {
+          "citation": "PER-TLG0004-001-ENG2:3.1.69",
+          "attribution": "Diogenes: two principles, God and matter",
+          "passage": "And the division from the centre to the circumference which is adjusted in harmony with the soul being thus determined, the soul knows that which is, and adjusts it proportionately because she has the elements proportionately disposed in herself. And when the circle of the Other revolves aright, the result is opinion; but from the regular motion of the circle of the Same comes knowledge. He set forth two universal principles, God and matter, and he calls God mind and cause; he held that matter is devoid of form and unlimited, and that composite things arise out of it; and that it was once in disorderly motion but, inasmuch as God preferred order to disorder, was by him brought together in one place."
+        },
+        {
+          "citation": "PER-TLG0004-001-ENG2:3.1.77",
+          "attribution": "Diogenes: the Ideas are causes and principles",
+          "passage": "For the two causes existed even before the world was made, as well as becoming in the third place, but they were not distinct, merely traces of them being found, and in disorder. When the world was made, they too acquired order. And out of all the bodies there are the universe was fashioned. He holds God, like the soul, to be incorporeal. For only thus is he exempt from change and decay. As already stated, he assumes the Ideas to be causes and principles whereby the world of natural objects is what it is."
+        },
+        {
+          "citation": "PER-TLG0059-031-ENG2:50",
+          "attribution": "Timaeus: that which becomes, that wherein, that wherefrom",
+          "passage": "Tim. But that wherein they are always, in appearance, coming severally into existence, and wherefrom in turn they perish, in describing that and that alone should we employ the terms this and that; whereas, in describing what is suchlike—hot, for instance, or white, or any of the opposite qualities, or any compounds thereof—we ought never to apply to it any of these terms. But we must bestir ourselves to explain this matter again yet more clearly. Now imagine that a man were to model all possible figures out of gold, and were then to proceed without cessation to remodel each of these into every other, then, if someone were to point to one of the figures and ask what it is, by far the safest reply, in point of truth, would be that it is gold; but as for the triangle and all the other figures which were formed in it, one should never describe them as being seeing that they change even while one is mentioning them; rather one should be content if the figure admits of even the title suchlike being applied to it with any safety. And of the substance which receives all bodies the same account must be given. It must be called always by the same name; for from its own proper quality it nev"
+        }
+      ]
+    },
+    {
+      "id": "D-12",
+      "title": "Does memory prove the Ideas? Diogenes says so; the Phaedo argues differently",
+      "doctrine": "Diogenes reports that Plato argued from memory to the existence of Ideas; in the Phaedo the Forms are a premise and recollection proves the soul's pre-existence.",
+      "status": "obscure but documented",
+      "note": "The Loeb notes compare it with Phaedo 96B and mark the fragment (Alcimus fr. 6) as generally condemned as spurious.",
+      "falsifier": "A Platonic passage arguing from memory to the Ideas in Diogenes' direction.",
+      "sides": [
+        {
+          "citation": "PER-TLG0004-001-ENG2:3.1.15",
+          "attribution": "Diogenes: memory is of something permanent, so Ideas exist",
+          "passage": "Now Plato in conceiving his theory of Ideas says: Since there is such a thing as memory, there must be ideas present in things, because memory is of something stable and permanent, and nothing is permanent except the ideas. For how, he says, could animals have survived unless they had apprehended the idea and had been endowed by Nature with intelligence to that end? As it is, they remember similarities and what their food is like, which shows that animals have the innate power of discerning what is similar. And hence they perceive others of their own kind. How then does Epicharmus put it?"
+        },
+        {
+          "citation": "PER-TLG0059-004-ENG2:76",
+          "attribution": "Phaedo: if the Forms exist, the soul existed before birth",
+          "passage": "Phaedo. For we found that it is possible, on perceiving a thing by the sight or the hearing or any other sense, to call to mind from that perception another thing which had been forgotten, which was associated with the thing perceived, whether like it or unlike it; so that, as I said, one of two things is true, either we are all born knowing these things and know them all our lives, or afterwards, those who are said to learn merely remember, and learning would then be recollection.That is certainly true, Socrates.Which then do you choose, Simmias? Were we born with the knowledge, or do we recollect afterwards things of which we had acquired knowledge before our birth?I cannot choose at this moment, Socrates.How about this question? You can choose and you have some opinion about it: When a man knows, can he give an account of what he knows or not?Certainly he can, Socrates.And do you think that everybody can give an account of the matters about which we have just been talking?I wish they might, said Simmias; but on the contrary I fear that tomorrow, at this time, there will be no longer any man living who is able to do so properly. Then, Simmias, you do not think all men know these "
+        }
+      ]
+    }
+  ]
+}

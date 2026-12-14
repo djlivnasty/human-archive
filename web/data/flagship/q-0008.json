@@ -1,0 +1,35 @@
+{
+  "id": "Q-0008",
+  "title": "PHerc. 1667: goods, evils and the limits of happiness",
+  "pack": "3500k",
+  "query": "What does PHerc. 1667 (col. 20) say about goods, evils and happiness, and which part of the statement is restored rather than preserved?",
+  "answer": "[VC-PHERC1667:col.20] states that, such being the goods for us, “even from the things that are opposed to evils there will be neither anything good—nor beautiful—nor anything bad—nor ugly—, nor happiness …”\n\nThe securely preserved contrast is between good/beautiful and bad/ugly. The final item, “nor happiness” (τὸ εὐδαιμονεῖν), is the restored/uncertain part: line 11 is marked “perhaps τὸ εὐδαιμονεῖν,” and Hammerstaedt proposed instead [ἐπιταθήσεται ἢ ἀνεθήσεται] [VC-PHERC1667:col.20].",
+  "citations": [
+    "VC-PHERC1667:col.20",
+    "VC-PHERC1667:col.20"
+  ],
+  "gate": {
+    "aggregate_badge": "green",
+    "min_support": 0.9969,
+    "mean_support": 0.9969,
+    "results": [
+      {
+        "citation": "VC-PHERC1667:col.20",
+        "badge": "green",
+        "support": 0.9969,
+        "normalized_score": 0.795,
+        "resolved": true
+      }
+    ]
+  },
+  "metrics": {
+    "citation_recall": 1.0,
+    "citation_precision": 1.0,
+    "fact_recall": 1.0,
+    "answer_f1": 0.4667,
+    "latency_s": 50.04,
+    "prompt_tokens": 3091638,
+    "cached_tokens": 3091584
+  },
+  "provenance": "subq-savant-1.4, base arm, 3500k pack; citations audited by subq-snap-1.3"
+}

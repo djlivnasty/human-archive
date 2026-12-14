@@ -1,0 +1,211 @@
+{
+  "id": "Q-0010",
+  "title": "Eclipse records: Greek explanation vs Assyrian ritual",
+  "pack": "3500k",
+  "query": "Compare how the Greek sources explain and respond to eclipses with how the Assyrian scholars do. What does each treat as the cause, and what action follows?",
+  "answer": "## Greek sources\n\n**Cause: a physical event.**  \nThe Greek philosophers in the archive explain eclipses by interposition, shadow, or extinction of light, not by a divine sign:\n\n- Thales is said to have been “the first to predict eclipses of the sun” [PER-TLG0004-001-ENG2:1.1.23]; and he affirmed that a solar eclipse is caused by the moon running between the sun and the earth [PER-TLG0004-001-ENG2:2.24.1].\n- Anaximander says the moon shines with borrowed light from the sun [PER-TLG0004-001-ENG2:2.1.1], and that its eclipse is due to the turning of its fiery wheel [PER-TLG0004-001-ENG2:2.25.1].\n- Anaximenes explains a lunar eclipse as the mouth of the hollow wheel being stopped [PER-TLG0004-001-ENG2:2.29.1].\n- Epicurus allows several explanations: an eclipse may be due to the extinction of light, or to the interposition of something else, “whether it be the earth or some other invisible body like it” [PER-TLG0004-001-ENG2:10.1.96].\n- The Stoics say the sun is eclipsed when the moon passes in front of it, and the moon when she falls into the earth’s shadow, which is why lunar eclipses occur at full moon [PER-TLG0004-001-ENG2:7.1.146].\n- The Egyptians, in the summary given, hold that the moon is eclipsed when it falls into the earth’s shadow [PER-TLG0004-001-ENG2:1.prol.11].\n- Plutarch’s account of Isis and Osiris likewise treats the eclipse as the moon falling into the earth’s shadow at the full, or hiding the sun at the new moon [PER-TLG0007-089-ENG4:44].\n\n**Action that follows.**  \nThe Greek material here is chiefly explanatory and predictive: Thales’ prediction is cited as a mark of astronomical knowledge [PER-TLG0004-001-ENG2:1.1.23]. The one narrative response is different: when a lunar eclipse occurred before the Athenians were to depart, Nicias, “addicted to superstition,” delayed for the period of thrice nine days appointed by the soothsayers, and the Athenians stayed [PER-TLG0003-001-ENG4:7.50.4]. Thucydides also records a solar eclipse simply as an event of the war year [PER-TLG0003-001-ENG4:2.28.1].\n\n## Assyrian scholars\n\n**Cause: a sign, not a physical mechanism.**  \nThe Assyrian reports and omen texts in the archive do not discuss the moon’s interposition or the earth’s shadow. They treat the eclipse as a portent whose meaning depends on the circumstances:\n\n- A report gives the interpretation according to month, day, watch and region: “Iyyar (II) means Elam, the 14th day means Elam, the morning watch means [Elam]”; and “That it set darkly refers to the ending of the dynasty of the Westland” [ORA-SAA-08-P238060:tr.1].\n- The omen collections likewise give consequences: “If (the moon) makes an eclipse in Adar (XII) from the 1st to the 30th day: the reign of the king will end; there will be hostility in the land” [ORA-SAA-08-P237852:tr.r.1].\n- Observations record accompanying planets rather than causes: “The planets Jupiter and Venus were present during the eclipse, until it cleared. With the king, my lord, (all) is well; it is evil for the Westland” [ORA-SAA-10-P334278:tr.12].\n\n**Action that follows.**  \nThe actions are watchful reporting, interpretation, and ritual protection of the king:\n\n- Watch and report: “We will keep the watch twice... Thus we will keep the watch of the sun for 2 months” [ORA-SAA-10-P334485:tr.r.1]; and “the eclipse did not occur. I shall look again on the 29th and write (to the king)” [ORA-SAA-10-P334485:tr.r.11].\n- Explain the report before the king: “Akkullanu will read and explain [the report] on the lunar [eclipse] [be]fore the king” [ORA-SAA-10-P334489:tr.r.3].\n- Reassure the king when the eclipse does not concern him: “The great gods who dwell in the city of the king, my lord, covered the sky and did not show the eclipse, so that the king would know that this eclipse does not concern the king, my lord, and his country. The king can be glad” [ORA-SAA-10-P237880:tr.r.6]. The same report notes that an eclipse not seen in the capital “has passed by,” the capital being where the king resides [ORA-SAA-10-P237880:tr.3].\n- Reassure by noting the planets: “The king sho[uld not] be afraid of this eclipse! The planets Jupiter, Venus and [Sa]turn were present [during the eclipse]” [ORA-SAA-10-P334489:tr.4].\n- Ritual and substitute measures: “When the moon will have made the eclipse, let the king write, and let (someone) cut dikes in Babylonia at night as substitute for the king; nobody [must] hear (it)” [ORA-SAA-08-P237852:tr.r.5]. The same text frames the observation as done “for the well-being of the king, the city, and his people” [ORA-SAA-08-P237852:tr.r.3].\n- When there was no eclipse, the scholar can give a guarantee: “I guarantee it seven times, an eclipse will not take place. I have written a definitive word to the king” [ORA-SAA-08-P238064:tr.r.1].\n\nIn short, the Greek entries in the archive explain an eclipse naturally and, at most, record prediction or superstitious delay; the Assyrian entries treat it as an omen and respond with observation, report, interpretation, reassurance, and apotropaic or substitute-king ritual.",
+  "citations": [
+    "PER-TLG0004-001-ENG2:1.1.23",
+    "PER-TLG0004-001-ENG2:2.24.1",
+    "PER-TLG0004-001-ENG2:2.1.1",
+    "PER-TLG0004-001-ENG2:2.25.1",
+    "PER-TLG0004-001-ENG2:2.29.1",
+    "PER-TLG0004-001-ENG2:10.1.96",
+    "PER-TLG0004-001-ENG2:7.1.146",
+    "PER-TLG0004-001-ENG2:1.prol.11",
+    "PER-TLG0007-089-ENG4:44",
+    "PER-TLG0004-001-ENG2:1.1.23",
+    "PER-TLG0003-001-ENG4:7.50.4",
+    "PER-TLG0003-001-ENG4:2.28.1",
+    "ORA-SAA-08-P238060:tr.1",
+    "ORA-SAA-08-P237852:tr.r.1",
+    "ORA-SAA-10-P334278:tr.12",
+    "ORA-SAA-10-P334485:tr.r.1",
+    "ORA-SAA-10-P334485:tr.r.11",
+    "ORA-SAA-10-P334489:tr.r.3",
+    "ORA-SAA-10-P237880:tr.r.6",
+    "ORA-SAA-10-P237880:tr.3",
+    "ORA-SAA-10-P334489:tr.4",
+    "ORA-SAA-08-P237852:tr.r.5",
+    "ORA-SAA-08-P237852:tr.r.3",
+    "ORA-SAA-08-P238064:tr.r.1"
+  ],
+  "gate": {
+    "aggregate_badge": "red",
+    "min_support": 0.8531,
+    "mean_support": 0.983,
+    "results": [
+      {
+        "citation": "PER-TLG0004-001-ENG2:1.1.23",
+        "badge": "amber",
+        "support": 0.9169,
+        "normalized_score": 0.5432,
+        "resolved": true
+      },
+      {
+        "citation": "PER-TLG0004-001-ENG2:2.24.1",
+        "badge": "red",
+        "support": null,
+        "normalized_score": null,
+        "resolved": false
+      },
+      {
+        "citation": "PER-TLG0004-001-ENG2:2.1.1",
+        "badge": "amber",
+        "support": 0.9642,
+        "normalized_score": 0.5063,
+        "resolved": true
+      },
+      {
+        "citation": "PER-TLG0004-001-ENG2:2.25.1",
+        "badge": "red",
+        "support": null,
+        "normalized_score": null,
+        "resolved": false
+      },
+      {
+        "citation": "PER-TLG0004-001-ENG2:2.29.1",
+        "badge": "red",
+        "support": null,
+        "normalized_score": null,
+        "resolved": false
+      },
+      {
+        "citation": "PER-TLG0004-001-ENG2:10.1.96",
+        "badge": "green",
+        "support": 0.9983,
+        "normalized_score": 0.8135,
+        "resolved": true
+      },
+      {
+        "citation": "PER-TLG0004-001-ENG2:7.1.146",
+        "badge": "green",
+        "support": 0.9776,
+        "normalized_score": 0.7683,
+        "resolved": true
+      },
+      {
+        "citation": "PER-TLG0004-001-ENG2:1.prol.11",
+        "badge": "green",
+        "support": 0.995,
+        "normalized_score": 0.8856,
+        "resolved": true
+      },
+      {
+        "citation": "PER-TLG0007-089-ENG4:44",
+        "badge": "green",
+        "support": 0.9963,
+        "normalized_score": 0.8877,
+        "resolved": true
+      },
+      {
+        "citation": "PER-TLG0003-001-ENG4:7.50.4",
+        "badge": "green",
+        "support": 0.9965,
+        "normalized_score": 0.8392,
+        "resolved": true
+      },
+      {
+        "citation": "PER-TLG0003-001-ENG4:2.28.1",
+        "badge": "amber",
+        "support": 0.8531,
+        "normalized_score": 0.661,
+        "resolved": true
+      },
+      {
+        "citation": "ORA-SAA-08-P238060:tr.1",
+        "badge": "green",
+        "support": 0.9971,
+        "normalized_score": 0.8534,
+        "resolved": true
+      },
+      {
+        "citation": "ORA-SAA-08-P237852:tr.r.1",
+        "badge": "green",
+        "support": 0.9974,
+        "normalized_score": 0.8864,
+        "resolved": true
+      },
+      {
+        "citation": "ORA-SAA-10-P334278:tr.12",
+        "badge": "green",
+        "support": 0.9994,
+        "normalized_score": 0.9412,
+        "resolved": true
+      },
+      {
+        "citation": "ORA-SAA-10-P334485:tr.r.1",
+        "badge": "amber",
+        "support": 0.9786,
+        "normalized_score": 0.5251,
+        "resolved": true
+      },
+      {
+        "citation": "ORA-SAA-10-P334485:tr.r.11",
+        "badge": "green",
+        "support": 0.9993,
+        "normalized_score": 0.9635,
+        "resolved": true
+      },
+      {
+        "citation": "ORA-SAA-10-P334489:tr.r.3",
+        "badge": "green",
+        "support": 0.9973,
+        "normalized_score": 0.8926,
+        "resolved": true
+      },
+      {
+        "citation": "ORA-SAA-10-P237880:tr.r.6",
+        "badge": "green",
+        "support": 0.9993,
+        "normalized_score": 0.9499,
+        "resolved": true
+      },
+      {
+        "citation": "ORA-SAA-10-P237880:tr.3",
+        "badge": "green",
+        "support": 0.9987,
+        "normalized_score": 0.9002,
+        "resolved": true
+      },
+      {
+        "citation": "ORA-SAA-10-P334489:tr.4",
+        "badge": "green",
+        "support": 0.9993,
+        "normalized_score": 0.9663,
+        "resolved": true
+      },
+      {
+        "citation": "ORA-SAA-08-P237852:tr.r.5",
+        "badge": "green",
+        "support": 0.9991,
+        "normalized_score": 0.9265,
+        "resolved": true
+      },
+      {
+        "citation": "ORA-SAA-08-P237852:tr.r.3",
+        "badge": "green",
+        "support": 0.9984,
+        "normalized_score": 0.8935,
+        "resolved": true
+      },
+      {
+        "citation": "ORA-SAA-08-P238064:tr.r.1",
+        "badge": "green",
+        "support": 0.9988,
+        "normalized_score": 0.9743,
+        "resolved": true
+      }
+    ]
+  },
+  "metrics": {
+    "citation_recall": 1.0,
+    "citation_precision": 0.1739,
+    "fact_recall": 0.8,
+    "answer_f1": 0.159,
+    "latency_s": 113.41,
+    "prompt_tokens": 3091636,
+    "cached_tokens": 3091584
+  },
+  "provenance": "subq-savant-1.4, base arm, 3500k pack; citations audited by subq-snap-1.3"
+}

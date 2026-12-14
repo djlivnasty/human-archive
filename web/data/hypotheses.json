@@ -1,0 +1,611 @@
+{
+  "generated_from": "web/data/flagship",
+  "note": "Hypotheses are evidence-audited interpretations, not recovered text. Status comes from the Snap aggregate badge; confidence from per-citation support.",
+  "counts": {
+    "contested": 2,
+    "unresolved": 4,
+    "supported": 3
+  },
+  "hypotheses": [
+    {
+      "id": "H-ARISTO",
+      "title": "PHerc. 1667 belongs to the Stoic circle of Chrysippus",
+      "claim": "The PHerc. 1667 treatise belongs to the Stoic circle of Chrysippus: it names Aristocreon, and Chrysippus addressed works to Aristocreon.",
+      "query": "Does the archive connect PHerc. 1667 to Chrysippus?",
+      "status": "contested",
+      "badge": "amber",
+      "confidence": {
+        "min": 0.9644,
+        "mean": 0.9699
+      },
+      "citations": [
+        {
+          "citation": "VC-PHERC1667:col.22",
+          "resolved": true,
+          "badge": "amber",
+          "support": 0.9754,
+          "passage": "col. 22 transcription: lost margin ̣ων ε̣ἰ̣ςέτι ςυνα̣ ̣ ̣ ̣ ̣[ ̣ ̣] ̣ ̣ Ἀριςτοκ̣ρέω̣ν τα̣ ̣ ̣ ̣ ̣ ̣ ̣ ̣( ̣) τ̣οῖς ἐ̣χομένοις̣ ̣ ̣ note: 1 ςυνα̣γ̣ or ςυνα̣π̣ 2-3 perhaps τὰ̣ς̣ β̣ί|β̣λ̣ο̣υ̣ς̣?\\ Janko 3-4 β̣ι̣|[βλίοις]? Blank translation: « ... still ... Aristocreon [nominative/vocative] ... to the following ... »"
+        },
+        {
+          "citation": "PER-TLG0004-001-ENG2:7.7.197",
+          "resolved": true,
+          "badge": "amber",
+          "support": 0.9644,
+          "passage": "To those who solve the Mentiens by dissecting it, addressed to Aristocreon, two books. Proofs showing that Indefinite Arguments ought not to be dissected, one book. Reply to Objections urged against those who condemn the Dissection of Indefinite Arguments, addressed to Pasylus, three books. Solution in the Style of the Ancients, addressed to Dioscurides, one book. On the Solution of the Mentiens, addressed to Aristocreon, three books. Solutions of the Hypothetical Arguments of Hedylus, addressed to Aristocreon and Apollas, one book. Seventh series: To those who maintain that the Premisses of the Mentiens are false, one book. Of the Sceptic who denies, addressed to Aristocreon, two books. Negative Arguments, to serve as Logical Exercises, one book. Of the Argument from Small Increments, addressed to Stesagoras, two books. Of the Arguments affecting Ordinary Suppositions and on those who are Inactive or Silent, addressed to Onetor, two books. Of the Fallacy of the Veiled Person, addressed to Aristobulus, two books."
+        }
+      ],
+      "unresolved": [],
+      "metrics": {},
+      "provenance": "curated hypothesis, 3500k archive; citations audited by subq-snap-1.3",
+      "pack": "3500k"
+    },
+    {
+      "id": "H-ATTR-PHERC1667-COL16",
+      "title": "VC-PHERC1667:col.16: a parallel in Plato",
+      "claim": "The argument of VC-PHERC1667:col.16 has a substantive parallel in Plato.",
+      "query": "Which author is the closest parallel to VC-PHERC1667:col.16?",
+      "status": "unresolved",
+      "badge": "red",
+      "confidence": {
+        "min": 0.0525,
+        "mean": 0.0977
+      },
+      "citations": [
+        {
+          "citation": "VC-PHERC1667:col.16",
+          "resolved": true,
+          "badge": "red",
+          "support": 0.0525,
+          "passage": "col. 16 transcription: lost margin γέ-] γονε̣ν, δ̣ι̣[ὰ τὴν φρό]νη- ς̣ι̣ν̣ ἐ̣γ̣γίζους̣ι̣ τῆς ςυντελείας. ἀ[π]ὸ̣ τού- 5 των δὲ μεταβα̣ί- ν̣ουςα ἐπὶ τὸ μι̣κ̣ρ̣όν, τὰ μὲν καθ’ αὑτὴν ἐν ἡμῖν ςυντετέλε- κεν πάντα οὐ δ̣υ̣να- 10 μένη ς̣υμπληρῶ\\ι\\- ςαι τὴν φύς̣ιν, πα- ρέδωκε δὲ ὑπὸ πρα- note: 12 ὑπὸ πρα||[γμάτων or ὑπὸ πρά||[ξεως translation: « ... happened, by means of wisdom they approach completion. Moving from these things to the small [detail?], it [a τέχνη?] has accomplished within us all that pertains to it, even though it cannot fully complete [our?] nature, and it provided ... »"
+        },
+        {
+          "citation": "PER-TLG0059-035-ENG2:987",
+          "resolved": true,
+          "badge": "red",
+          "support": 0.054,
+          "passage": "Ath. for it was an ancient custom that nurtured those who first remarked these things owing to the fairness of the summer season which Egypt and Syria amply possess, so that they constantly beheld the whole mass, one may say, of stars revealed to their sight, since they had got then, continually without obstruction of clouds and rains in the sky; whence they have emerged in every direction and in ours likewise, after having been examined for thousands of years, nay, for an infinite time. And therefore we should not hesitate to include them in the scope of our laws; for to have divine things lacking honor, while other things are honored, is clearly a sign of witlessness; and as to their having got no names, the cause of it should be stated as we have done. For indeed they have received titles of gods: thus, that Lucifer, or Hesperus (which is the same), should almost belong to Aphrodite, is reasonable, and quite befitting a Syrian lawgiver ; and that that which follows the same course as the sun and this together should almost belong to Hermes. Let us also note three motions of bodies travelling to the right with the moon and the sun. One must be mentioned, the eighth, which we may especially address as the world-order, and which travels in opposition to the whole company of the others, not impelling them, as might appear to mankind in the scant knowledge that they have of these matters. But we are bound to state, and do state, so much as adequate knowledge tells us. For real wisdom shows herself in some such way as this to him who has got even a little share of right and divine meditation. And now there remain three stars, of which one is distinguished from the others by its slowness, and some speak of it under the title of Saturn; the next after it in slowness is to be cited as Jupiter; and the next after this, as Mars, which has the ruddiest hue of all. Nothing in all this is hard to understand when someone expresses it; but it is through learning, as we declare, that one must believe it. But there is one point which every Greek should bear in mind—that of all Greeks we have a situation which is about the most favorable to human excellence. The praiseworthy thing in it that we have to mention is that it may be taken as midway between a wintry and a summery climate; and our climate, being inferior in its summer to that in the region over there, as we said, has been so much later in imparting the cognizance of these cosmic deities. And let us note that whatever Greeks acquire from foreigners is finally turned by them into something nobler;"
+        },
+        {
+          "citation": "PER-TLG0059-035-ENG2:973",
+          "resolved": true,
+          "badge": "red",
+          "support": 0.1867,
+          "passage": "Cl. True to our agreement, good sir, we have come all three—you and I and Megillus here—to consider in what terms we ought to describe that part of understanding which we say produces, when it so intends, the most excellent disposition of the human being for wisdom which is possible for man. For we claim that we have described all the other matters connected with law-giving; but the most important thing for us to discover and state—what it is that mortal man should learn in order to be wise—this we have neither stated nor discovered. Let us, however, now try to make good this defect: else we shall practically leave incomplete the quest on which we all set out, with the purpose of making our subject clear from beginning to end. Ath. My dear Cleinias, you are quite right, yet I think you are about to hear a strange statement; and, in a sense, one that is not so strange either. For many on becoming acquainted with life have the same account to give—that the human race will not be blessed or happy. So follow me now and apprehend if you conceive me, as well as them, to be giving a proper account of this matter. I say it is impossible for men to be blessed and happy, except a few; that is, so long as we are living: I limit it to that. But one may rightly hope to attain after death all the things for whose sake one may strive both in life to live as nobly as one can and in death to find a noble end. What I say is no subtle doctrine, but a thing that all of us, Greeks and foreigners alike, in some way perceive—that from the beginning existence is difficult for every live creature: first, partaking of the state of things conceived, then again, being born, and further, being reared and educated—all these processes involve a vast amount of toil, we all agree."
+        }
+      ],
+      "unresolved": [],
+      "metrics": {},
+      "provenance": "attribution-generated hypothesis (dense, english-only); ranking score 0.5839; citations audited by subq-snap-1.3",
+      "pack": "3500k"
+    },
+    {
+      "id": "H-ATTR-PHERC1667-COL18",
+      "title": "VC-PHERC1667:col.18: a parallel in Plato",
+      "claim": "The argument of VC-PHERC1667:col.18 has a substantive parallel in Plato.",
+      "query": "Which author is the closest parallel to VC-PHERC1667:col.18?",
+      "status": "unresolved",
+      "badge": "red",
+      "confidence": {
+        "min": 0.0743,
+        "mean": 0.2416
+      },
+      "citations": [
+        {
+          "citation": "VC-PHERC1667:col.18",
+          "resolved": true,
+          "badge": "red",
+          "support": 0.0743,
+          "passage": "col. 18 transcription: lost margin περὶ ἐ-] κείνην τ̣ὴ̣[ν φ]ρόνη- ςιν οὖςαν, καὶ περὶ αὐ- τὴν εἶναι, τοῦτον δὲ 5 περὶ τὰς βαναύςους ὄντα τέχν̣α̣ς̣ ἀ̣πολε- λεῖφθαι πολὺ τοῦ τοι- ούτου καὶ ὥςπερ χω- λὸν τὸ τεχνικὸν ἔ- 10 χειν καὶ ἐνλελειμ- μένον, τοιοῦτό τι μοι δοκεῖ καὶ ἐπὶ τῶν translation: « [If we say that] ... being wisdom about that [or being ... about that wisdom], is also about it, whereas this [person?] that deals with banausic arts is far behind from such a thing and has technical competence that is, so to speak, lame and lacking, something similar seems to me also in regard to ... »"
+        },
+        {
+          "citation": "PER-TLG0059-023-ENG2:460",
+          "resolved": true,
+          "badge": "red",
+          "support": 0.4034,
+          "passage": "Gorg. Why, I suppose, Socrates, if he happens not to know these things he will learn them too from me. Soc. Stop there: I am glad of that statement. If you make a man a rhetorician he must needs know what is just and unjust either previously or by learning afterwards from you. Gorg. Quite so. Soc. Well now, a man who has learnt building is a builder, is he not? Gorg. Yes. Soc. And he who has learnt music, a musician? Gorg. Yes. Soc. Then he who has learnt medicine is a medical man, and so on with the rest on the same principle; anyone who has learnt a certain art has the qualification acquired by his particular knowledge? Gorg. Certainly. Soc. And so, on this principle, he who has learnt what is just is just? Gorg. Absolutely, I presume. Soc. And the just man, I suppose, does what is just. Gorg. Yes. Soc. Now the just man must wish to do what is just? Gorg. Apparently. Soc. Hence the just man will never wish to act unjustly? Gorg. That must needs be so. Soc. But it follows from our statements that the rhetorician must be just. Gorg. Yes. Soc. Hence the rhetorician will never wish to do wrong. Gorg. Apparently not. Soc. Then do you remember saying a little while ago that we ought not to complain against the trainers or expel them from our cities, if a boxer makes not merely use, but an unfair use, of his boxing? So in just the same way, if an orator uses his rhetoric unfairly, we should not complain against his teacher or banish him from our city, but the man who does the wrong and misuses his rhetoric. Was that said or not? Gorg. It was. Soc. But now we find that this very person, the rhetorician, could never be guilty of wrongdoing, do we not? Gorg. We do. Soc. And in our first statements, Gorgias, we said that rhetoric dealt with speech, not on even and odd, but on the just and unjust, did we not? Gorg. Yes."
+        },
+        {
+          "citation": "PER-TLG0059-029-ENG2:410",
+          "resolved": true,
+          "badge": "red",
+          "support": 0.247,
+          "passage": "Cleit. Now when we were at this point in the argument and at our wits’ end, the bystanders were ready to fall upon the man and to cry that the argument had circled round to the same point as at first; and they declared that: Medicine also is a kind of unanimity, as are all the arts, and they are able to explain what it is they deal with; but as for the justice or unanimity which you talk of, it has no comprehension of what its own aim is, and what the effect of it is remains quite obscure. Finally, Socrates, I put these questions to you yourself also, and you told me that it belonged to justice to injure one’s enemies and to do well to one’s friends. But later on it appeared that the just man never injures anyone, for in all his acts he aims at benefiting all. So after repeated questionings—not once only or twice but spending quite a long time at it—I gave it up, concluding that though you were better than any man at the task of exhorting men to devote themselves to virtue, yet of these two alternatives one must be true: either you are capable of effecting thus much only and nothing more,—a thing which might happen also in respect of any other art whatsoever, as for example a man who was no steersman might practice composing an eulogy of that art as one of high value to mankind, and so too with all the other arts; so against you too one might perhaps bring the same charge in regard to justice, that you are none the more an expert about justice because you eulogize it finely. Not that this is the complaint I make myself; but it must be one or other of these two alternatives,—either you do not possess the knowledge or else you refuse to let me share it. Consequently, methinks I will betake myself, in my perplexity, to Thrasymachus and to everyone else I can. However, if you are really willing to refrain at last from addressing to me these hortatory discourses, and just as you would have followed up the hortatory discourse, suppose you had been exhorting me in respect of gymnastics that I should not neglect my body, by explaining the nature of the body and the nature of the treatment it requires—so let the same course be followed in the present case. Assume that Cleitophon agrees that it is ridiculous to expend care on everything else and to neglect the soul, for the sake of which all the other labour is incurred; and suppose also that I have made all the other subsequent statements which I rehearsed just now. And I entreat you, as I speak, by no means to act otherwise, lest I should do, as I do now, praise you in part to Lysias and to the others, and also in part blame you. For I shall maintain, Socrates, that while you are of untold value to a man who has not been exhorted, to him who has been exhorted you are almost an actual hindrance in the way of his attaining the goal of virtue and becoming a happy man."
+        }
+      ],
+      "unresolved": [],
+      "metrics": {},
+      "provenance": "attribution-generated hypothesis (dense, english-only); ranking score 1.3597; citations audited by subq-snap-1.3",
+      "pack": "3500k"
+    },
+    {
+      "id": "H-PARIS4",
+      "title": "PHerc. Paris 4 argues in Epicurean fashion about pleasure",
+      "claim": "The surviving PHerc. Paris 4 excerpts argue, in Epicurean fashion, about pleasure and whether abundant goods are more pleasant than scarce ones.",
+      "query": "What kind of text are the PHerc. Paris 4 excerpts?",
+      "status": "unresolved",
+      "badge": "red",
+      "confidence": {
+        "min": 0.0338,
+        "mean": 0.6089
+      },
+      "citations": [
+        {
+          "citation": "VC-PHERCPARIS4:col.-8",
+          "resolved": true,
+          "badge": "amber",
+          "support": 0.9708,
+          "passage": "col. -8 transcription: ...]ι̣μ̣εν τοὺς̣ [πα]ρ̣[ὰ Ξ]ε- νοφάντωι το̣ιούτου[ς, ὃ καὶ ὑπ’ ἄ̣λλων δοκεῖ 5 γείνεςθαι, παραπλη- ςίως δ̣’ ο̣ὐδὲ παρ̣’ ἑτέρωι ἴδι̣ον το̣ῦ δ̣οκοῦ̣ντος̣ εἶναι καὶ παρὰ πλε̣ί- ος̣ι̣ν̣ ἥδιο̣ν, ἀλλ’ ὡ̣ς̣ καὶ 10 ἐ̣π̣ὶ τῶν βρω̣μ̣άτ̣ων ο̣ὐ̣κ ἤδ̣η τὰ ςπάνια πάντως̣ καὶ ἡδ̣ίω τῶν δ̣αψιλῶν̣ ε̣ἶναι̣ 14 νομίζ̣ο̣με̣ν· οὐ γ̣ὰρ̣ translation: « ... as too in the case of food, we do not right away believe things that are scarce to be absolutely more pleasant than those which are abundant. »"
+        },
+        {
+          "citation": "VC-PHERCPARIS4:col.-2",
+          "resolved": true,
+          "badge": "amber",
+          "support": 0.8221,
+          "passage": "col. -2 transcription: ἑ̣κάςτης κριτηρίων θεωροῦνται. πρὸς δὲ οὔτε καθόλου περὶ 5 ἡδονῆς ἐχόντων τι λέγειν οὔτε περὶ τῆς κατὰ μ̣έ̣ρο̣ς̣, ὅ̣τε ὡ- 8 ριςμένον τι, ἀλλ’ οὖν translation: « ... the adversaries have nothing to say about pleasure, either in general or in particular, when it is a question of definition. »"
+        },
+        {
+          "citation": "VC-PHERCPARIS4:col.-1",
+          "resolved": true,
+          "badge": "red",
+          "support": 0.0338,
+          "passage": "col. -1 transcription: ὰρ ἀπ̣εχόμ̣ε̣θ̣α̣ τὰ μὲν κρίνειν, τὰ δὲ κατέχειν καὶ ἐμφαί νoιθ’ ἡμῖν ἀληθῆ λέ- 5 γειν ὥςπερ πολλά̣κις ἂν ἐ̣μφανε̣ίη̣{ι}. translation: « ... for we do [not] refrain from questioning some things, but understanding/remembering others. And may it be evident to us to say true things, as they might have often appeared evident! »"
+        }
+      ],
+      "unresolved": [],
+      "metrics": {},
+      "provenance": "curated hypothesis, herculaneum archive; citations audited by subq-snap-1.3",
+      "pack": "herculaneum"
+    },
+    {
+      "id": "H-PLATO",
+      "title": "PHerc. 1667 on wisdom parallels Plato's Laws",
+      "claim": "The account of wisdom and human completion in PHerc. 1667 parallels Plato's discussion in the Laws of the most excellent disposition of a human being for wisdom.",
+      "query": "Is PHerc. 1667's phronesis argument parallel to Plato?",
+      "status": "contested",
+      "badge": "amber",
+      "confidence": {
+        "min": 0.7304,
+        "mean": 0.8354
+      },
+      "citations": [
+        {
+          "citation": "VC-PHERC1667:col.16",
+          "resolved": true,
+          "badge": "amber",
+          "support": 0.7304,
+          "passage": "col. 16 transcription: lost margin γέ-] γονε̣ν, δ̣ι̣[ὰ τὴν φρό]νη- ς̣ι̣ν̣ ἐ̣γ̣γίζους̣ι̣ τῆς ςυντελείας. ἀ[π]ὸ̣ τού- 5 των δὲ μεταβα̣ί- ν̣ουςα ἐπὶ τὸ μι̣κ̣ρ̣όν, τὰ μὲν καθ’ αὑτὴν ἐν ἡμῖν ςυντετέλε- κεν πάντα οὐ δ̣υ̣να- 10 μένη ς̣υμπληρῶ\\ι\\- ςαι τὴν φύς̣ιν, πα- ρέδωκε δὲ ὑπὸ πρα- note: 12 ὑπὸ πρα||[γμάτων or ὑπὸ πρά||[ξεως translation: « ... happened, by means of wisdom they approach completion. Moving from these things to the small [detail?], it [a τέχνη?] has accomplished within us all that pertains to it, even though it cannot fully complete [our?] nature, and it provided ... »"
+        },
+        {
+          "citation": "PER-TLG0059-035-ENG2:973",
+          "resolved": true,
+          "badge": "green",
+          "support": 0.9404,
+          "passage": "Cl. True to our agreement, good sir, we have come all three—you and I and Megillus here—to consider in what terms we ought to describe that part of understanding which we say produces, when it so intends, the most excellent disposition of the human being for wisdom which is possible for man. For we claim that we have described all the other matters connected with law-giving; but the most important thing for us to discover and state—what it is that mortal man should learn in order to be wise—this we have neither stated nor discovered. Let us, however, now try to make good this defect: else we shall practically leave incomplete the quest on which we all set out, with the purpose of making our subject clear from beginning to end. Ath. My dear Cleinias, you are quite right, yet I think you are about to hear a strange statement; and, in a sense, one that is not so strange either. For many on becoming acquainted with life have the same account to give—that the human race will not be blessed or happy. So follow me now and apprehend if you conceive me, as well as them, to be giving a proper account of this matter. I say it is impossible for men to be blessed and happy, except a few; that is, so long as we are living: I limit it to that. But one may rightly hope to attain after death all the things for whose sake one may strive both in life to live as nobly as one can and in death to find a noble end. What I say is no subtle doctrine, but a thing that all of us, Greeks and foreigners alike, in some way perceive—that from the beginning existence is difficult for every live creature: first, partaking of the state of things conceived, then again, being born, and further, being reared and educated—all these processes involve a vast amount of toil, we all agree."
+        }
+      ],
+      "unresolved": [],
+      "metrics": {},
+      "provenance": "curated hypothesis, 3500k archive; citations audited by subq-snap-1.3",
+      "pack": "3500k"
+    },
+    {
+      "id": "Q-0001",
+      "title": "PHerc. 1667: phronesis and the completion of human nature",
+      "claim": "PHerc. 1667: phronesis and the completion of human nature",
+      "query": "In PHerc. 1667, how does the surviving argument connect practical wisdom (phronesis) with the completion of human nature? Reconstruct the position from the columns that discuss it and mark which steps rest on lacunose text.",
+      "status": "supported",
+      "badge": "green",
+      "confidence": {
+        "min": 0.8784,
+        "mean": 0.963
+      },
+      "citations": [
+        {
+          "citation": "VC-PHERC1667:col.16",
+          "resolved": true,
+          "badge": "green",
+          "support": 0.9975,
+          "passage": "col. 16 transcription: lost margin γέ-] γονε̣ν, δ̣ι̣[ὰ τὴν φρό]νη- ς̣ι̣ν̣ ἐ̣γ̣γίζους̣ι̣ τῆς ςυντελείας. ἀ[π]ὸ̣ τού- 5 των δὲ μεταβα̣ί- ν̣ουςα ἐπὶ τὸ μι̣κ̣ρ̣όν, τὰ μὲν καθ’ αὑτὴν ἐν ἡμῖν ςυντετέλε- κεν πάντα οὐ δ̣υ̣να- 10 μένη ς̣υμπληρῶ\\ι\\- ςαι τὴν φύς̣ιν, πα- ρέδωκε δὲ ὑπὸ πρα- note: 12 ὑπὸ πρα||[γμάτων or ὑπὸ πρά||[ξεως translation: « ... happened, by means of wisdom they approach completion. Mov"
+        },
+        {
+          "citation": "VC-PHERC1667:col.17",
+          "resolved": true,
+          "badge": "green",
+          "support": 0.9957,
+          "passage": "col. 17 transcription: lost margin [ ̣ ̣ ̣] ̣οι ζητής̣ο̣- μέν τι, ἀλλ’ οὐχ ἕξο- μεν ἐὰν τρόπον τι- νὰ ἑαυτῶν ἀπ̣οςτῶ̣- 5 μεν καὶ τῆς φύςεως ἡμῶν, ἔτι τε ὃν τρό- πον ἂν ῥηθείηςαν αἱ λοιπαὶ τέχναι κατά τι μὲν τέλειαι εἶναι, 10 κατά τι δὲ ἐνλείπε`ι ́ν, τῆς φρονήςεως δι- translation: « ... we will inquire into something, but we will not grasp it, if in some way we depart from ourselves and from our ow"
+        },
+        {
+          "citation": "VC-PHERC1667:col.15",
+          "resolved": true,
+          "badge": "green",
+          "support": 0.9922,
+          "passage": "col. 15 transcription: lost margin [ ̣ ̣ ̣] ̣ ̣ο̣υ̣κ̣α̣ ̣ ̣[ ̣ ̣ ̣] γ̣ ̣ ̣υο̣ν̣τ̣ος καὶ τῶν π̣αραπ̣λ̣η̣ςίων πάν- των. καθ’ οἷον γὰρ εἶδος 5 α̣ἱ ὁρμαὶ πεφύκαςιν γίνεςθαι, κ̣α̣τὰ τοῦ- τό ἐςτι̣ν τὸ ἀνελλι- πές, ὥςτε μηθὲν ἐπι- ζητε`ῖ ́ν ἔτι, ἀλλὰ ἀ- 10 ναπ̣ε̣π̣ληρῶςθαι κα- τὰ πᾶν ὡς ἂν κατα note: 1-2 κα]|τ̣α̣λ̣ύο̣ν̣τ̣ος? 11 perhaps κατὰ || [τὴν ἐπιςτήμην Hammerstaedt translation: « ... and of all sim"
+        },
+        {
+          "citation": "VC-PHERC1667:col.19",
+          "resolved": true,
+          "badge": "green",
+          "support": 0.9976,
+          "passage": "col. 19 transcription: lost margin [ ̣ ̣ ̣ ̣] ̣ ̣[ ̣ ̣ ̣ ̣ ̣ ̣ ̣ ̣] ̣[ ̣] ̣δ̣εῖςθαι μη[δ]ε- μιᾶς. ἐκπονηθέν̣- των μέν̣τοι̣ ἡμῶν 5 διὰ τῆς ζητήςεως ἢ τῆς μαθήςεω̣ς̣, κα- τ’ οὐθὲν ἔτ̣ι λειφθηςό- μεθα αὐτῶν ὁμοίως τέλεα τὰ καθήκον- 10 τ’ αὐτοῖς ποιοῦντες καὶ τὴν αὐτὴν ἔχον- τες αὐ̣τοῖς φρόνηςιν translation: « ... need none. Having certainly been instructed/completed through research or learning, we w"
+        },
+        {
+          "citation": "VC-PHERC1667:col.18",
+          "resolved": true,
+          "badge": "amber",
+          "support": 0.9986,
+          "passage": "col. 18 transcription: lost margin περὶ ἐ-] κείνην τ̣ὴ̣[ν φ]ρόνη- ςιν οὖςαν, καὶ περὶ αὐ- τὴν εἶναι, τοῦτον δὲ 5 περὶ τὰς βαναύςους ὄντα τέχν̣α̣ς̣ ἀ̣πολε- λεῖφθαι πολὺ τοῦ τοι- ούτου καὶ ὥςπερ χω- λὸν τὸ τεχνικὸν ἔ- 10 χειν καὶ ἐνλελειμ- μένον, τοιοῦτό τι μοι δοκεῖ καὶ ἐπὶ τῶν translation: « [If we say that] ... being wisdom about that [or being ... about that wisdom], is also about it, whereas th"
+        },
+        {
+          "citation": "VC-PHERC1667:col.20",
+          "resolved": true,
+          "badge": "green",
+          "support": 0.9987,
+          "passage": "col. 20 transcription: lost margin ̣[ ̣ ̣ ̣ ̣] ̣ ̣ ̣ ̣ ̣ ̣ ̣ ̣ ευ ̣ ̣ ̣ ̣ν τὸ ςυντυγ- χάνειν. τοιούτων δὲ τῶν ἀγαθῶν ὄν- 5 των ἡμῖν, καὶ ἐκ τῶν ἐναντίων τῶν κακῶν οὔτε ἀγαθόν τι ἔςται – οὐ καλὸν δέ – οὔτε κα- 10 κόν – οὐκ αἰςχρόν – οὔ- τε τὸ εὐδαιμονεῖν note: 2 εὔλ̣ο̣γ̣ο̣ν? 11 perhaps τὸ εὐδαιμονεῖν || [ἐπιταθήςεται ἢ ἀνεθήςεται Hammerstaedt translation: « ... to happen. And such being the goods f"
+        },
+        {
+          "citation": "VC-PHERC1667:preface",
+          "resolved": true,
+          "badge": "green",
+          "support": 0.9352,
+          "passage": "# PHerc. 1667 -- Stoic ethics treatise # Source: arXiv 2606.29085v2, sections/06-transcription.tex # Sections are marked col. N; lacunae are [...]."
+        },
+        {
+          "citation": "VC-PHERC1667:col.1",
+          "resolved": true,
+          "badge": "amber",
+          "support": 0.9252,
+          "passage": "col. 1-4 transcription: traces"
+        },
+        {
+          "citation": "VC-PHERC1667:col.5",
+          "resolved": true,
+          "badge": "amber",
+          "support": 0.9054,
+          "passage": "col. 5 transcription: lost margin ll. 1-2 traces ] ̣ ̣ ̣ ̣ τομ ̣[ ]τ̣ί̣θ̣εςθαι ψ̣ευ̣ ̣[ 5 ]ς̣ τὸ ὅμοιον ̣ ̣ [ note: 3-4 τὸ μὴ̣ [ςυγκα|τα]τ̣ί̣θ̣εςθαι ψ̣ευ̣δ̣[ῶς or τὸ μὴ̣ [ςυγ|κατα]τ̣ί̣θ̣εςθαι ψ̣ευ̣δ̣[ῶς? translation: « ... the similar ...»"
+        },
+        {
+          "citation": "VC-PHERC1667:col.6",
+          "resolved": true,
+          "badge": "amber",
+          "support": 0.9594,
+          "passage": "col. 6 transcription: lost margin l. 1 traces ll. 2-4 lost l. 5 traces ] ὁ̣ρμὰς περι[ ] ̣ς τομηςυ ̣[ ]θες̣θ̣αι τῶι ̣[ note: 7-8 τὸ μὴ ςυγ̣[κα|τατί]θεςθαι or τὸ μὴ ςυγ̣[κατα|τί]θεςθαι? translation: « ... impulses ... »"
+        },
+        {
+          "citation": "VC-PHERC1667:col.7",
+          "resolved": true,
+          "badge": "amber",
+          "support": 0.9753,
+          "passage": "col. 7 transcription: lost margin ll. 1-6 traces ̣ ̣ ̣ ̣ ̣ ̣ ̣ψε ̣[ ̣ ̣ ̣ ̣ ̣ ̣] ς̣ει̣ ̣ προς̣γ̣ ̣[ ̣ ̣ ̣ ̣ ̣ ̣] ̣ ̣ ̣ ̣ ̣το φυς̣ι̣[ ̣ ̣ ̣ ̣ ̣ ̣] 10 τ̣ηι̣ ἀπροπτ̣[ ̣ ̣ ̣] ̣ ̣ note: 10 ἀπροπτ̣[ωςί]α̣ι̣? translation: « ... deliberate(ness/ly) ... »"
+        },
+        {
+          "citation": "VC-PHERC1667:col.8",
+          "resolved": true,
+          "badge": "amber",
+          "support": 0.8784,
+          "passage": "col. 8 transcription: lost margin ll. 1-5 traces ̣α̣δε ̣ ̣ ̣[ ̣ ̣ ̣ ̣ ̣ ̣ ̣] l. 7 traces κ ̣ ̣ ̣ ̣η ̣[ ̣ ̣ ̣ ̣ ̣ ̣ ̣] τιν ̣ ̣ε ̣[ ̣ ̣ ̣ ̣ ̣ ̣]με- 10 ν̣ο̣ς παρα ̣ ̣ ̣[ ̣ ̣ ̣] ̣ ἀλλα ̣ ̣ ̣ ̣υ ̣ ̣ ̣ ̣ ̣"
+        },
+        {
+          "citation": "VC-PHERC1667:col.9",
+          "resolved": true,
+          "badge": "amber",
+          "support": 0.9602,
+          "passage": "col. 9 transcription: lost margin [ ̣ ̣ ̣ ̣ ̣ ̣ ̣ ̣ ̣] ̣ ̣ ̣[1-2] [ ̣ ̣ ̣ ̣ ̣ ̣ ̣ ̣] ̣ ̣ει̣εν̣[1-2] ̣ ̣ ̣ ̣ ̣[ ̣ ̣] κ̣α̣θ’ ὅςον δ̣εξα ̣[ ̣ ̣ ̣ ̣] ̣τ ̣ς ἐ̣ς̣- 5 τιν ̣ ̣ ̣ ̣[ ̣ ̣ ̣ ̣ ̣] ̣ ̣ ὑποκατα ̣[ ̣ ̣ ̣ ̣ ̣ ̣ ̣] τος τον[ ̣] ̣ ̣ ̣ ̣ ̣υ το̣ν ἄνθ̣ρ[ωπον ̣ ̣ ̣]ειν αὐτὴν ἢ ςχεῖν̣ ̣[ ̣] ̣ ̣[ ̣ ̣] 10 ναι ὅτι δὲ κ̣α̣ ̣ ̣ ̣ ̣οις note: 9 λαβ]εῖν Scalas translation: « ... so far as ... human being ... this"
+        }
+      ],
+      "unresolved": [],
+      "metrics": {
+        "citation_recall": 1.0,
+        "citation_precision": 0.2308,
+        "fact_recall": 1.0,
+        "answer_f1": 0.1041,
+        "latency_s": 45.06,
+        "prompt_tokens": 3091653,
+        "cached_tokens": 3091584
+      },
+      "provenance": "subq-savant-1.4, base arm, 3500k pack; citations audited by subq-snap-1.3"
+    },
+    {
+      "id": "Q-0005",
+      "title": "Eclipse in Adar: the substitute-king ritual",
+      "claim": "Eclipse in Adar: the substitute-king ritual",
+      "query": "In SAA 08 P237852, what eclipse is predicted, what does it mean for the king and the land, and what ritual does the text prescribe?",
+      "status": "supported",
+      "badge": "green",
+      "confidence": {
+        "min": 0.9894,
+        "mean": 0.9967
+      },
+      "citations": [
+        {
+          "citation": "ORA-SAA-08-P237852:tr.1",
+          "resolved": true,
+          "badge": "green",
+          "support": 0.9985,
+          "passage": "In Adar (XII) on the 14th day the moon will make an eclipse."
+        },
+        {
+          "citation": "ORA-SAA-08-P237852:tr.2",
+          "resolved": true,
+          "badge": "green",
+          "support": 0.9963,
+          "passage": "If the moon makes an eclipse in Adar (XII) on the 14th day in the evening watch, it gives its decision for the king of the world, for Ur and the Westland."
+        },
+        {
+          "citation": "ORA-SAA-08-P237852:tr.5",
+          "resolved": true,
+          "badge": "green",
+          "support": 0.9935,
+          "passage": "In the moon's eclipse, Jupiter and Venus [will not stand] there."
+        },
+        {
+          "citation": "ORA-SAA-08-P237852:tr.6",
+          "resolved": true,
+          "badge": "green",
+          "support": 0.9991,
+          "passage": "If the moon makes an eclipse in Adar (XII): the king of Elam [will die]."
+        },
+        {
+          "citation": "ORA-SAA-08-P237852:tr.7",
+          "resolved": true,
+          "badge": "green",
+          "support": 0.9995,
+          "passage": "If [there is] an eclipse in Adar (XII) in the eve[ning watch: bad for Akkad]."
+        },
+        {
+          "citation": "ORA-SAA-08-P237852:tr.r.1",
+          "resolved": true,
+          "badge": "green",
+          "support": 0.999,
+          "passage": "If (the moon) [makes an eclipse] in Adar (XII) from the 1st to [the 30th day]: the reign of the king will end; [there will be] hostility [in the land]."
+        },
+        {
+          "citation": "ORA-SAA-08-P237852:tr.r.3",
+          "resolved": true,
+          "badge": "green",
+          "support": 0.9894,
+          "passage": "If you perform (the observation) for the well-being of the king, the city, and his people, [they] will be well. At the beginning of the year the flood will come, and dikes will be broken."
+        },
+        {
+          "citation": "ORA-SAA-08-P237852:tr.r.5",
+          "resolved": true,
+          "badge": "green",
+          "support": 0.9981,
+          "passage": "When the moon will have made the eclipse, let the king write, and let (someone) cut dikes in Babylonia at night as substitute for the king; nobody [must] hear (it)."
+        }
+      ],
+      "unresolved": [],
+      "metrics": {
+        "citation_recall": 1.0,
+        "citation_precision": 0.75,
+        "fact_recall": 1.0,
+        "answer_f1": 0.5569,
+        "latency_s": 43.0,
+        "prompt_tokens": 3091637,
+        "cached_tokens": 3091584
+      },
+      "provenance": "subq-savant-1.4, base arm, 3500k pack; citations audited by subq-snap-1.3"
+    },
+    {
+      "id": "Q-0008",
+      "title": "PHerc. 1667: goods, evils and the limits of happiness",
+      "claim": "PHerc. 1667: goods, evils and the limits of happiness",
+      "query": "What does PHerc. 1667 (col. 20) say about goods, evils and happiness, and which part of the statement is restored rather than preserved?",
+      "status": "supported",
+      "badge": "green",
+      "confidence": {
+        "min": 0.9969,
+        "mean": 0.9969
+      },
+      "citations": [
+        {
+          "citation": "VC-PHERC1667:col.20",
+          "resolved": true,
+          "badge": "green",
+          "support": 0.9969,
+          "passage": "col. 20 transcription: lost margin ̣[ ̣ ̣ ̣ ̣] ̣ ̣ ̣ ̣ ̣ ̣ ̣ ̣ ευ ̣ ̣ ̣ ̣ν τὸ ςυντυγ- χάνειν. τοιούτων δὲ τῶν ἀγαθῶν ὄν- 5 των ἡμῖν, καὶ ἐκ τῶν ἐναντίων τῶν κακῶν οὔτε ἀγαθόν τι ἔςται – οὐ καλὸν δέ – οὔτε κα- 10 κόν – οὐκ αἰςχρόν – οὔ- τε τὸ εὐδαιμονεῖν note: 2 εὔλ̣ο̣γ̣ο̣ν? 11 perhaps τὸ εὐδαιμονεῖν || [ἐπιταθήςεται ἢ ἀνεθήςεται Hammerstaedt translation: « ... to happen. And such being the goods f"
+        }
+      ],
+      "unresolved": [],
+      "metrics": {
+        "citation_recall": 1.0,
+        "citation_precision": 1.0,
+        "fact_recall": 1.0,
+        "answer_f1": 0.4667,
+        "latency_s": 50.04,
+        "prompt_tokens": 3091638,
+        "cached_tokens": 3091584
+      },
+      "provenance": "subq-savant-1.4, base arm, 3500k pack; citations audited by subq-snap-1.3"
+    },
+    {
+      "id": "Q-0010",
+      "title": "Eclipse records: Greek explanation vs Assyrian ritual",
+      "claim": "Eclipse records: Greek explanation vs Assyrian ritual",
+      "query": "Compare how the Greek sources explain and respond to eclipses with how the Assyrian scholars do. What does each treat as the cause, and what action follows?",
+      "status": "unresolved",
+      "badge": "red",
+      "confidence": {
+        "min": 0.8531,
+        "mean": 0.983
+      },
+      "citations": [
+        {
+          "citation": "PER-TLG0004-001-ENG2:1.1.23",
+          "resolved": true,
+          "badge": "amber",
+          "support": 0.9169,
+          "passage": "After engaging in politics he became a student of nature. According to some he left nothing in writing; for the Nautical Astronomy attributed to him is said to be by Phocus of Samos. Callimachus knows him as the discoverer of the Ursa Minor; for he says in his Iambics: Who first of men the course made plain Of those small stars we call the Wain, Whereby Phoenicians sail the main.. But according to"
+        },
+        {
+          "citation": "PER-TLG0004-001-ENG2:2.24.1",
+          "resolved": false,
+          "badge": "red",
+          "support": null,
+          "passage": null
+        },
+        {
+          "citation": "PER-TLG0004-001-ENG2:2.1.1",
+          "resolved": true,
+          "badge": "amber",
+          "support": 0.9642,
+          "passage": "Anaximander, the son of Praxiades, was a native of Miletus. He laid down as his principle and element that which is unlimited without defining it as air or water or anything else. He held that the parts undergo change, but the whole is unchangeable; that the earth, which is of spherical shape, lies in the midst, occupying the place of a centre; that the moon, shining with borrowed light, derives i"
+        },
+        {
+          "citation": "PER-TLG0004-001-ENG2:2.25.1",
+          "resolved": false,
+          "badge": "red",
+          "support": null,
+          "passage": null
+        },
+        {
+          "citation": "PER-TLG0004-001-ENG2:2.29.1",
+          "resolved": false,
+          "badge": "red",
+          "support": null,
+          "passage": null
+        },
+        {
+          "citation": "PER-TLG0004-001-ENG2:10.1.96",
+          "resolved": true,
+          "badge": "green",
+          "support": 0.9983,
+          "passage": "For in all the celestial phenomena such a line of research is not to be abandoned; for, if you fight against clear evidence, you never can enjoy genuine peace of mind. An eclipse of the sun or moon may be due to the extinction of their light, just as within our own experience this is observed to happen; and again by interposition of something else—whether it be the earth or some other invisible bo"
+        },
+        {
+          "citation": "PER-TLG0004-001-ENG2:7.1.146",
+          "resolved": true,
+          "badge": "green",
+          "support": 0.9776,
+          "passage": "For the moon is seen approaching at conjunctions and occulting it and then again receding from it. This can best be observed when they are mirrored in a basin of water. The moon is eclipsed when she falls into the earth’s shadow: for which reason it is only at the full moon that an eclipse happens [and not always then], although she is in opposition to the sun every month; because the moon moves i"
+        },
+        {
+          "citation": "PER-TLG0004-001-ENG2:1.prol.11",
+          "resolved": true,
+          "badge": "green",
+          "support": 0.995,
+          "passage": "They hold that the universe is created and perishable, and that it is spherical in shape. They say that the stars consist of fire, and that, according as the fire in them is mixed, so events happen upon earth; that the moon is eclipsed when it falls into the earth’s shadow; that the soul survives death and passes into other bodies; that rain is caused by change in the atmosphere; of all other phen"
+        },
+        {
+          "citation": "PER-TLG0007-089-ENG4:44",
+          "resolved": true,
+          "badge": "green",
+          "support": 0.9963,
+          "passage": "But there are some that will have this tale to be a figurative representation of the eclipses. For the moon is under an eclipse at the fill, when the sun is in opposition to her, because she then falls into the shadow of the earth, as they say Osiris did into his chest. But she hides and obscures the sun at the new moon, upon the thirtieth day of the month, but doth not extinguish the sun quite, a"
+        },
+        {
+          "citation": "PER-TLG0003-001-ENG4:7.50.4",
+          "resolved": true,
+          "badge": "green",
+          "support": 0.9965,
+          "passage": "But when they were about it and everything was ready, the moon happened to be eclipsed; for it was full moon. And not only the greatest part of the Athenians called upon the generals to stay, but Nicias also (for he was addicted to superstition and observations of that kind somewhat too much) said that it should come no more into debate whether they should go or not till the three times nine days "
+        },
+        {
+          "citation": "PER-TLG0003-001-ENG4:2.28.1",
+          "resolved": true,
+          "badge": "amber",
+          "support": 0.8531,
+          "passage": "Also the same summer, on the first day of the month according to the moon (at which time it seems only possible), in the afternoon happened an eclipse of the sun. The which, after it had appeared in the form of a crescent and withal some stars had been discerned, came afterwards again to the former brightness."
+        },
+        {
+          "citation": "ORA-SAA-08-P238060:tr.1",
+          "resolved": true,
+          "badge": "green",
+          "support": 0.9971,
+          "passage": "I wrote [to the k]ing my lord [as follows: \"The moon] will make an eclipse.\" [Now] it will not pass by, it will occur. There is well-being for the king my lord in the occurrence of this eclipse: Iyyar (II) means Elam, the 14th day means Elam, the morning watch means [Elam]. Month, [day, watch, all of them] refer to E[lam. That it set] darkly refers to the ending of the dynasty of the West[land]. T"
+        },
+        {
+          "citation": "ORA-SAA-08-P237852:tr.r.1",
+          "resolved": true,
+          "badge": "green",
+          "support": 0.9974,
+          "passage": "If (the moon) [makes an eclipse] in Adar (XII) from the 1st to [the 30th day]: the reign of the king will end; [there will be] hostility [in the land]."
+        },
+        {
+          "citation": "ORA-SAA-10-P334278:tr.12",
+          "resolved": true,
+          "badge": "green",
+          "support": 0.9994,
+          "passage": "The planets Jupiter and Venus were present during the eclipse, until it cleared. With the king, my lord, (all) is well; it is evil for the Westland. Tomorrow I shall send the king, my lord, a (full) report on (this) eclipse of the moon."
+        },
+        {
+          "citation": "ORA-SAA-10-P334485:tr.r.1",
+          "resolved": true,
+          "badge": "amber",
+          "support": 0.9786,
+          "passage": "Concerning the watch of the sun about which the king, my lord, wrote to me, it is (indeed) the month for a watch of the sun. We will keep the watch twice, on the 28th of Marchesvan (VIII) and the 28th of Kislev (IX). Thus we will keep the watch of the sun for 2 months."
+        },
+        {
+          "citation": "ORA-SAA-10-P334485:tr.r.11",
+          "resolved": true,
+          "badge": "green",
+          "support": 0.9993,
+          "passage": "Concerning the solar eclipse about which the king spoke, the eclipse did not occur. I shall look again on the 29th and write (to the king)."
+        },
+        {
+          "citation": "ORA-SAA-10-P334489:tr.r.3",
+          "resolved": true,
+          "badge": "green",
+          "support": 0.9973,
+          "passage": "[Akkull]anu will read and explain [the rep]ort on the lunar [eclipse] [be]fore the king."
+        },
+        {
+          "citation": "ORA-SAA-10-P237880:tr.r.6",
+          "resolved": true,
+          "badge": "green",
+          "support": 0.9993,
+          "passage": "The great gods who dwell in the city of the king, my lord, covered the sky and did not show the eclipse, so that the king would know that this eclipse does not concern the king, my lord, and his country. The king can be glad."
+        },
+        {
+          "citation": "ORA-SAA-10-P237880:tr.3",
+          "resolved": true,
+          "badge": "green",
+          "support": 0.9987,
+          "passage": "(If) an eclipse occurs but is not seen in the capital, that eclipse has passed by. The capital is the city where the king resides."
+        },
+        {
+          "citation": "ORA-SAA-10-P334489:tr.4",
+          "resolved": true,
+          "badge": "green",
+          "support": 0.9993,
+          "passage": "The king sho[uld not] be afraid of this eclipse! The planets Jupiter, Venus and [Sa]turn were present [during the eclipse]."
+        },
+        {
+          "citation": "ORA-SAA-08-P237852:tr.r.5",
+          "resolved": true,
+          "badge": "green",
+          "support": 0.9991,
+          "passage": "When the moon will have made the eclipse, let the king write, and let (someone) cut dikes in Babylonia at night as substitute for the king; nobody [must] hear (it)."
+        },
+        {
+          "citation": "ORA-SAA-08-P237852:tr.r.3",
+          "resolved": true,
+          "badge": "green",
+          "support": 0.9984,
+          "passage": "If you perform (the observation) for the well-being of the king, the city, and his people, [they] will be well. At the beginning of the year the flood will come, and dikes will be broken."
+        },
+        {
+          "citation": "ORA-SAA-08-P238064:tr.r.1",
+          "resolved": true,
+          "badge": "green",
+          "support": 0.9988,
+          "passage": "I guarantee it seven times, an eclipse will not take place. I have written a definitive word to the king."
+        }
+      ],
+      "unresolved": [
+        "PER-TLG0004-001-ENG2:2.24.1",
+        "PER-TLG0004-001-ENG2:2.25.1",
+        "PER-TLG0004-001-ENG2:2.29.1"
+      ],
+      "metrics": {
+        "citation_recall": 1.0,
+        "citation_precision": 0.1739,
+        "fact_recall": 0.8,
+        "answer_f1": 0.159,
+        "latency_s": 113.41,
+        "prompt_tokens": 3091636,
+        "cached_tokens": 3091584
+      },
+      "provenance": "subq-savant-1.4, base arm, 3500k pack; citations audited by subq-snap-1.3"
+    }
+  ]
+}
