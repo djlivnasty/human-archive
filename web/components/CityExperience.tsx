@@ -201,6 +201,15 @@ const OUTCOME_CLASS: Record<string, string> = {
   unresolved: "outUnresolved",
 };
 
+const EVIDENCE_LEGEND: Array<[string, string]> = [
+  ["direct_text", "The passage states it."],
+  ["later_testimony", "A later author attributes or summarizes it."],
+  ["inference", "Reasoned from passages, not stated."],
+  ["disputed", "The sources conflict."],
+  ["unresolved", "The archive cannot decide."],
+  ["unsupported", "Nothing in the archive supports it."],
+];
+
 function statusBadge(status: string) {
   return (
     <span className={`${styles.badge} ${styles[STATUS_CLASS[status] ?? "stUnresolved"]}`}>
@@ -770,6 +779,22 @@ export function CityExperience({ data }: { data: CaseData }) {
                 <span className={styles.unfinishedStamp}>UNFINISHED</span>
               )}
             </div>
+
+            <details className={styles.legend}>
+              <summary>What the badges mean</summary>
+              <div className={styles.legendGrid}>
+                {EVIDENCE_LEGEND.map(([status, text]) => (
+                  <div key={status}>
+                    {statusBadge(status)}
+                    <span>{text}</span>
+                  </div>
+                ))}
+              </div>
+              <p>
+                After the erasure the plaque also marks each line as survived, now
+                later testimony, became disputed, lost its support, rewritten or new.
+              </p>
+            </details>
 
             {sealed && (
               <div className={styles.sealBlock}>

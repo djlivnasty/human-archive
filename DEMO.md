@@ -16,7 +16,6 @@ system shows when it should not be trusted.
 Show `/` and the corpus row: 3.5M tokens, 34,343 sections, four traditions.
 
 ## 2. Ask, then route (2 min)
-
 - Ask the substitute-king vs scapegoat question on the `herculaneum` slice.
 - Point out that retrieval answers in seconds with "I cannot make this
   comparison" (only the Greek side is present).
@@ -30,8 +29,11 @@ Show `/` and the corpus row: 3.5M tokens, 34,343 sections, four traditions.
 - Scroll to the red card: three citation tags point at sections that don't
   exist, while the content is real. The system displays its own failure.
 
-## 4. Why it isn't memorization (30s)
+## 3b. The City that Forgot Plato (optional, 30s)
 
+- `/city`: an imagined Athens where Plato's books vanished. The plaque is filled from the surviving testimony, with citations. It shows the project as an experience, not a dashboard.
+
+## 4. Why it isn't memorization (30s)
 - `/lab`: main matrix. Counterfactual 0.863/0.850 vs base 0.891/0.883 after
   renaming every entity; zero-context 0.000/0.177.
 

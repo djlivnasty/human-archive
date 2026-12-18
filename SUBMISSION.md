@@ -88,6 +88,16 @@ proxy overestimates by ~11%), 1,511s cold, citation recall 1.00 and fact recall
 (The measurement was taken on the r3 revision; r4 differs by ~7K tokens of
 papyrus text.)
 
+### Distributed evidence
+
+Five frozen questions whose evidence spans distant documents, three samples per
+arm: native **0.564** citation recall / **0.736** fact recall, counterfactual
+0.480 / 0.681, hybrid retrieval 0.400 / 0.542. Native leads on grounding but
+abstains least reliably (0.33 on the unanswerable question). On three narrower
+extension questions retrieval matched or beat native (0.833 vs 0.667). The
+defensible claim is therefore routing by task type - whole-archive reading for
+synthesis, retrieval for targeted lookup - not universal superiority.
+
 What the numbers say:
 
 - **The counterfactual control holds.** Renaming every entity leaves fact

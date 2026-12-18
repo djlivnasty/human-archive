@@ -58,6 +58,14 @@ def main(argv: list[str] | None = None) -> int:
     for result in sorted((ROOT / "benchmarks" / "results").glob("*.jsonl")):
         shutil.copy2(result, results_dir / result.name)
     print(f"staged {len(list(results_dir.glob('*.jsonl')))} result files")
+
+    city_source = ROOT / "data" / "city"
+    if city_source.exists():
+        city_dest = args.dest / "city"
+        city_dest.mkdir(parents=True, exist_ok=True)
+        for item in city_source.glob("*"):
+            shutil.copy2(item, city_dest / item.name)
+        print(f"staged city data ({len(list(city_dest.glob('*')))} files)")
     return 0
 
 

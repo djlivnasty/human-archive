@@ -1,8 +1,9 @@
 # Contest entry worksheet
 
-The Contextmaxxing Competition (SubQ): deadline **Tuesday, Dec 15, 2026,
-11:59 p.m. PT**. An entry is complete only with **all three**: a public repo, an
-X post, and the entry form.
+The Contextmaxxing Competition (SubQ): deadline extended to **Friday, Dec 18,
+2026, 11:59 p.m. PT** (announced on X; confirmed in subq.ai's llms.txt). An
+entry is complete only with **all three**: a public repo, an X post, and the
+entry form.
 
 ## Entry requirements → our status
 

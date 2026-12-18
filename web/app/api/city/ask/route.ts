@@ -3,7 +3,7 @@ import { loadCatalog, loadPack, renderArchive } from "@/lib/archive";
 import { chat } from "@/lib/subq";
 
 export const runtime = "nodejs";
-export const maxDuration = 800;
+export const maxDuration = 300; // Hobby plan cap; 800 needs Pro
 export const dynamic = "force-dynamic";
 
 const SYSTEM = `You are the city archivist of an imagined Athens. Plato's books have vanished in this fiction, but the <archive> is real: a corpus of Mediterranean and Near Eastern antiquity in English translation, every section tagged [DOC_ID:SECTION].
