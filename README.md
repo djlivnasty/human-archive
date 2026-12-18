@@ -1,9 +1,36 @@
 # The Human Archive
 
-Macro-scale AI archaeology over a deterministically tagged 3.5M-token corpus of
-Mediterranean and Near Eastern antiquity, built for the SubQ competition.
+**Read a whole ancient library at once, cite every claim, and keep the failures
+where everyone can see them.**
 
-Full write-up: [`SUBMISSION.md`](SUBMISSION.md).
+A 3.5M-token archive of Greek, Latin, Assyrian and Herculaneum texts is held in
+one SubQ Savant request for keyword-free inference. Every answer is tagged
+`[DOC_ID:SECTION]`, and a second model audits each citation.
+
+What makes it more than a demo:
+
+- **It isn't memorization.** After every historical figure, city and treatise is
+  renamed, fact recall holds (0.863/0.850 vs 0.891/0.883); with no archive it
+  collapses (0.000/0.177).
+- **It beats retrieval where it matters.** On distributed-evidence questions,
+  native context averages 0.564 citation recall vs 0.400 for hybrid retrieval.
+  On narrow lookup, retrieval wins, and we say so.
+- **It audits itself.** One flagship is shown red because three of its 23
+  citations do not exist. The hypothesis ledger keeps the rejected claims.
+- **35x dilution, no collapse.** Citation recall stays 0.90-0.97 from 100K to
+  3.5M on the scaling ladder.
+
+Try it: <https://turbo-plateau-0yfetol-liv-929e.vercel.app>
+
+- `/lab` - the four-control benchmark
+- `/workbench` - audited investigations and live queries
+- `/hypotheses` - the evidence ledger
+- `/discoveries` - 12 leads, each labelled by literature status
+- `/coverage` - exactly what the archive contains
+- `/city` - The City That Forgot Plato
+
+Full write-up: [`SUBMISSION.md`](SUBMISSION.md) ·
+[`PROJECT_REPORT.md`](PROJECT_REPORT.md) · Entry notes: [`ENTRY.md`](ENTRY.md).
 
 ## The City That Forgot Plato
 
