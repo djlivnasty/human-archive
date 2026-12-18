@@ -1,0 +1,216 @@
+{
+  "mode": "before",
+  "recorded": true,
+  "label": "Recorded Savant run - before",
+  "model": "subq-savant-1.4",
+  "reasoning_effort": "high",
+  "max_tokens": 64000,
+  "corpus": {
+    "pack": "3500k",
+    "sections": 34343,
+    "tokens_proxy_estimate": 3499903,
+    "counts_note": "tokens_proxy_estimate is the repository's section-level estimate (sum of the pack's token field), not a tokenizer count. The actual prompt_tokens reported by the API are recorded under usage."
+  },
+  "elapsed_seconds": 306.2,
+  "usage": {
+    "prompt_tokens": 3092187,
+    "completion_tokens": 16550,
+    "total_tokens": 3108737,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 14402
+    }
+  },
+  "cached_tokens": 0,
+  "reasoning_chars": 77250,
+  "raw_answer": "{\n  \"findings\": [\n    {\n      \"slot\": \"will\",\n      \"claim\": \"Diogenes Laertius quotes Plato's will, which divides the estates at Iphistiadae and Eiresidae, bequeaths a silver vessel, a cup, a gold signet-ring and earring, and frees the slave Artemis.\",\n      \"status\": \"later_testimony\",\n      \"evidence\": [\n        {\n          \"passage_id\": \"PER-TLG0004-001-ENG2:3.1.41\",\n          \"person_discussed\": \"Plato\",\n          \"quote\": \"These things have been left and devised by Plato\"\n        },\n        {\n          \"passage_id\": \"PER-TLG0004-001-ENG2:3.1.42\",\n          \"person_discussed\": \"Plato\",\n          \"quote\": \"I enfranchise Artemis\"\n        }\n      ],\n      \"conflicting_testimony\": null,\n      \"what_remains_unresolved\": \"Whether the will is authentic and whether its valuations are exact cannot be checked in this archive.\",\n      \"explanation\": \"Diogenes gives the will in the course of Plato's life; it is a later quotation of testamentary text, not a document preserved in the archive.\"\n    },\n    {\n      \"slot\": \"academy\",\n      \"claim\": \"Plato founded the school called the Academy, where he spent the greatest part of his life in philosophical study.\",\n      \"status\": \"later_testimony\",\n      \"evidence\": [\n        {\n          \"passage_id\": \"PER-TLG0004-001-ENG2:3.1.41\",\n          \"person_discussed\": \"Plato\",\n          \"quote\": \"the school which he founded was called the Academic school\"\n        }\n      ],\n      \"conflicting_testimony\": null,\n      \"what_remains_unresolved\": \"The archive does not describe the Academy's organization or its buildings beyond the gymnasium outside the walls.\",\n      \"explanation\": \"Diogenes states the founding and the name; no other passage in the archive adds institutional detail.\"\n    },\n    {\n      \"slot\": \"disciples\",\n      \"claim\": \"Diogenes lists Speusippus, Xenocrates, Aristotle and many others as Plato's disciples, including the two women Lastheneia of Mantinea and Axiothea of Phlius, and says some made Theophrastus a pupil too.\",\n      \"status\": \"later_testimony\",\n      \"evidence\": [\n        {\n          \"passage_id\": \"PER-TLG0004-001-ENG2:3.1.46\",\n          \"person_discussed\": \"Plato\",\n          \"quote\": \"His disciples were Speusippus of Athens, Xenocrates of Chalcedon\"\n        },\n        {\n          \"passage_id\": \"PER-TLG0004-001-ENG2:3.1.46\",\n          \"person_discussed\": \"Plato\",\n          \"quote\": \"among them two women, Lastheneia of Mantinea and Axiothea of Phlius\"\n        },\n        {\n          \"passage_id\": \"PER-TLG0004-001-ENG2:3.1.46\",\n          \"person_discussed\": \"Plato\",\n          \"quote\": \"Some say that Theophrastus too attended his lectures.\"\n        }\n      ],\n      \"conflicting_testimony\": null,\n      \"what_remains_unresolved\": \"Which of those named were formal members of the school, and whether Theophrastus really attended, cannot be settled here.\",\n      \"explanation\": \"The list is a late summary; it records names but not the nature or length of each association.\"\n    },\n    {\n      \"slot\": \"birth\",\n      \"claim\": \"Plato was the son of Ariston and Perictione, an Athenian of the deme Collytus, originally named Aristocles; Diogenes reports his birth in the 88th Olympiad and notes that some said he was born at Aegina.\",\n      \"status\": \"later_testimony\",\n      \"evidence\": [\n        {\n          \"passage_id\": \"PER-TLG0004-001-ENG2:3.1.1\",\n          \"person_discussed\": \"Plato\",\n          \"quote\": \"Plato was the son of Ariston and a citizen of Athens\"\n        },\n        {\n          \"passage_id\": \"PER-TLG0004-001-ENG2:3.1.2\",\n          \"person_discussed\": \"Plato\",\n          \"quote\": \"fixes the date of Plato’s birth in the 88th Olympiad\"\n        },\n        {\n          \"passage_id\": \"PER-TLG0004-001-ENG2:3.1.3\",\n          \"person_discussed\": \"Plato\",\n          \"quote\": \"He was born, according to some, in Aegina\"\n        },\n        {\n          \"passage_id\": \"PER-TLG0004-001-ENG2:3.1.4\",\n          \"person_discussed\": \"Plato\",\n          \"quote\": \"his original name which was Aristocles\"\n        }\n      ],\n      \"conflicting_testimony\": \"Some authorities place his birth in Aegina, while Diogenes normally calls him a citizen of Athens.\",\n      \"what_remains_unresolved\": \"The exact year and day of his birth remain uncertain.\",\n      \"explanation\": \"Diogenes preserves the genealogical and chronological reports, but they are late and include a disputed birthplace.\"\n    },\n    {\n      \"slot\": \"soul\",\n      \"claim\": \"In the Gorgias, Plato has Socrates say that death is nothing but the disconnection of the soul and the body from each other.\",\n      \"status\": \"direct_text\",\n      \"evidence\": [\n        {\n          \"passage_id\": \"PER-TLG0059-023-ENG2:524\",\n          \"person_discussed\": \"Socrates, in Plato's Gorgias\",\n          \"quote\": \"death, as it seems to me, is actually nothing but the disconnection of two things, the soul and the body, from each other\"\n        }\n      ],\n      \"conflicting_testimony\": null,\n      \"what_remains_unresolved\": \"What the soul is in itself, beyond this separation, the passage does not define.\",\n      \"explanation\": \"This is Plato's own text in the mouth of Socrates; it directly attests the separation of soul and body at death.\"\n    },\n    {\n      \"slot\": \"goal\",\n      \"claim\": \"Diogenes reports that Plato made assimilation to God the end of action, and held virtue sufficient for happiness though bodily and external goods are instruments.\",\n      \"status\": \"later_testimony\",\n      \"evidence\": [\n        {\n          \"passage_id\": \"PER-TLG0004-001-ENG2:3.1.78\",\n          \"person_discussed\": \"Plato\",\n          \"quote\": \"the end to aim at is assimilation to God\"\n        }\n      ],\n      \"conflicting_testimony\": null,\n      \"what_remains_unresolved\": \"The archive gives only this late summary, not Plato's own formulation of the end.\",\n      \"explanation\": \"The statement is part of Diogenes' doxography of Plato; no dialogue in the archive states the formula in these words.\"\n    },\n    {\n      \"slot\": \"unwritten\",\n      \"claim\": \"The only 'unwritten' thing Diogenes attributes to Plato is unwritten law: he divided law into written and unwritten, the latter resting on custom.\",\n      \"status\": \"later_testimony\",\n      \"evidence\": [\n        {\n          \"passage_id\": \"PER-TLG0004-001-ENG2:3.1.86\",\n          \"person_discussed\": \"Plato\",\n          \"quote\": \"There are two divisions of law, the one written and the other unwritten.\"\n        }\n      ],\n      \"conflicting_testimony\": null,\n      \"what_remains_unresolved\": \"Whether Plato also taught doctrines orally and never wrote them down.\",\n      \"explanation\": \"The passage concerns law, not esoteric philosophy, so it does not answer the plaque question.\"\n    },\n    {\n      \"slot\": \"one_dyad\",\n      \"claim\": \"The archive credits Pythagoras with the monad and the undefined dyad, but names God and matter as Plato's two principles; it nowhere says that Plato taught a One and a Dyad.\",\n      \"status\": \"unresolved\",\n      \"evidence\": [\n        {\n          \"passage_id\": \"PER-TLG0004-001-ENG2:3.1.69\",\n          \"person_discussed\": \"Plato\",\n          \"quote\": \"He set forth two universal principles, God and matter\"\n        },\n        {\n          \"passage_id\": \"PER-TLG0004-001-ENG2:8.1.25\",\n          \"person_discussed\": \"Pythagoras\",\n          \"quote\": \"arising from this monad the undefined dyad or two serves as material substratum to the monad, which is cause\"\n        }\n      ],\n      \"conflicting_testimony\": \"The two-principle doctrine is recorded for Plato as God and matter, while for Pythagoras it is the monad and undefined dyad.\",\n      \"what_remains_unresolved\": \"Whether Plato's oral teaching included the One and the indefinite Dyad is not in this archive.\",\n      \"explanation\": \"Diogenes' book 8 is the life of Pythagoras, not Plato, so its monad-dyad doctrine cannot be transferred to Plato; book 3 gives a different pair for Plato.\"\n    }\n  ],\n  \"central_question\": {\n    \"status\": \"unsupported\",\n    \"answer\": \"Nothing can honestly be carved: no passage in this archive reports a doctrine that Plato taught but never wrote down.\",\n    \"why\": \"The archive's Platonic material consists of written dialogues and later summaries; its only 'unwritten' item is unwritten law, and the Seventh Letter or any report of oral doctrines is not in this archive.\"\n  }\n}",
+  "findings": [
+    {
+      "id": "F1",
+      "slot": "will",
+      "slot_valid": true,
+      "claim": "Diogenes Laertius quotes Plato's will, which divides the estates at Iphistiadae and Eiresidae, bequeaths a silver vessel, a cup, a gold signet-ring and earring, and frees the slave Artemis.",
+      "status": "later_testimony",
+      "status_valid": true,
+      "evidence": [
+        {
+          "passage_id": "PER-TLG0004-001-ENG2:3.1.41",
+          "person_discussed": "Plato",
+          "quote": "These things have been left and devised by Plato"
+        },
+        {
+          "passage_id": "PER-TLG0004-001-ENG2:3.1.42",
+          "person_discussed": "Plato",
+          "quote": "I enfranchise Artemis"
+        }
+      ],
+      "conflicting_testimony": null,
+      "what_remains_unresolved": "Whether the will is authentic and whether its valuations are exact cannot be checked in this archive.",
+      "explanation": "Diogenes gives the will in the course of Plato's life; it is a later quotation of testamentary text, not a document preserved in the archive."
+    },
+    {
+      "id": "F2",
+      "slot": "academy",
+      "slot_valid": true,
+      "claim": "Plato founded the school called the Academy, where he spent the greatest part of his life in philosophical study.",
+      "status": "later_testimony",
+      "status_valid": true,
+      "evidence": [
+        {
+          "passage_id": "PER-TLG0004-001-ENG2:3.1.41",
+          "person_discussed": "Plato",
+          "quote": "the school which he founded was called the Academic school"
+        }
+      ],
+      "conflicting_testimony": null,
+      "what_remains_unresolved": "The archive does not describe the Academy's organization or its buildings beyond the gymnasium outside the walls.",
+      "explanation": "Diogenes states the founding and the name; no other passage in the archive adds institutional detail."
+    },
+    {
+      "id": "F3",
+      "slot": "disciples",
+      "slot_valid": true,
+      "claim": "Diogenes lists Speusippus, Xenocrates, Aristotle and many others as Plato's disciples, including the two women Lastheneia of Mantinea and Axiothea of Phlius, and says some made Theophrastus a pupil too.",
+      "status": "later_testimony",
+      "status_valid": true,
+      "evidence": [
+        {
+          "passage_id": "PER-TLG0004-001-ENG2:3.1.46",
+          "person_discussed": "Plato",
+          "quote": "His disciples were Speusippus of Athens, Xenocrates of Chalcedon"
+        },
+        {
+          "passage_id": "PER-TLG0004-001-ENG2:3.1.46",
+          "person_discussed": "Plato",
+          "quote": "among them two women, Lastheneia of Mantinea and Axiothea of Phlius"
+        },
+        {
+          "passage_id": "PER-TLG0004-001-ENG2:3.1.46",
+          "person_discussed": "Plato",
+          "quote": "Some say that Theophrastus too attended his lectures."
+        }
+      ],
+      "conflicting_testimony": null,
+      "what_remains_unresolved": "Which of those named were formal members of the school, and whether Theophrastus really attended, cannot be settled here.",
+      "explanation": "The list is a late summary; it records names but not the nature or length of each association."
+    },
+    {
+      "id": "F4",
+      "slot": "birth",
+      "slot_valid": true,
+      "claim": "Plato was the son of Ariston and Perictione, an Athenian of the deme Collytus, originally named Aristocles; Diogenes reports his birth in the 88th Olympiad and notes that some said he was born at Aegina.",
+      "status": "later_testimony",
+      "status_valid": true,
+      "evidence": [
+        {
+          "passage_id": "PER-TLG0004-001-ENG2:3.1.1",
+          "person_discussed": "Plato",
+          "quote": "Plato was the son of Ariston and a citizen of Athens"
+        },
+        {
+          "passage_id": "PER-TLG0004-001-ENG2:3.1.2",
+          "person_discussed": "Plato",
+          "quote": "fixes the date of Plato’s birth in the 88th Olympiad"
+        },
+        {
+          "passage_id": "PER-TLG0004-001-ENG2:3.1.3",
+          "person_discussed": "Plato",
+          "quote": "He was born, according to some, in Aegina"
+        },
+        {
+          "passage_id": "PER-TLG0004-001-ENG2:3.1.4",
+          "person_discussed": "Plato",
+          "quote": "his original name which was Aristocles"
+        }
+      ],
+      "conflicting_testimony": "Some authorities place his birth in Aegina, while Diogenes normally calls him a citizen of Athens.",
+      "what_remains_unresolved": "The exact year and day of his birth remain uncertain.",
+      "explanation": "Diogenes preserves the genealogical and chronological reports, but they are late and include a disputed birthplace."
+    },
+    {
+      "id": "F5",
+      "slot": "soul",
+      "slot_valid": true,
+      "claim": "In the Gorgias, Plato has Socrates say that death is nothing but the disconnection of the soul and the body from each other.",
+      "status": "direct_text",
+      "status_valid": true,
+      "evidence": [
+        {
+          "passage_id": "PER-TLG0059-023-ENG2:524",
+          "person_discussed": "Socrates, in Plato's Gorgias",
+          "quote": "death, as it seems to me, is actually nothing but the disconnection of two things, the soul and the body, from each other"
+        }
+      ],
+      "conflicting_testimony": null,
+      "what_remains_unresolved": "What the soul is in itself, beyond this separation, the passage does not define.",
+      "explanation": "This is Plato's own text in the mouth of Socrates; it directly attests the separation of soul and body at death."
+    },
+    {
+      "id": "F6",
+      "slot": "goal",
+      "slot_valid": true,
+      "claim": "Diogenes reports that Plato made assimilation to God the end of action, and held virtue sufficient for happiness though bodily and external goods are instruments.",
+      "status": "later_testimony",
+      "status_valid": true,
+      "evidence": [
+        {
+          "passage_id": "PER-TLG0004-001-ENG2:3.1.78",
+          "person_discussed": "Plato",
+          "quote": "the end to aim at is assimilation to God"
+        }
+      ],
+      "conflicting_testimony": null,
+      "what_remains_unresolved": "The archive gives only this late summary, not Plato's own formulation of the end.",
+      "explanation": "The statement is part of Diogenes' doxography of Plato; no dialogue in the archive states the formula in these words."
+    },
+    {
+      "id": "F7",
+      "slot": "unwritten",
+      "slot_valid": true,
+      "claim": "The only 'unwritten' thing Diogenes attributes to Plato is unwritten law: he divided law into written and unwritten, the latter resting on custom.",
+      "status": "later_testimony",
+      "status_valid": true,
+      "evidence": [
+        {
+          "passage_id": "PER-TLG0004-001-ENG2:3.1.86",
+          "person_discussed": "Plato",
+          "quote": "There are two divisions of law, the one written and the other unwritten."
+        }
+      ],
+      "conflicting_testimony": null,
+      "what_remains_unresolved": "Whether Plato also taught doctrines orally and never wrote them down.",
+      "explanation": "The passage concerns law, not esoteric philosophy, so it does not answer the plaque question."
+    },
+    {
+      "id": "F8",
+      "slot": "one_dyad",
+      "slot_valid": true,
+      "claim": "The archive credits Pythagoras with the monad and the undefined dyad, but names God and matter as Plato's two principles; it nowhere says that Plato taught a One and a Dyad.",
+      "status": "unresolved",
+      "status_valid": true,
+      "evidence": [
+        {
+          "passage_id": "PER-TLG0004-001-ENG2:3.1.69",
+          "person_discussed": "Plato",
+          "quote": "He set forth two universal principles, God and matter"
+        },
+        {
+          "passage_id": "PER-TLG0004-001-ENG2:8.1.25",
+          "person_discussed": "Pythagoras",
+          "quote": "arising from this monad the undefined dyad or two serves as material substratum to the monad, which is cause"
+        }
+      ],
+      "conflicting_testimony": "The two-principle doctrine is recorded for Plato as God and matter, while for Pythagoras it is the monad and undefined dyad.",
+      "what_remains_unresolved": "Whether Plato's oral teaching included the One and the indefinite Dyad is not in this archive.",
+      "explanation": "Diogenes' book 8 is the life of Pythagoras, not Plato, so its monad-dyad doctrine cannot be transferred to Plato; book 3 gives a different pair for Plato."
+    }
+  ],
+  "rejected_evidence": [],
+  "central_question": {
+    "status": "unsupported",
+    "answer": "Nothing can honestly be carved: no passage in this archive reports a doctrine that Plato taught but never wrote down.",
+    "why": "The archive's Platonic material consists of written dialogues and later summaries; its only 'unwritten' item is unwritten law, and the Seventh Letter or any report of oral doctrines is not in this archive."
+  }
+}

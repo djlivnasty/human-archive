@@ -132,5 +132,39 @@ class BM25Tests(unittest.TestCase):
         self.assertEqual(len(selected), 2)
 
 
+class CitationNormalizationTests(unittest.TestCase):
+    tags = {
+        "PER-TLG0004-001-ENG2:8.2.69",
+        "PER-TLG0004-001-ENG2:8.2.73",
+        "ORA-SAA-10-P334434:tr.5",
+    }
+
+    def setUp(self) -> None:
+        import normalize_citations as nc
+
+        self.nc = nc
+        self.index = nc._doc_suffix_index(self.tags)
+
+    def test_exact_tag_is_unchanged(self) -> None:
+        self.assertEqual(
+            self.nc.candidates(
+                "PER-TLG0004-001-ENG2:8.2.69", self.tags, self.index
+            ),
+            {"PER-TLG0004-001-ENG2:8.2.69"},
+        )
+
+    def test_missing_source_prefix_is_repaired(self) -> None:
+        self.assertEqual(
+            self.nc.candidates("TLG0004-001-ENG2:8.2.73", self.tags, self.index),
+            {"PER-TLG0004-001-ENG2:8.2.73"},
+        )
+
+    def test_unknown_tag_is_not_guessed(self) -> None:
+        self.assertEqual(
+            self.nc.candidates("TLG0004-001-ENG2:9.9.9", self.tags, self.index),
+            set(),
+        )
+
+
 if __name__ == "__main__":
     unittest.main()

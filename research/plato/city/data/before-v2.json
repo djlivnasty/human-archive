@@ -1,0 +1,191 @@
+{
+  "mode": "before",
+  "recorded": true,
+  "label": "Recorded Savant run - before",
+  "model": "subq-savant-1.4",
+  "reasoning_effort": "high",
+  "max_tokens": 64000,
+  "corpus": {
+    "pack": "3500k",
+    "sections": 34343,
+    "tokens_proxy_estimate": 3499903,
+    "counts_note": "tokens_proxy_estimate is the repository's section-level estimate (sum of the pack's token field), not a tokenizer count. The actual prompt_tokens reported by the API are recorded under usage."
+  },
+  "elapsed_seconds": 132.1,
+  "usage": {
+    "prompt_tokens": 3092159,
+    "completion_tokens": 8661,
+    "total_tokens": 3100820,
+    "prompt_tokens_details": {
+      "cached_tokens": 3091968
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 7057
+    }
+  },
+  "cached_tokens": 3091968,
+  "reasoning_chars": 36206,
+  "raw_answer": "{\n  \"findings\": [\n    {\n      \"slot\": \"will\",\n      \"claim\": \"Plato left a will disposing of estates at Iphistiadae and Eiresidae, a silver vessel, a cup, a gold signet-ring, and household servants.\",\n      \"status\": \"direct_text\",\n      \"evidence\": [\n        {\n          \"passage_id\": \"PER-TLG0004-001-ENG2:3.1.41\",\n          \"person_discussed\": \"Plato\",\n          \"quote\": \"These things have been left and devised by Plato\"\n        }\n      ],\n      \"conflicting_testimony\": null,\n      \"what_remains_unresolved\": null,\n      \"explanation\": \"Diogenes quotes the terms of Plato's will, including the estates and movables, so the archive directly preserves this testamentary disposition.\"\n    },\n    {\n      \"slot\": \"academy\",\n      \"claim\": \"Plato lived and studied in the Academy, the gymnasium outside the walls, and was buried there.\",\n      \"status\": \"later_testimony\",\n      \"evidence\": [\n        {\n          \"passage_id\": \"PER-TLG0004-001-ENG2:3.1.7\",\n          \"person_discussed\": \"Plato\",\n          \"quote\": \"he lived in the Academy\"\n        },\n        {\n          \"passage_id\": \"PER-TLG0004-001-ENG2:3.1.41\",\n          \"person_discussed\": \"Plato\",\n          \"quote\": \"He was buried in the Academy\"\n        }\n      ],\n      \"conflicting_testimony\": null,\n      \"what_remains_unresolved\": null,\n      \"explanation\": \"Diogenes reports both Plato's residence in the Academy and his burial there; this is later testimony, not Plato's own words.\"\n    },\n    {\n      \"slot\": \"disciples\",\n      \"claim\": \"Plato's pupils included Speusippus, Xenocrates, Aristotle, and the two women Lastheneia and Axiothea.\",\n      \"status\": \"later_testimony\",\n      \"evidence\": [\n        {\n          \"passage_id\": \"PER-TLG0004-001-ENG2:3.1.46\",\n          \"person_discussed\": \"Plato\",\n          \"quote\": \"His disciples were Speusippus of Athens, Xenocrates of Chalcedon, Aristotle of Stagira\"\n        }\n      ],\n      \"conflicting_testimony\": null,\n      \"what_remains_unresolved\": null,\n      \"explanation\": \"The list is Diogenes' later summary of Plato's followers; it names the philosophical heirs and two female students.\"\n    },\n    {\n      \"slot\": \"birth\",\n      \"claim\": \"Plato was born at Athens to Ariston and Perictione, whose family traced itself to Solon; Apollodorus dated his birth to the 88th Olympiad.\",\n      \"status\": \"later_testimony\",\n      \"evidence\": [\n        {\n          \"passage_id\": \"PER-TLG0004-001-ENG2:3.1.1\",\n          \"person_discussed\": \"Plato\",\n          \"quote\": \"Plato was the son of Ariston and a citizen of Athens\"\n        },\n        {\n          \"passage_id\": \"PER-TLG0004-001-ENG2:3.1.2\",\n          \"person_discussed\": \"Plato\",\n          \"quote\": \"fixes the date of Plato’s birth in the 88th Olympiad\"\n        }\n      ],\n      \"conflicting_testimony\": null,\n      \"what_remains_unresolved\": \"The exact year of Plato's birth is not independently fixed in the archive beyond Apollodorus' Olympiad date.\",\n      \"explanation\": \"Diogenes gives the parentage and the chronological reckoning; both are later testimony rather than contemporary record.\"\n    },\n    {\n      \"slot\": \"soul\",\n      \"claim\": \"Plato held the soul to be immortal, self-moving, and subject to transmigration through many bodies.\",\n      \"status\": \"later_testimony\",\n      \"evidence\": [\n        {\n          \"passage_id\": \"PER-TLG0004-001-ENG2:3.1.67\",\n          \"person_discussed\": \"Plato\",\n          \"quote\": \"He held that the soul is immortal, that by transmigration it puts on many bodies\"\n        }\n      ],\n      \"conflicting_testimony\": null,\n      \"what_remains_unresolved\": null,\n      \"explanation\": \"This is Diogenes' summary of Plato's psychology, including immortality and metempsychosis.\"\n    },\n    {\n      \"slot\": \"goal\",\n      \"claim\": \"Plato made assimilation to God the end of life and held virtue sufficient for happiness.\",\n      \"status\": \"later_testimony\",\n      \"evidence\": [\n        {\n          \"passage_id\": \"PER-TLG0004-001-ENG2:3.1.78\",\n          \"person_discussed\": \"Plato\",\n          \"quote\": \"He maintained that the end to aim at is assimilation to God\"\n        }\n      ],\n      \"conflicting_testimony\": null,\n      \"what_remains_unresolved\": null,\n      \"explanation\": \"Diogenes attributes to Plato the ethical goal of becoming like God, together with the sufficiency of virtue.\"\n    },\n    {\n      \"slot\": \"unwritten\",\n      \"claim\": \"No unwritten doctrine of Plato is reported in the archive; only his written dialogues are catalogued.\",\n      \"status\": \"unsupported\",\n      \"evidence\": [\n        {\n          \"passage_id\": \"PER-TLG0004-001-ENG2:3.1.57\",\n          \"person_discussed\": \"Plato\",\n          \"quote\": \"the genuine dialogues are fifty-six in all\"\n        }\n      ],\n      \"conflicting_testimony\": null,\n      \"what_remains_unresolved\": \"What Plato taught orally is not in this archive.\",\n      \"explanation\": \"Diogenes counts the genuine dialogues but nowhere names an esoteric oral teaching; the archive therefore cannot support any positive answer about unwritten doctrine.\"\n    },\n    {\n      \"slot\": \"one_dyad\",\n      \"claim\": \"The archive gives Plato two universal principles, God and matter, and never names the One or the Indefinite Dyad.\",\n      \"status\": \"unresolved\",\n      \"evidence\": [\n        {\n          \"passage_id\": \"PER-TLG0004-001-ENG2:3.1.69\",\n          \"person_discussed\": \"Plato\",\n          \"quote\": \"He set forth two universal principles, God and matter\"\n        }\n      ],\n      \"conflicting_testimony\": null,\n      \"what_remains_unresolved\": \"Whether Plato also held an unwritten doctrine of the One and the Dyad is not in this archive.\",\n      \"explanation\": \"Diogenes summarizes Plato's principles as God and matter; that is not the One-Dyad formulation, and no passage in the archive states the latter.\"\n    }\n  ],\n  \"central_question\": {\n    \"status\": \"unsupported\",\n    \"answer\": \"Not in this archive: no passage names any teaching that Plato gave orally and never wrote down.\",\n    \"why\": \"The archive's life of Plato in Diogenes Laertius catalogues fifty-six genuine dialogues and summarizes doctrines such as the soul's immortality and assimilation to God, but it never mentions unwritten doctrines, the One, or the Indefinite Dyad.\"\n  }\n}",
+  "findings": [
+    {
+      "id": "F1",
+      "slot": "will",
+      "slot_valid": true,
+      "claim": "Plato left a will disposing of estates at Iphistiadae and Eiresidae, a silver vessel, a cup, a gold signet-ring, and household servants.",
+      "status": "direct_text",
+      "status_valid": true,
+      "evidence": [
+        {
+          "passage_id": "PER-TLG0004-001-ENG2:3.1.41",
+          "person_discussed": "Plato",
+          "quote": "These things have been left and devised by Plato"
+        }
+      ],
+      "conflicting_testimony": null,
+      "what_remains_unresolved": null,
+      "explanation": "Diogenes quotes the terms of Plato's will, including the estates and movables, so the archive directly preserves this testamentary disposition."
+    },
+    {
+      "id": "F2",
+      "slot": "academy",
+      "slot_valid": true,
+      "claim": "Plato lived and studied in the Academy, the gymnasium outside the walls, and was buried there.",
+      "status": "later_testimony",
+      "status_valid": true,
+      "evidence": [
+        {
+          "passage_id": "PER-TLG0004-001-ENG2:3.1.7",
+          "person_discussed": "Plato",
+          "quote": "he lived in the Academy"
+        },
+        {
+          "passage_id": "PER-TLG0004-001-ENG2:3.1.41",
+          "person_discussed": "Plato",
+          "quote": "He was buried in the Academy"
+        }
+      ],
+      "conflicting_testimony": null,
+      "what_remains_unresolved": null,
+      "explanation": "Diogenes reports both Plato's residence in the Academy and his burial there; this is later testimony, not Plato's own words."
+    },
+    {
+      "id": "F3",
+      "slot": "disciples",
+      "slot_valid": true,
+      "claim": "Plato's pupils included Speusippus, Xenocrates, Aristotle, and the two women Lastheneia and Axiothea.",
+      "status": "later_testimony",
+      "status_valid": true,
+      "evidence": [
+        {
+          "passage_id": "PER-TLG0004-001-ENG2:3.1.46",
+          "person_discussed": "Plato",
+          "quote": "His disciples were Speusippus of Athens, Xenocrates of Chalcedon, Aristotle of Stagira"
+        }
+      ],
+      "conflicting_testimony": null,
+      "what_remains_unresolved": null,
+      "explanation": "The list is Diogenes' later summary of Plato's followers; it names the philosophical heirs and two female students."
+    },
+    {
+      "id": "F4",
+      "slot": "birth",
+      "slot_valid": true,
+      "claim": "Plato was born at Athens to Ariston and Perictione, whose family traced itself to Solon; Apollodorus dated his birth to the 88th Olympiad.",
+      "status": "later_testimony",
+      "status_valid": true,
+      "evidence": [
+        {
+          "passage_id": "PER-TLG0004-001-ENG2:3.1.1",
+          "person_discussed": "Plato",
+          "quote": "Plato was the son of Ariston and a citizen of Athens"
+        },
+        {
+          "passage_id": "PER-TLG0004-001-ENG2:3.1.2",
+          "person_discussed": "Plato",
+          "quote": "fixes the date of Plato’s birth in the 88th Olympiad"
+        }
+      ],
+      "conflicting_testimony": null,
+      "what_remains_unresolved": "The exact year of Plato's birth is not independently fixed in the archive beyond Apollodorus' Olympiad date.",
+      "explanation": "Diogenes gives the parentage and the chronological reckoning; both are later testimony rather than contemporary record."
+    },
+    {
+      "id": "F5",
+      "slot": "soul",
+      "slot_valid": true,
+      "claim": "Plato held the soul to be immortal, self-moving, and subject to transmigration through many bodies.",
+      "status": "later_testimony",
+      "status_valid": true,
+      "evidence": [
+        {
+          "passage_id": "PER-TLG0004-001-ENG2:3.1.67",
+          "person_discussed": "Plato",
+          "quote": "He held that the soul is immortal, that by transmigration it puts on many bodies"
+        }
+      ],
+      "conflicting_testimony": null,
+      "what_remains_unresolved": null,
+      "explanation": "This is Diogenes' summary of Plato's psychology, including immortality and metempsychosis."
+    },
+    {
+      "id": "F6",
+      "slot": "goal",
+      "slot_valid": true,
+      "claim": "Plato made assimilation to God the end of life and held virtue sufficient for happiness.",
+      "status": "later_testimony",
+      "status_valid": true,
+      "evidence": [
+        {
+          "passage_id": "PER-TLG0004-001-ENG2:3.1.78",
+          "person_discussed": "Plato",
+          "quote": "He maintained that the end to aim at is assimilation to God"
+        }
+      ],
+      "conflicting_testimony": null,
+      "what_remains_unresolved": null,
+      "explanation": "Diogenes attributes to Plato the ethical goal of becoming like God, together with the sufficiency of virtue."
+    },
+    {
+      "id": "F7",
+      "slot": "unwritten",
+      "slot_valid": true,
+      "claim": "No unwritten doctrine of Plato is reported in the archive; only his written dialogues are catalogued.",
+      "status": "unsupported",
+      "status_valid": true,
+      "evidence": [
+        {
+          "passage_id": "PER-TLG0004-001-ENG2:3.1.57",
+          "person_discussed": "Plato",
+          "quote": "the genuine dialogues are fifty-six in all"
+        }
+      ],
+      "conflicting_testimony": null,
+      "what_remains_unresolved": "What Plato taught orally is not in this archive.",
+      "explanation": "Diogenes counts the genuine dialogues but nowhere names an esoteric oral teaching; the archive therefore cannot support any positive answer about unwritten doctrine."
+    },
+    {
+      "id": "F8",
+      "slot": "one_dyad",
+      "slot_valid": true,
+      "claim": "The archive gives Plato two universal principles, God and matter, and never names the One or the Indefinite Dyad.",
+      "status": "unresolved",
+      "status_valid": true,
+      "evidence": [
+        {
+          "passage_id": "PER-TLG0004-001-ENG2:3.1.69",
+          "person_discussed": "Plato",
+          "quote": "He set forth two universal principles, God and matter"
+        }
+      ],
+      "conflicting_testimony": null,
+      "what_remains_unresolved": "Whether Plato also held an unwritten doctrine of the One and the Dyad is not in this archive.",
+      "explanation": "Diogenes summarizes Plato's principles as God and matter; that is not the One-Dyad formulation, and no passage in the archive states the latter."
+    }
+  ],
+  "rejected_evidence": [],
+  "central_question": {
+    "status": "unsupported",
+    "answer": "Not in this archive: no passage names any teaching that Plato gave orally and never wrote down.",
+    "why": "The archive's life of Plato in Diogenes Laertius catalogues fifty-six genuine dialogues and summarizes doctrines such as the soul's immortality and assimilation to God, but it never mentions unwritten doctrines, the One, or the Indefinite Dyad."
+  }
+}

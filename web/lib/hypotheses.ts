@@ -41,7 +41,9 @@ function dataFile(...parts: string[]): string | null {
 export function loadHypotheses(): Ledger | null {
   const file = dataFile("hypotheses.json");
   if (!file) return null;
-  return JSON.parse(fs.readFileSync(file, "utf8")) as Ledger;
+  return JSON.parse(
+    fs.readFileSync(/* turbopackIgnore: true */ file, "utf8"),
+  ) as Ledger;
 }
 
 export function loadChronology(): Record<
@@ -50,5 +52,5 @@ export function loadChronology(): Record<
 > {
   const file = dataFile("manifests", "chronology.json");
   if (!file) return {};
-  return JSON.parse(fs.readFileSync(file, "utf8"));
+  return JSON.parse(fs.readFileSync(/* turbopackIgnore: true */ file, "utf8"));
 }

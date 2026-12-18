@@ -38,7 +38,7 @@ function resolveFile(kind: "packs" | "manifests" | "topics", name: string): stri
 
 function readJsonl(file: string): Section[] {
   return fs
-    .readFileSync(file, "utf8")
+    .readFileSync(/* turbopackIgnore: true */ file, "utf8")
     .split("\n")
     .filter(Boolean)
     .map((line) => JSON.parse(line) as Section);
@@ -96,7 +96,9 @@ export type CatalogEntry = {
 export function loadCatalog(): Record<string, CatalogEntry> {
   const file = tryResolveFile("manifests", "catalog.json");
   if (!file) return {};
-  return JSON.parse(fs.readFileSync(file, "utf8")) as Record<string, CatalogEntry>;
+  return JSON.parse(
+    fs.readFileSync(/* turbopackIgnore: true */ file, "utf8"),
+  ) as Record<string, CatalogEntry>;
 }
 
 export function loadChronology(): Record<
@@ -105,7 +107,7 @@ export function loadChronology(): Record<
 > {
   const file = tryResolveFile("manifests", "chronology.json");
   if (!file) return {};
-  return JSON.parse(fs.readFileSync(file, "utf8"));
+  return JSON.parse(fs.readFileSync(/* turbopackIgnore: true */ file, "utf8"));
 }
 
 export function loadManifest(pack: string): {
@@ -117,5 +119,5 @@ export function loadManifest(pack: string): {
   sha256: string;
 } {
   const file = resolveFile("manifests", `pack-${pack}.json`);
-  return JSON.parse(fs.readFileSync(file, "utf8"));
+  return JSON.parse(fs.readFileSync(/* turbopackIgnore: true */ file, "utf8"));
 }

@@ -5,6 +5,13 @@ Mediterranean and Near Eastern antiquity, built for the SubQ competition.
 
 Full write-up: [`SUBMISSION.md`](SUBMISSION.md).
 
+## The City That Forgot Plato
+
+`/city` is a playable archive case built for the Contextmaxxing Competition:
+two whole-archive Savant runs reconstruct what the city can honestly say about
+Plato before and after his books are erased, and every claim opens its exact
+source passage. Pipeline and results: [`research/plato/city/README.md`](research/plato/city/README.md).
+
 ## Layout
 
 ```

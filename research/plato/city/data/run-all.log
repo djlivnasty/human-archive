@@ -1,0 +1,41 @@
+Traceback (most recent call last):
+  File "/Users/olivianewman/Documents/Default Project/scripts/subq_client.py", line 174, in _open
+    with urllib.request.urlopen(request, timeout=self.timeout) as response:
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 214, in urlopen
+    return opener.open(url, data, timeout)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 517, in open
+    response = self._open(req, data)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 534, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 494, in _call_chain
+    result = func(*args)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 1389, in https_open
+    return self.do_open(http.client.HTTPSConnection, req,
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 1350, in do_open
+    r = h.getresponse()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/client.py", line 1349, in getresponse
+    response.begin()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/client.py", line 316, in begin
+    version, status, reason = self._read_status()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/client.py", line 285, in _read_status
+    raise RemoteDisconnected("Remote end closed connection without"
+http.client.RemoteDisconnected: Remote end closed connection without response
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/olivianewman/Documents/Default Project/research/plato/city/run_case.py", line 160, in <module>
+    raise SystemExit(main())
+  File "/Users/olivianewman/Documents/Default Project/research/plato/city/run_case.py", line 155, in main
+    run(mode, args.effort, args.max_tokens)
+  File "/Users/olivianewman/Documents/Default Project/research/plato/city/run_case.py", line 81, in run
+    result = ask_savant(
+  File "/Users/olivianewman/Documents/Default Project/research/plato/city/pipeline.py", line 222, in ask_savant
+    response = client.chat(
+  File "/Users/olivianewman/Documents/Default Project/scripts/subq_client.py", line 246, in chat
+    with self._open("/chat/completions", payload) as response:
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/contextlib.py", line 117, in __enter__
+    return next(self.gen)
+  File "/Users/olivianewman/Documents/Default Project/scripts/subq_client.py", line 201, in _open
+    raise SubqError(0, f"{type(exc).__name__}: {exc}", path) from exc
+subq_client.SubqError: SubQ /chat/completions failed (HTTP 0): RemoteDisconnected: Remote end closed connection without response

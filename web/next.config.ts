@@ -19,6 +19,7 @@ const nextConfig: NextConfig = {
   // web/data/packs (see web/README.md); local dev reads ../data/packs.
   outputFileTracingIncludes: {
     "/api/**": ["./data/**"],
+    "/city": ["./data/city/**"],
   },
 };
 

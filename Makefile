@@ -1,7 +1,7 @@
 # The Human Archive pipeline. Order matters: packs feed topics, topics feed
 # LOC-R, and every corpus change invalidates benchmark results.
 
-.PHONY: corpus topics locr validate matrix ladder report web test all
+.PHONY: corpus topics locr validate matrix ladder report web test city all
 
 corpus:
 	python3 scripts/build_corpus.py pack
@@ -41,6 +41,13 @@ report:
 
 web:
 	python3 scripts/prepare_web_data.py
+
+# THE CITY THAT FORGOT PLATO: two whole-archive Savant runs, an audit, the
+# long-context vs retrieval comparison, and the recorded case for /city.
+city:
+	python3 research/plato/city/run_case.py all
+	python3 research/plato/city/run_comparison.py
+	python3 research/plato/city/export_web.py
 
 test:
 	python3 scripts/test_build_corpus.py

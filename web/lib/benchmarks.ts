@@ -49,14 +49,17 @@ export function loadResults(): BenchRecord[] {
   const dir = resultsDir();
   if (!dir) return [];
   const records: BenchRecord[] = [];
-  for (const file of fs.readdirSync(dir).filter((name) => name.endsWith(".jsonl"))) {
+  for (const file of fs
+    .readdirSync(/* turbopackIgnore: true */ dir)
+    .filter((name) => name.endsWith(".jsonl"))) {
     const stem = file.replace(/\.jsonl$/, "");
     const revisionMatch = stem.match(/-r(\d+)$/);
     const revision = revisionMatch ? `r${revisionMatch[1]}` : "";
     const experiment = revisionMatch
       ? stem.slice(0, -revisionMatch[0].length)
       : stem;
-    const text = fs.readFileSync(path.join(dir, file), "utf8");
+    const filePath = path.join(/* turbopackIgnore: true */ dir, file);
+    const text = fs.readFileSync(/* turbopackIgnore: true */ filePath, "utf8");
     for (const line of text.split("\n")) {
       if (!line.trim()) continue;
       try {

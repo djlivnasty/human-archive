@@ -1,0 +1,209 @@
+{
+  "mode": "review",
+  "recorded": true,
+  "label": "Recorded Savant run - review",
+  "model": "subq-savant-1.4",
+  "reasoning_effort": "high",
+  "max_tokens": 64000,
+  "corpus": {
+    "pack": "3500k",
+    "sections": 34213,
+    "tokens_proxy_estimate": 3418720,
+    "counts_note": "tokens_proxy_estimate is the repository's section-level estimate (sum of the pack's token field), not a tokenizer count. The actual prompt_tokens reported by the API are recorded under usage.",
+    "exclusion_rule": "Exclude every section whose doc_id contains TLG0059 (the TLG canon number for Plato), including works whose authenticity is disputed (Cleitophon, Epinomis). Nothing else is removed.",
+    "excluded": {
+      "sections": 130,
+      "tokens_proxy_estimate": 81183,
+      "works": {
+        "PER-TLG0059-029-ENG2": {
+          "sections": 5,
+          "tokens": 3109,
+          "title": ""
+        },
+        "PER-TLG0059-023-ENG2": {
+          "sections": 81,
+          "tokens": 50619,
+          "title": ""
+        },
+        "PER-TLG0059-025-ENG2": {
+          "sections": 24,
+          "tokens": 15826,
+          "title": ""
+        },
+        "PER-TLG0059-035-ENG2": {
+          "sections": 20,
+          "tokens": 11629,
+          "title": ""
+        }
+      }
+    }
+  },
+  "elapsed_seconds": 213.3,
+  "usage": {
+    "prompt_tokens": 3016719,
+    "completion_tokens": 14457,
+    "total_tokens": 3031176,
+    "prompt_tokens_details": {
+      "cached_tokens": 3014656
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 13230
+    }
+  },
+  "cached_tokens": 3014656,
+  "reasoning_chars": 69710,
+  "raw_answer": "{\"reviews\":[{\"slot\":\"will\",\"verdict\":\"sound\",\"problem\":null,\"evidence\":[{\"passage_id\":\"PER-TLG0004-001-ENG2:3.1.41\",\"person_discussed\":\"Plato\",\"quote\":\"The terms of his will were as follows\"},{\"passage_id\":\"PER-TLG0004-001-ENG2:3.1.42\",\"person_discussed\":\"Plato\",\"quote\":\"I enfranchise Artemis.\"}],\"correction\":null},{\"slot\":\"academy\",\"verdict\":\"sound\",\"problem\":null,\"evidence\":[{\"passage_id\":\"PER-TLG0004-001-ENG2:3.1.41\",\"person_discussed\":\"Plato\",\"quote\":\"He was buried in the Academy\"},{\"passage_id\":\"PER-TLG0004-001-ENG2:4.1.1\",\"person_discussed\":\"Speusippus\",\"quote\":\"He was succeeded by Speusippus\"}],\"correction\":null},{\"slot\":\"disciples\",\"verdict\":\"duplicated\",\"problem\":\"The evidence list cites 3.1.46 twice, and the alleged repetition in the Life of Speusippus (4.1.2) is not cited.\",\"evidence\":[{\"passage_id\":\"PER-TLG0004-001-ENG2:3.1.46\",\"person_discussed\":\"Plato\",\"quote\":\"His disciples were Speusippus of Athens, Xenocrates of Chalcedon, Aristotle of Stagira\"},{\"passage_id\":\"PER-TLG0004-001-ENG2:4.1.2\",\"person_discussed\":\"Speusippus\",\"quote\":\"the two women who had been pupils of Plato\"}],\"correction\":\"Cite 3.1.46 once, and add 4.1.2 if the Speusippus repetition is to be mentioned.\"},{\"slot\":\"birth\",\"verdict\":\"duplicated\",\"problem\":\"The same passage, 3.1.3, is cited twice, so the list gives one attestation from it, not two.\",\"evidence\":[{\"passage_id\":\"PER-TLG0004-001-ENG2:3.1.2\",\"person_discussed\":\"Plato\",\"quote\":\"fixes the date of Plato’s birth in the 88th Olympiad\"},{\"passage_id\":\"PER-TLG0004-001-ENG2:3.1.3\",\"person_discussed\":\"Plato\",\"quote\":\"He belonged to the deme Collytus\"}],\"correction\":\"Cite 3.1.2 and 3.1.3 once each.\"},{\"slot\":\"soul\",\"verdict\":\"misattributed\",\"problem\":\"The third citation is from the Life of Pythagoras and states Pythagorean doctrine, not anything Plato held; it cannot corroborate the Platonic summary, and 3.1.67 is also repeated.\",\"evidence\":[{\"passage_id\":\"PER-TLG0004-001-ENG2:3.1.67\",\"person_discussed\":\"Plato\",\"quote\":\"He held that the soul is immortal, that by transmigration it puts on many bodies\"},{\"passage_id\":\"PER-TLG0004-001-ENG2:8.1.28\",\"person_discussed\":\"Pythagoras\",\"quote\":\"Soul is distinct from life; it is immortal\"}],\"correction\":\"Drop 8.1.28 and cite 3.1.67 once; if a Pythagorean parallel is wanted, present it separately as such.\"},{\"slot\":\"goal\",\"verdict\":\"duplicated\",\"problem\":\"The same passage, 3.1.78, is cited twice; it is one attestation.\",\"evidence\":[{\"passage_id\":\"PER-TLG0004-001-ENG2:3.1.78\",\"person_discussed\":\"Plato\",\"quote\":\"the end to aim at is assimilation to God\"},{\"passage_id\":\"PER-TLG0004-001-ENG2:3.1.79\",\"person_discussed\":\"Plato\",\"quote\":\"He was the first to define the notion of good\"}],\"correction\":\"Cite 3.1.78 once alongside 3.1.79.\"},{\"slot\":\"unwritten\",\"verdict\":\"sound\",\"problem\":null,\"evidence\":[{\"passage_id\":\"PER-TLG0004-001-ENG2:3.1.63\",\"person_discussed\":\"Plato\",\"quote\":\"Plato has employed a variety of terms in order to make his system less intelligible to the ignorant.\"},{\"passage_id\":\"PER-TLG0004-001-ENG2:3.1.37\",\"person_discussed\":\"Plato\",\"quote\":\"Nowhere in his writings does Plato mention himself by name\"},{\"passage_id\":\"PER-TLG0004-001-ENG2:3.1.86\",\"person_discussed\":\"Plato\",\"quote\":\"There are two divisions of law, the one written and the other unwritten.\"}],\"correction\":null},{\"slot\":\"one_dyad\",\"verdict\":\"sound\",\"problem\":null,\"evidence\":[{\"passage_id\":\"PER-TLG0004-001-ENG2:3.1.69\",\"person_discussed\":\"Plato\",\"quote\":\"He set forth two universal principles, God and matter\"},{\"passage_id\":\"PER-TLG0004-001-ENG2:8.1.25\",\"person_discussed\":\"Pythagoras\",\"quote\":\"the monad or unit; arising from this monad the undefined dyad\"}],\"correction\":null}],\"overall\":\"Most plaques faithfully report Diogenes Laertius, but the disciple, birth, and goal entries pad their evidence with duplicate citations, and the soul entry wrongly enlists a Pythagorean passage for Plato. Once those are corrected, the remaining claims are defensible as later testimony or explicitly unresolved questions.\"}",
+  "reviews": [
+    {
+      "slot": "will",
+      "verdict": "sound",
+      "problem": null,
+      "evidence": [
+        {
+          "passage_id": "PER-TLG0004-001-ENG2:3.1.41",
+          "person_discussed": "Plato",
+          "quote": "The terms of his will were as follows"
+        },
+        {
+          "passage_id": "PER-TLG0004-001-ENG2:3.1.42",
+          "person_discussed": "Plato",
+          "quote": "I enfranchise Artemis."
+        }
+      ],
+      "correction": null
+    },
+    {
+      "slot": "academy",
+      "verdict": "sound",
+      "problem": null,
+      "evidence": [
+        {
+          "passage_id": "PER-TLG0004-001-ENG2:3.1.41",
+          "person_discussed": "Plato",
+          "quote": "He was buried in the Academy"
+        },
+        {
+          "passage_id": "PER-TLG0004-001-ENG2:4.1.1",
+          "person_discussed": "Speusippus",
+          "quote": "He was succeeded by Speusippus"
+        }
+      ],
+      "correction": null
+    },
+    {
+      "slot": "disciples",
+      "verdict": "duplicated",
+      "problem": "The evidence list cites 3.1.46 twice, and the alleged repetition in the Life of Speusippus (4.1.2) is not cited.",
+      "evidence": [
+        {
+          "passage_id": "PER-TLG0004-001-ENG2:3.1.46",
+          "person_discussed": "Plato",
+          "quote": "His disciples were Speusippus of Athens, Xenocrates of Chalcedon, Aristotle of Stagira"
+        },
+        {
+          "passage_id": "PER-TLG0004-001-ENG2:4.1.2",
+          "person_discussed": "Speusippus",
+          "quote": "the two women who had been pupils of Plato"
+        }
+      ],
+      "correction": "Cite 3.1.46 once, and add 4.1.2 if the Speusippus repetition is to be mentioned."
+    },
+    {
+      "slot": "birth",
+      "verdict": "duplicated",
+      "problem": "The same passage, 3.1.3, is cited twice, so the list gives one attestation from it, not two.",
+      "evidence": [
+        {
+          "passage_id": "PER-TLG0004-001-ENG2:3.1.2",
+          "person_discussed": "Plato",
+          "quote": "fixes the date of Plato’s birth in the 88th Olympiad"
+        },
+        {
+          "passage_id": "PER-TLG0004-001-ENG2:3.1.3",
+          "person_discussed": "Plato",
+          "quote": "He belonged to the deme Collytus"
+        }
+      ],
+      "correction": "Cite 3.1.2 and 3.1.3 once each."
+    },
+    {
+      "slot": "soul",
+      "verdict": "misattributed",
+      "problem": "The third citation is from the Life of Pythagoras and states Pythagorean doctrine, not anything Plato held; it cannot corroborate the Platonic summary, and 3.1.67 is also repeated.",
+      "evidence": [
+        {
+          "passage_id": "PER-TLG0004-001-ENG2:3.1.67",
+          "person_discussed": "Plato",
+          "quote": "He held that the soul is immortal, that by transmigration it puts on many bodies"
+        },
+        {
+          "passage_id": "PER-TLG0004-001-ENG2:8.1.28",
+          "person_discussed": "Pythagoras",
+          "quote": "Soul is distinct from life; it is immortal"
+        }
+      ],
+      "correction": "Drop 8.1.28 and cite 3.1.67 once; if a Pythagorean parallel is wanted, present it separately as such."
+    },
+    {
+      "slot": "goal",
+      "verdict": "duplicated",
+      "problem": "The same passage, 3.1.78, is cited twice; it is one attestation.",
+      "evidence": [
+        {
+          "passage_id": "PER-TLG0004-001-ENG2:3.1.78",
+          "person_discussed": "Plato",
+          "quote": "the end to aim at is assimilation to God"
+        },
+        {
+          "passage_id": "PER-TLG0004-001-ENG2:3.1.79",
+          "person_discussed": "Plato",
+          "quote": "He was the first to define the notion of good"
+        }
+      ],
+      "correction": "Cite 3.1.78 once alongside 3.1.79."
+    },
+    {
+      "slot": "unwritten",
+      "verdict": "sound",
+      "problem": null,
+      "evidence": [
+        {
+          "passage_id": "PER-TLG0004-001-ENG2:3.1.63",
+          "person_discussed": "Plato",
+          "quote": "Plato has employed a variety of terms in order to make his system less intelligible to the ignorant."
+        },
+        {
+          "passage_id": "PER-TLG0004-001-ENG2:3.1.37",
+          "person_discussed": "Plato",
+          "quote": "Nowhere in his writings does Plato mention himself by name"
+        },
+        {
+          "passage_id": "PER-TLG0004-001-ENG2:3.1.86",
+          "person_discussed": "Plato",
+          "quote": "There are two divisions of law, the one written and the other unwritten."
+        }
+      ],
+      "correction": null
+    },
+    {
+      "slot": "one_dyad",
+      "verdict": "sound",
+      "problem": null,
+      "evidence": [
+        {
+          "passage_id": "PER-TLG0004-001-ENG2:3.1.69",
+          "person_discussed": "Plato",
+          "quote": "He set forth two universal principles, God and matter"
+        },
+        {
+          "passage_id": "PER-TLG0004-001-ENG2:8.1.25",
+          "person_discussed": "Pythagoras",
+          "quote": "the monad or unit; arising from this monad the undefined dyad"
+        }
+      ],
+      "correction": null
+    }
+  ],
+  "rejected_evidence": [],
+  "overall": "Most plaques faithfully report Diogenes Laertius, but the disciple, birth, and goal entries pad their evidence with duplicate citations, and the soul entry wrongly enlists a Pythagorean passage for Plato. Once those are corrected, the remaining claims are defensible as later testimony or explicitly unresolved questions."
+}

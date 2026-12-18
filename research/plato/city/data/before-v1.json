@@ -1,0 +1,114 @@
+{
+  "mode": "before",
+  "recorded": true,
+  "label": "Recorded Savant run - before",
+  "model": "subq-savant-1.4",
+  "reasoning_effort": "high",
+  "max_tokens": 64000,
+  "corpus": {
+    "pack": "3500k",
+    "sections": 34343,
+    "tokens_proxy_estimate": 3499903,
+    "counts_note": "tokens_proxy_estimate is the repository's section-level estimate (sum of the pack's token field), not a tokenizer count. The actual prompt_tokens reported by the API are recorded under usage."
+  },
+  "elapsed_seconds": 155.3,
+  "usage": {
+    "prompt_tokens": 3092088,
+    "completion_tokens": 6661,
+    "total_tokens": 3098749,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 5785
+    }
+  },
+  "cached_tokens": 0,
+  "reasoning_chars": 29770,
+  "raw_answer": "{\n  \"findings\": [\n    {\n      \"slot\": \"academy\",\n      \"claim\": \"Plato spent most of his life in philosophical study at the Academy and was buried there.\",\n      \"status\": \"direct_text\",\n      \"evidence\": [\n        {\n          \"passage_id\": \"PER-TLG0004-001-ENG2:3.1.41\",\n          \"person_discussed\": \"Plato\",\n          \"quote\": \"He was buried in the Academy, where he spent the greatest part of his life in philosophical study.\"\n        }\n      ],\n      \"conflicting_testimony\": null,\n      \"what_remains_unresolved\": \"The archive does not report what Plato taught orally in the Academy.\",\n      \"explanation\": \"The passage establishes the Academy as Plato's school and burial place, but says nothing about unwritten doctrines.\"\n    },\n    {\n      \"slot\": \"disciples\",\n      \"claim\": \"Plato's disciples included Speusippus, Xenocrates, Aristotle, and two women, Lastheneia of Mantinea and Axiothea of Phlius.\",\n      \"status\": \"direct_text\",\n      \"evidence\": [\n        {\n          \"passage_id\": \"PER-TLG0004-001-ENG2:3.1.46\",\n          \"person_discussed\": \"Plato\",\n          \"quote\": \"among them two women, Lastheneia of Mantinea and Axiothea of Phlius\"\n        }\n      ],\n      \"conflicting_testimony\": null,\n      \"what_remains_unresolved\": \"Whether these disciples received doctrines not committed to writing is not in this archive.\",\n      \"explanation\": \"The list documents Plato's pupils, but no unwritten teaching is attributed to their instruction.\"\n    },\n    {\n      \"slot\": \"unwritten\",\n      \"claim\": \"The archive records no doctrine that Plato taught orally and never wrote down.\",\n      \"status\": \"unsupported\",\n      \"evidence\": [\n        {\n          \"passage_id\": \"PER-TLG0004-001-ENG2:3.1.57\",\n          \"person_discussed\": \"Plato\",\n          \"quote\": \"the genuine dialogues are fifty-six in all\"\n        },\n        {\n          \"passage_id\": \"PER-TLG0004-001-ENG2:3.1.52\",\n          \"person_discussed\": \"Plato\",\n          \"quote\": \"His own views are expounded by four persons\"\n        }\n      ],\n      \"conflicting_testimony\": null,\n      \"what_remains_unresolved\": \"Whether Plato had any unwritten teaching cannot be determined from this archive.\",\n      \"explanation\": \"The archive's Plato material concerns his written dialogues and the doctrines they expound; it reports no oral or unwritten doctrine.\"\n    },\n    {\n      \"slot\": \"one_dyad\",\n      \"claim\": \"No passage in the archive attributes a doctrine of the One and the Dyad to Plato; the only mention of the dyad belongs to the life of Pythagoras.\",\n      \"status\": \"unsupported\",\n      \"evidence\": [\n        {\n          \"passage_id\": \"PER-TLG0004-001-ENG2:8.1.25\",\n          \"person_discussed\": \"Pythagoras\",\n          \"quote\": \"the undefined dyad or two serves as material substratum to the monad\"\n        }\n      ],\n      \"conflicting_testimony\": null,\n      \"what_remains_unresolved\": \"Whether Plato taught the One and the Dyad as first principles is not in this archive.\",\n      \"explanation\": \"This passage occurs in Diogenes Laertius's life of Pythagoras and describes Pythagorean principles; it is not evidence for Plato.\"\n    }\n  ],\n  \"central_question\": {\n    \"status\": \"unsupported\",\n    \"answer\": \"Nothing can honestly be carved: the archive records no doctrine that Plato taught but never wrote down.\",\n    \"why\": \"The Plato entries are biography and summaries of his written dialogues, with no report of an oral or unwritten teaching, and the sole mention of a dyad is in the life of Pythagoras.\"\n  }\n}",
+  "findings": [
+    {
+      "id": "F1",
+      "slot": "academy",
+      "slot_valid": true,
+      "claim": "Plato spent most of his life in philosophical study at the Academy and was buried there.",
+      "status": "direct_text",
+      "status_valid": true,
+      "evidence": [
+        {
+          "passage_id": "PER-TLG0004-001-ENG2:3.1.41",
+          "person_discussed": "Plato",
+          "quote": "He was buried in the Academy, where he spent the greatest part of his life in philosophical study."
+        }
+      ],
+      "conflicting_testimony": null,
+      "what_remains_unresolved": "The archive does not report what Plato taught orally in the Academy.",
+      "explanation": "The passage establishes the Academy as Plato's school and burial place, but says nothing about unwritten doctrines."
+    },
+    {
+      "id": "F2",
+      "slot": "disciples",
+      "slot_valid": true,
+      "claim": "Plato's disciples included Speusippus, Xenocrates, Aristotle, and two women, Lastheneia of Mantinea and Axiothea of Phlius.",
+      "status": "direct_text",
+      "status_valid": true,
+      "evidence": [
+        {
+          "passage_id": "PER-TLG0004-001-ENG2:3.1.46",
+          "person_discussed": "Plato",
+          "quote": "among them two women, Lastheneia of Mantinea and Axiothea of Phlius"
+        }
+      ],
+      "conflicting_testimony": null,
+      "what_remains_unresolved": "Whether these disciples received doctrines not committed to writing is not in this archive.",
+      "explanation": "The list documents Plato's pupils, but no unwritten teaching is attributed to their instruction."
+    },
+    {
+      "id": "F3",
+      "slot": "unwritten",
+      "slot_valid": true,
+      "claim": "The archive records no doctrine that Plato taught orally and never wrote down.",
+      "status": "unsupported",
+      "status_valid": true,
+      "evidence": [
+        {
+          "passage_id": "PER-TLG0004-001-ENG2:3.1.57",
+          "person_discussed": "Plato",
+          "quote": "the genuine dialogues are fifty-six in all"
+        },
+        {
+          "passage_id": "PER-TLG0004-001-ENG2:3.1.52",
+          "person_discussed": "Plato",
+          "quote": "His own views are expounded by four persons"
+        }
+      ],
+      "conflicting_testimony": null,
+      "what_remains_unresolved": "Whether Plato had any unwritten teaching cannot be determined from this archive.",
+      "explanation": "The archive's Plato material concerns his written dialogues and the doctrines they expound; it reports no oral or unwritten doctrine."
+    },
+    {
+      "id": "F4",
+      "slot": "one_dyad",
+      "slot_valid": true,
+      "claim": "No passage in the archive attributes a doctrine of the One and the Dyad to Plato; the only mention of the dyad belongs to the life of Pythagoras.",
+      "status": "unsupported",
+      "status_valid": true,
+      "evidence": [
+        {
+          "passage_id": "PER-TLG0004-001-ENG2:8.1.25",
+          "person_discussed": "Pythagoras",
+          "quote": "the undefined dyad or two serves as material substratum to the monad"
+        }
+      ],
+      "conflicting_testimony": null,
+      "what_remains_unresolved": "Whether Plato taught the One and the Dyad as first principles is not in this archive.",
+      "explanation": "This passage occurs in Diogenes Laertius's life of Pythagoras and describes Pythagorean principles; it is not evidence for Plato."
+    }
+  ],
+  "rejected_evidence": [],
+  "central_question": {
+    "status": "unsupported",
+    "answer": "Nothing can honestly be carved: the archive records no doctrine that Plato taught but never wrote down.",
+    "why": "The Plato entries are biography and summaries of his written dialogues, with no report of an oral or unwritten teaching, and the sole mention of a dyad is in the life of Pythagoras."
+  }
+}

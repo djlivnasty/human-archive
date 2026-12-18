@@ -5,6 +5,12 @@ export const dynamic = "force-dynamic";
 
 const MODULES = [
   {
+    href: "/city",
+    kicker: "Case file",
+    title: "The City That Forgot Plato",
+    body: "A playable archive case: erase Plato's books and watch two whole-archive Savant runs decide what the plaque can still honestly say.",
+  },
+  {
     href: "/lab",
     kicker: "Module 1",
     title: "The Lost Library Lab",

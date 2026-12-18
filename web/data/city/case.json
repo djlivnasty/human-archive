@@ -1,0 +1,2017 @@
+{
+  "meta": {
+    "title": "THE CITY THAT FORGOT PLATO",
+    "subtitle": "An archive case for the Contextmaxxing Competition",
+    "built": "2026-12-14",
+    "model": "subq-savant-1.4",
+    "recorded": true,
+    "label": "Recorded Savant runs. Playback is labelled; the live follow-up field calls Savant.",
+    "corpus": {
+      "before": {
+        "sections": 34343,
+        "tokens_proxy_estimate": 3499903,
+        "prompt_tokens": 3092187,
+        "elapsed_seconds": 306.2
+      },
+      "after": {
+        "sections": 34213,
+        "tokens_proxy_estimate": 3418720,
+        "prompt_tokens": 3015145,
+        "elapsed_seconds": 519.5,
+        "excluded_sections": 130,
+        "excluded_tokens_proxy_estimate": 81183,
+        "exclusion_rule": "Exclude every section whose doc_id contains TLG0059 (the TLG canon number for Plato), including works whose authenticity is disputed (Cleitophon, Epinomis). Nothing else is removed."
+      }
+    },
+    "usage_note": "tokens_proxy_estimate is the repository's estimate, not a tokenizer count. prompt_tokens is what the API actually reported."
+  },
+  "passages": {
+    "PER-TLG0004-001-ENG2:1.1.24": {
+      "citation": "PER-TLG0004-001-ENG2:1.1.24",
+      "doc_id": "PER-TLG0004-001-ENG2",
+      "section": "1.1.24",
+      "text": "And some, including Choerilus the poet, declare that he was the first to maintain the immortality of the soul. He was the first to determine the sun’s course from solstice to solstice, and according to some the first to declare the size of the sun to be one seven hundred and twentieth part of the solar circle, and the size of the moon to be the same fraction of the lunar circle. He was the first to give the last day of the month the name of Thirtieth, and the first, some say, to discuss physical problems. Aristotle and Hippias affirm that, arguing from the magnet and from amber, he attributed a soul or life even to inanimate objects. Pamphila states that, having learnt geometry from the Egyptians, he was the first to inscribe a right-angled triangle in a circle, whereupon he sacrificed an ox.",
+      "survives_erasure": true,
+      "author": "Diogenes Laertius",
+      "work": "Lives of Eminent Philosophers",
+      "date": "3rd century CE (c. 180-240)",
+      "authenticity": "accepted",
+      "language": "eng"
+    },
+    "PER-TLG0004-001-ENG2:3.1.1": {
+      "citation": "PER-TLG0004-001-ENG2:3.1.1",
+      "doc_id": "PER-TLG0004-001-ENG2",
+      "section": "3.1.1",
+      "text": "Plato was the son of Ariston and a citizen of Athens. His mother was Perictione (or Potone), who traced back her descent to Solon. For Solon had a brother, Dropides; he was the father of Critias, who was the father of Callaeschrus, who was the father of Critias, one of the Thirty, as well as of Glaucon, who was the father of Charmides and Perictione. Thus Plato, the son of this Perictione and Ariston, was in the sixth generation from Solon. And Solon traced his descent to Neleus and Poseidon. His father too is said to be in the direct line from Codrus, the son of Melanthus, and, according to Thrasylus, Codrus and Melanthus also trace their descent from Poseidon.",
+      "survives_erasure": true,
+      "author": "Diogenes Laertius",
+      "work": "Lives of Eminent Philosophers",
+      "date": "3rd century CE (c. 180-240)",
+      "authenticity": "accepted",
+      "language": "eng"
+    },
+    "PER-TLG0004-001-ENG2:3.1.2": {
+      "citation": "PER-TLG0004-001-ENG2:3.1.2",
+      "doc_id": "PER-TLG0004-001-ENG2",
+      "section": "3.1.2",
+      "text": "Speusippus in the work entitled Plato’s Funeral Feast, Clearchus in his Encomium on Plato, and Anaxilaïdes in his second book On Philosophers, tell us that there was a story at Athens that Ariston made violent love to Perictione, then in her bloom, and failed to win her; and that, when he ceased to offer violence, Apollo appeared to him in a dream, whereupon he left her unmolested until her child was born. Apollodorus in his Chronology fixes the date of Plato’s birth in the 88th Olympiad, on the seventh day of the month Thargelion, the same day on which the Delians say that Apollo himself was born. He died, according to Hermippus, at a wedding feast, in the first year of the 108th Olympiad, in his eightyfirst year.",
+      "survives_erasure": true,
+      "author": "Diogenes Laertius",
+      "work": "Lives of Eminent Philosophers",
+      "date": "3rd century CE (c. 180-240)",
+      "authenticity": "accepted",
+      "language": "eng"
+    },
+    "PER-TLG0004-001-ENG2:3.1.3": {
+      "citation": "PER-TLG0004-001-ENG2:3.1.3",
+      "doc_id": "PER-TLG0004-001-ENG2",
+      "section": "3.1.3",
+      "text": "Neanthes, however, makes him die at the age of eighty-four. He is thus seen to be six years the junior of Isocrates. For Isocrates was born in the archonship of Lysimachus, Plato in that of Ameinias, the year of Pericles’ death. He belonged to the deme Collytus, as is stated by Antileon in his second book On Dates. He was born, according to some, in Aegina, in the house of Phidiades, the son of Thales, as Favorinus states in his Miscellaneous History, for his father had been sent along with others to Aegina to settle in the island, but returned to Athens when the Athenians were expelled by the Lacedaemonians, who championed the Aeginetan cause. That Plato acted as choregus at Athens, the cost being defrayed by Dion, is stated by Athenodorus in the eighth book of a work entitled Walks.",
+      "survives_erasure": true,
+      "author": "Diogenes Laertius",
+      "work": "Lives of Eminent Philosophers",
+      "date": "3rd century CE (c. 180-240)",
+      "authenticity": "accepted",
+      "language": "eng"
+    },
+    "PER-TLG0004-001-ENG2:3.1.37": {
+      "citation": "PER-TLG0004-001-ENG2:3.1.37",
+      "doc_id": "PER-TLG0004-001-ENG2",
+      "section": "3.1.37",
+      "text": "Nowhere in his writings does Plato mention himself by name, except in the dialogue On the Soul and the Apology. Aristotle remarks that the style of the dialogues is half-way between poetry and prose. And according to Favorinus, when Plato read the dialogue On the Soul, Aristotle alone stayed to the end; the rest of the audience got up and went away. Some say that Philippus of Opus copied out the Laws, which were left upon waxen tablets, and it is said that he was the author of the Epinomis. Euphorion and Panaetius relate that the beginning of the Republic was found several times revised and rewritten, and the Republic itself Aristoxenus declares to have been nearly all of it included in the Controversies of Protagoras.",
+      "survives_erasure": true,
+      "author": "Diogenes Laertius",
+      "work": "Lives of Eminent Philosophers",
+      "date": "3rd century CE (c. 180-240)",
+      "authenticity": "accepted",
+      "language": "eng"
+    },
+    "PER-TLG0004-001-ENG2:3.1.4": {
+      "citation": "PER-TLG0004-001-ENG2:3.1.4",
+      "doc_id": "PER-TLG0004-001-ENG2",
+      "section": "3.1.4",
+      "text": "He had two brothers, Adeimantus and Glaucon, and a sister, Potone, who was the mother of Speusippus. He was taught letters in the school of Dionysius, who is mentioned by him in the Rivals. And he learnt gymnastics under Ariston, the Argive wrestler. And from him he received the name of Plato on account of his robust figure, in place of his original name which was Aristocles, after his grandfather, as Alexander informs us in his Successions of Philosophers. But others affirm that he got the name Plato from the breadth of his style, or from the breadth of his forehead, as suggested by Neanthes. Others again affirm that he wrestled in the Isthmian Games—this is stated by Dicaearchus in his first book On Lives—",
+      "survives_erasure": true,
+      "author": "Diogenes Laertius",
+      "work": "Lives of Eminent Philosophers",
+      "date": "3rd century CE (c. 180-240)",
+      "authenticity": "accepted",
+      "language": "eng"
+    },
+    "PER-TLG0004-001-ENG2:3.1.41": {
+      "citation": "PER-TLG0004-001-ENG2:3.1.41",
+      "doc_id": "PER-TLG0004-001-ENG2",
+      "section": "3.1.41",
+      "text": "He was buried in the Academy, where he spent the greatest part of his life in philosophical study. And hence the school which he founded was called the Academic school. And all the students there joined in the funeral procession. The terms of his will were as follows: These things have been left and devised by Plato: the estate in Iphistiadae, bounded on the north by the road from the temple at Cephisia, on the south by the temple of Heracles in Iphistiadae, on the east by the property of Archestratus of Phrearrhi, on the west by that of Philippus of Chollidae: this it shall be unlawful for anyone to sell or alienate, but it shall be the property of the boy Adeimantus to all intents and purposes:",
+      "survives_erasure": true,
+      "author": "Diogenes Laertius",
+      "work": "Lives of Eminent Philosophers",
+      "date": "3rd century CE (c. 180-240)",
+      "authenticity": "accepted",
+      "language": "eng"
+    },
+    "PER-TLG0004-001-ENG2:3.1.42": {
+      "citation": "PER-TLG0004-001-ENG2:3.1.42",
+      "doc_id": "PER-TLG0004-001-ENG2",
+      "section": "3.1.42",
+      "text": "the estate in Eiresidae which I bought of Callimachus, bounded on the north by the property of Eurymedon of Myrrhinus, on the south by the property of Demostratus of Xypete, on the east by that of Eurymedon of Myrrhinus, and on the west by the Cephisus; three minae of silver; a silver vessel weighing 165 drachmas; a cup weighing 45 drachmas; a gold signet-ring and earring together weighing four drachmas and three obols. Euclides the lapidary owes me three minae. I enfranchise Artemis. I leave four household servants, Tychon, Bictas, Apollonides and Dionysius.",
+      "survives_erasure": true,
+      "author": "Diogenes Laertius",
+      "work": "Lives of Eminent Philosophers",
+      "date": "3rd century CE (c. 180-240)",
+      "authenticity": "accepted",
+      "language": "eng"
+    },
+    "PER-TLG0004-001-ENG2:3.1.46": {
+      "citation": "PER-TLG0004-001-ENG2:3.1.46",
+      "doc_id": "PER-TLG0004-001-ENG2",
+      "section": "3.1.46",
+      "text": "His disciples were Speusippus of Athens, Xenocrates of Chalcedon, Aristotle of Stagira, Philippus of Opus, Hestiaeus of Perinthus, Dion of Syracuse, Amyclus of Heraclea, Erastus and Coriscus of Scepsus, Timolaus of Cyzicus, Euaeon of Lampsacus, Python and Heraclides of Aenus, Hippothales and Callippus of Athens, Demetrius of Amphipolis, Heraclides of Pontus, and many others, among them two women, Lastheneia of Mantinea and Axiothea of Phlius, who is reported by Dicaearchus to have worn men’s clothes. Some say that Theophrastus too attended his lectures. Chamaeleon adds Hyperides the orator and Lycurgus,",
+      "survives_erasure": true,
+      "author": "Diogenes Laertius",
+      "work": "Lives of Eminent Philosophers",
+      "date": "3rd century CE (c. 180-240)",
+      "authenticity": "accepted",
+      "language": "eng"
+    },
+    "PER-TLG0004-001-ENG2:3.1.55": {
+      "citation": "PER-TLG0004-001-ENG2:3.1.55",
+      "doc_id": "PER-TLG0004-001-ENG2",
+      "section": "3.1.55",
+      "text": "This is the rhetorical form of induction, since rhetoric also is concerned with particular facts and not with universals. It does not inquire about justice in the abstract, but about particular cases of justice. The other kind, where the general proposition is first established by means of particular facts, is the induction of dialectic. For instance, the question put is whether the soul is immortal, and whether the living come back from the dead. And this is proved in the dialogue On the Soul by means of a certain general proposition, that opposites proceed from opposites. And the general proposition itself is established by means of certain propositions which are particular, as that sleep comes from waking and vice versa, the greater from the less and vice versa. This is the form which he used to establish his own views.",
+      "survives_erasure": true,
+      "author": "Diogenes Laertius",
+      "work": "Lives of Eminent Philosophers",
+      "date": "3rd century CE (c. 180-240)",
+      "authenticity": "accepted",
+      "language": "eng"
+    },
+    "PER-TLG0004-001-ENG2:3.1.63": {
+      "citation": "PER-TLG0004-001-ENG2:3.1.63",
+      "doc_id": "PER-TLG0004-001-ENG2",
+      "section": "3.1.63",
+      "text": "Plato has employed a variety of terms in order to make his system less intelligible to the ignorant. But in a special sense he considers wisdom to be the science of those things which are objects of thought and really existent, the science which, he says, is concerned with God and the soul as separate from the body. And especially by wisdom he means philosophy, which is a yearning for divine wisdom. And in a general sense all experience is also termed by him wisdom, e.g. when he calls a craftsman wise. And he applies the same terms with very different meanings. For instance, the word φαῦλος (slight, plain) is employed by him in the sense of ἁπλοῦς (simple, honest), just as it is applied to Heracles in the Licymnius of Euripides in the following passage: Plain (φαῦλος), unaccomplished, staunch to do great deeds, unversed in talk, with all his store of wisdom curtailed to action.",
+      "survives_erasure": true,
+      "author": "Diogenes Laertius",
+      "work": "Lives of Eminent Philosophers",
+      "date": "3rd century CE (c. 180-240)",
+      "authenticity": "accepted",
+      "language": "eng"
+    },
+    "PER-TLG0004-001-ENG2:3.1.67": {
+      "citation": "PER-TLG0004-001-ENG2:3.1.67",
+      "doc_id": "PER-TLG0004-001-ENG2",
+      "section": "3.1.67",
+      "text": "The doctrines he approved are these. He held that the soul is immortal, that by transmigration it puts on many bodies, and that it has a numerical first principle, whereas the first principle of the body is geometrical; and he defined soul as the idea of vital breath diffused in all directions. He held that it is self-moved and tripartite, the rational part of it having its seat in the head, the passionate part about the heart, while the appetitive is placed in the region of the navel and the liver..",
+      "survives_erasure": true,
+      "author": "Diogenes Laertius",
+      "work": "Lives of Eminent Philosophers",
+      "date": "3rd century CE (c. 180-240)",
+      "authenticity": "accepted",
+      "language": "eng"
+    },
+    "PER-TLG0004-001-ENG2:3.1.69": {
+      "citation": "PER-TLG0004-001-ENG2:3.1.69",
+      "doc_id": "PER-TLG0004-001-ENG2",
+      "section": "3.1.69",
+      "text": "And the division from the centre to the circumference which is adjusted in harmony with the soul being thus determined, the soul knows that which is, and adjusts it proportionately because she has the elements proportionately disposed in herself. And when the circle of the Other revolves aright, the result is opinion; but from the regular motion of the circle of the Same comes knowledge. He set forth two universal principles, God and matter, and he calls God mind and cause; he held that matter is devoid of form and unlimited, and that composite things arise out of it; and that it was once in disorderly motion but, inasmuch as God preferred order to disorder, was by him brought together in one place.",
+      "survives_erasure": true,
+      "author": "Diogenes Laertius",
+      "work": "Lives of Eminent Philosophers",
+      "date": "3rd century CE (c. 180-240)",
+      "authenticity": "accepted",
+      "language": "eng"
+    },
+    "PER-TLG0004-001-ENG2:3.1.78": {
+      "citation": "PER-TLG0004-001-ENG2:3.1.78",
+      "doc_id": "PER-TLG0004-001-ENG2",
+      "section": "3.1.78",
+      "text": "On good and evil he would discourse to this effect. He maintained that the end to aim at is assimilation to God, that virtue is in itself sufficient for happiness, but that it needs in addition, as instruments for use, first, bodily advantages like health and strength, sound senses and the like, and, secondly, external advantages such as wealth, good birth and reputation. But the wise man will be no less happy even if he be without these things. Again, he will take part in public affairs, will marry, and will refrain from breaking the laws which have been made. And as far as circumstances allow he will legislate for his own country, unless in the extreme corruption of the people he sees that the state of affairs completely justifies his abstention.",
+      "survives_erasure": true,
+      "author": "Diogenes Laertius",
+      "work": "Lives of Eminent Philosophers",
+      "date": "3rd century CE (c. 180-240)",
+      "authenticity": "accepted",
+      "language": "eng"
+    },
+    "PER-TLG0004-001-ENG2:3.1.79": {
+      "citation": "PER-TLG0004-001-ENG2:3.1.79",
+      "doc_id": "PER-TLG0004-001-ENG2",
+      "section": "3.1.79",
+      "text": "He thinks that the gods take note of human life and that there are superhuman beings. He was the first to define the notion of good as that which is bound up with whatever is praiseworthy and rational and useful and proper and becoming. And all these are bound up with that which is consistent and in accord with nature. He also discoursed on the propriety of names, and indeed he was the first to frame a science for rightly asking and answering questions, having employed it himself to excess. And in the dialogues he conceived righteousness to be the law of God because it is stronger to incite men to do righteous acts, that malefactors may not be punished after death also.",
+      "survives_erasure": true,
+      "author": "Diogenes Laertius",
+      "work": "Lives of Eminent Philosophers",
+      "date": "3rd century CE (c. 180-240)",
+      "authenticity": "accepted",
+      "language": "eng"
+    },
+    "PER-TLG0004-001-ENG2:3.1.86": {
+      "citation": "PER-TLG0004-001-ENG2:3.1.86",
+      "doc_id": "PER-TLG0004-001-ENG2",
+      "section": "3.1.86",
+      "text": "There are two divisions of law, the one written and the other unwritten. Written law is that under which we live in different cities, but that which has arisen out of custom is called unwritten law; for instance, not to appear in the market-place undressed or in women’s attire. There is no statute forbidding this, but nevertheless we abstain from such conduct because it is prohibited by an unwritten law. Thus law is either written or unwritten. There are five kinds of speech, of which one is that which politicians employ in the assemblies; this is called political speech.",
+      "survives_erasure": true,
+      "author": "Diogenes Laertius",
+      "work": "Lives of Eminent Philosophers",
+      "date": "3rd century CE (c. 180-240)",
+      "authenticity": "accepted",
+      "language": "eng"
+    },
+    "PER-TLG0004-001-ENG2:4.1.1": {
+      "citation": "PER-TLG0004-001-ENG2:4.1.1",
+      "doc_id": "PER-TLG0004-001-ENG2",
+      "section": "4.1.1",
+      "text": "The foregoing is the best account of Plato that we were able to compile after a diligent examination of the authorities. He was succeeded by Speusippus, an Athenian and son of Eurymedon, who belonged to the deme of Myrrhinus, and was the son of Plato’s sister Potone. He was head of the school for eight years beginning in the 108th Olympiad. He set up statues of the Graces in the shrine of the Muses erected by Plato in the Academy. He adhered faithfully to Plato’s doctrines. In character, however, he was unlike him, being prone to anger and easily overcome by pleasures. At any rate there is a story that in a fit of passion he flung his favourite dog into the well, and that pleasure was the sole motive for his journey to Macedonia to be present at the wedding-feast of Casander.",
+      "survives_erasure": true,
+      "author": "Diogenes Laertius",
+      "work": "Lives of Eminent Philosophers",
+      "date": "3rd century CE (c. 180-240)",
+      "authenticity": "accepted",
+      "language": "eng"
+    },
+    "PER-TLG0004-001-ENG2:4.1.2": {
+      "citation": "PER-TLG0004-001-ENG2:4.1.2",
+      "doc_id": "PER-TLG0004-001-ENG2",
+      "section": "4.1.2",
+      "text": "It was said that among those who attended his lectures were the two women who had been pupils of Plato, Lastheneia of Mantinea and Axiothea of Phlius. And at the time Dionysius in a letter says derisively, We may judge of your wisdom by the Arcadian girl who is your pupil. And, whereas Plato exempted from fees all who came to him, you levy tribute on them and collect it whether they will or no. According to Diodorus in the first book of his Memorabilia, Speusippus was the first to discern the common element in all studies and to bring them into connexion with each other so far as that was possible.",
+      "survives_erasure": true,
+      "author": "Diogenes Laertius",
+      "work": "Lives of Eminent Philosophers",
+      "date": "3rd century CE (c. 180-240)",
+      "authenticity": "accepted",
+      "language": "eng"
+    },
+    "PER-TLG0004-001-ENG2:8.1.1": {
+      "citation": "PER-TLG0004-001-ENG2:8.1.1",
+      "doc_id": "PER-TLG0004-001-ENG2",
+      "section": "8.1.1",
+      "text": "Having now completed our account of the philosophy of Ionia starting with Thales, as well as of its chief representatives, let us proceed to examine the philosophy of Italy, which was started by Pythagoras, son of the gem-engraver Mnesarchus, and according to Hermippus, a Samian, or, according to Aristoxenus, a Tyrrhenian from one of those islands which the Athenians held after clearing them of their Tyrrhenian inhabitants. Some indeed say that he was descended through Euthyphro, Hippasus and Marmacus from Cleonymus, who was exiled from Phlius, and that, as Marmacus lived in Samos, so Pythagoras was called a Samian.",
+      "survives_erasure": true,
+      "author": "Diogenes Laertius",
+      "work": "Lives of Eminent Philosophers",
+      "date": "3rd century CE (c. 180-240)",
+      "authenticity": "accepted",
+      "language": "eng"
+    },
+    "PER-TLG0004-001-ENG2:8.1.25": {
+      "citation": "PER-TLG0004-001-ENG2:8.1.25",
+      "doc_id": "PER-TLG0004-001-ENG2",
+      "section": "8.1.25",
+      "text": "The principle of all things is the monad or unit; arising from this monad the undefined dyad or two serves as material substratum to the monad, which is cause; from the monad and the undefined dyad spring numbers; from numbers, points; from points, lines; from lines, plane figures; from plane figures, solid figures; from solid figures, sensible bodies, the elements of which are four, fire, water, earth and air; these elements interchange and turn into one another completely, and combine to produce a universe animate, intelligent, spherical, with the earth at its centre, the earth itself too being spherical and inhabited round about.",
+      "survives_erasure": true,
+      "author": "Diogenes Laertius",
+      "work": "Lives of Eminent Philosophers",
+      "date": "3rd century CE (c. 180-240)",
+      "authenticity": "accepted",
+      "language": "eng"
+    },
+    "PER-TLG0004-001-ENG2:8.1.28": {
+      "citation": "PER-TLG0004-001-ENG2:8.1.28",
+      "doc_id": "PER-TLG0004-001-ENG2",
+      "section": "8.1.28",
+      "text": "All things live which partake of heat—this is why plants are living things —but all have not soul, which is a detached part of aether, partly the hot and partly the cold, for it partakes of cold aether too. Soul is distinct from life; it is immortal, since that from which it is detached is immortal. Living creatures are reproduced from one another by germination; there is no such thing as spontaneous generation from earth. The germ is a clot of brain containing hot vapour within it; and this, when brought to the womb, throws out, from the brain, ichor, fluid and blood, whence are formed flesh, sinews, bones, hairs, and the whole of the body, while soul and sense come from the vapour within.",
+      "survives_erasure": true,
+      "author": "Diogenes Laertius",
+      "work": "Lives of Eminent Philosophers",
+      "date": "3rd century CE (c. 180-240)",
+      "authenticity": "accepted",
+      "language": "eng"
+    },
+    "PER-TLG0059-023-ENG2:524": {
+      "citation": "PER-TLG0059-023-ENG2:524",
+      "doc_id": "PER-TLG0059-023-ENG2",
+      "section": "524",
+      "text": "Soc. Now I, knowing all this before you, have appointed sons of my own to be judges; two from Asia, Minos and Rhadamanthus, and one from Europe, Aeacus. These, when their life is ended, shall give judgement in the meadow at the dividing of the road, whence are the two ways leading, one to the Isles of the Blest, and the other to Tartarus. And those who come from Asia shall Rhadamanthus try, and those from Europe, Aeacus; and to Minos I will give the privilege of the final decision, if the other two be in any doubt; that the judgement upon this journey of mankind may be supremely just. This, Callicles, is what I have heard and believe to be true; and from these stories, on my reckoning, we must draw some such moral as this: death, as it seems to me, is actually nothing but the disconnection of two things, the soul and the body, from each other. And so when they are disconnected from one another, each of them keeps its own condition very much as it was when the man was alive, the body having its own nature, with its treatments and experiences all manifest upon it. For instance, if anyone’s body was large by nature or by feeding or by both when he was alive, his corpse will be large also when he is dead; and if he was fat, it will be fat too after his death, and so on for the rest; or again, if he used to follow the fashion of long hair, long-haired also will be his corpse. Again, if anyone had been a sturdy rogue, and bore traces of his stripes in scars on his body, either from the whip or from other wounds, while yet alive, then after death too his body has these marks visible upon it; or if anyone’s limbs were broken or distorted in life, these same effects are manifest in death. In a word, whatever sort of bodily appearance a man had acquired in life, that is manifest also after his death either wholly or in the main for some time. And so it seems to me that the same is the case with the soul too, Callicles: when a man’s soul is stripped bare of the body, all its natural gifts, and the experiences added to that soul as the result of his various pursuits, are manifest in it. So when they have arrived in presence of their judge, they of Asia before Rhadamanthus, these Rhadamanthus sets before him and surveys the soul of each, not knowing whose it is; nay, often when he has laid hold of the Great King or some other prince or potentate, he perceives the utter unhealthiness of his soul, striped all over with the scourge, and a mass of wounds, the work of perjuries and injustice;",
+      "survives_erasure": false,
+      "author": "Plato",
+      "work": "Gorgias",
+      "date": "c. 380s BCE",
+      "authenticity": "accepted",
+      "language": "eng"
+    },
+    "PER-TLG0062-006-ENG2:7": {
+      "citation": "PER-TLG0062-006-ENG2:7",
+      "doc_id": "PER-TLG0062-006-ENG2",
+      "section": "7",
+      "text": "You may be sure I propose to mention the most important point in the nature of the fly. It is, I think, the only point that Plato overlooks in his discussion of the soul and its immortality. When ashes are sprinkled on a dead fly, she revives and has a second birth and a new life from the beginning. This should absolutely convince everyone that the fly’s soul is immortal like ours, since after leaving the body it comes back again, recognises and reanimates it, and makes the fly take wing. It also confirms the story that the soul of Hermotimus of Clazomenae would often leave him and go away by itself, and then, returning, would occupy his body again and restore him to life.",
+      "survives_erasure": true,
+      "author": "Lucian of Samosata",
+      "work": "The Fly",
+      "date": "",
+      "authenticity": "",
+      "language": "eng"
+    },
+    "PER-TLG0094-003-ENG2:4.7": {
+      "citation": "PER-TLG0094-003-ENG2:4.7",
+      "doc_id": "PER-TLG0094-003-ENG2",
+      "section": "4.7",
+      "text": "Chapter VII. OF THE SOUL’S IMMORTALITY. PLATO and Pythagoras say that the soul is immortal; when it departs out of the body, it retreats to the soul of the world, which is a being of the same nature with it. The Stoics, when the souls leave the bodies, they are carried to divers places; the souls of the unlearned and ignorant descend to the coagmentation of earthly things, but the learned and vigorous endure till the general fire. Epicurus and Democritus, the soul is mortal, and it perisheth with the body. Plato and Pythagoras, that part of the soul of man which is rational is eternal; for though it be not God, yet it is the product of an eternal Deity; but that part of the soul which is divested of reason dies.",
+      "survives_erasure": true,
+      "author": "Pseudo-Plutarch",
+      "work": "Of Those Sentiments Concerning Nature (Placita)",
+      "date": "Roman imperial, 1st-2nd century CE",
+      "authenticity": "doxography compiled from earlier sources",
+      "language": "eng"
+    }
+  },
+  "excluded_works": [
+    {
+      "doc_id": "PER-TLG0059-029-ENG2",
+      "title": "Cleitophon",
+      "sections": 5,
+      "tokens": 3109
+    },
+    {
+      "doc_id": "PER-TLG0059-023-ENG2",
+      "title": "Gorgias",
+      "sections": 81,
+      "tokens": 50619
+    },
+    {
+      "doc_id": "PER-TLG0059-025-ENG2",
+      "title": "Hippias Major",
+      "sections": 24,
+      "tokens": 15826
+    },
+    {
+      "doc_id": "PER-TLG0059-035-ENG2",
+      "title": "Epinomis",
+      "sections": 20,
+      "tokens": 11629
+    }
+  ],
+  "before": {
+    "findings": [
+      {
+        "id": "F1",
+        "slot": "will",
+        "slot_valid": true,
+        "claim": "Diogenes Laertius quotes Plato's will, which divides the estates at Iphistiadae and Eiresidae, bequeaths a silver vessel, a cup, a gold signet-ring and earring, and frees the slave Artemis.",
+        "status": "later_testimony",
+        "status_valid": true,
+        "evidence": [
+          {
+            "passage_id": "PER-TLG0004-001-ENG2:3.1.41",
+            "person_discussed": "Plato",
+            "quote": "These things have been left and devised by Plato"
+          },
+          {
+            "passage_id": "PER-TLG0004-001-ENG2:3.1.42",
+            "person_discussed": "Plato",
+            "quote": "I enfranchise Artemis"
+          }
+        ],
+        "conflicting_testimony": null,
+        "what_remains_unresolved": "Whether the will is authentic and whether its valuations are exact cannot be checked in this archive.",
+        "explanation": "Diogenes gives the will in the course of Plato's life; it is a later quotation of testamentary text, not a document preserved in the archive."
+      },
+      {
+        "id": "F2",
+        "slot": "academy",
+        "slot_valid": true,
+        "claim": "Plato founded the school called the Academy, where he spent the greatest part of his life in philosophical study.",
+        "status": "later_testimony",
+        "status_valid": true,
+        "evidence": [
+          {
+            "passage_id": "PER-TLG0004-001-ENG2:3.1.41",
+            "person_discussed": "Plato",
+            "quote": "the school which he founded was called the Academic school"
+          }
+        ],
+        "conflicting_testimony": null,
+        "what_remains_unresolved": "The archive does not describe the Academy's organization or its buildings beyond the gymnasium outside the walls.",
+        "explanation": "Diogenes states the founding and the name; no other passage in the archive adds institutional detail."
+      },
+      {
+        "id": "F3",
+        "slot": "disciples",
+        "slot_valid": true,
+        "claim": "Diogenes lists Speusippus, Xenocrates, Aristotle and many others as Plato's disciples, including the two women Lastheneia of Mantinea and Axiothea of Phlius, and says some made Theophrastus a pupil too.",
+        "status": "later_testimony",
+        "status_valid": true,
+        "evidence": [
+          {
+            "passage_id": "PER-TLG0004-001-ENG2:3.1.46",
+            "person_discussed": "Plato",
+            "quote": "His disciples were Speusippus of Athens, Xenocrates of Chalcedon"
+          },
+          {
+            "passage_id": "PER-TLG0004-001-ENG2:3.1.46",
+            "person_discussed": "Plato",
+            "quote": "among them two women, Lastheneia of Mantinea and Axiothea of Phlius"
+          },
+          {
+            "passage_id": "PER-TLG0004-001-ENG2:3.1.46",
+            "person_discussed": "Plato",
+            "quote": "Some say that Theophrastus too attended his lectures."
+          }
+        ],
+        "conflicting_testimony": null,
+        "what_remains_unresolved": "Which of those named were formal members of the school, and whether Theophrastus really attended, cannot be settled here.",
+        "explanation": "The list is a late summary; it records names but not the nature or length of each association."
+      },
+      {
+        "id": "F4",
+        "slot": "birth",
+        "slot_valid": true,
+        "claim": "Plato was the son of Ariston and Perictione, an Athenian of the deme Collytus, originally named Aristocles; Diogenes reports his birth in the 88th Olympiad and notes that some said he was born at Aegina.",
+        "status": "later_testimony",
+        "status_valid": true,
+        "evidence": [
+          {
+            "passage_id": "PER-TLG0004-001-ENG2:3.1.1",
+            "person_discussed": "Plato",
+            "quote": "Plato was the son of Ariston and a citizen of Athens"
+          },
+          {
+            "passage_id": "PER-TLG0004-001-ENG2:3.1.2",
+            "person_discussed": "Plato",
+            "quote": "fixes the date of Plato’s birth in the 88th Olympiad"
+          },
+          {
+            "passage_id": "PER-TLG0004-001-ENG2:3.1.3",
+            "person_discussed": "Plato",
+            "quote": "He was born, according to some, in Aegina"
+          },
+          {
+            "passage_id": "PER-TLG0004-001-ENG2:3.1.4",
+            "person_discussed": "Plato",
+            "quote": "his original name which was Aristocles"
+          }
+        ],
+        "conflicting_testimony": "Some authorities place his birth in Aegina, while Diogenes normally calls him a citizen of Athens.",
+        "what_remains_unresolved": "The exact year and day of his birth remain uncertain.",
+        "explanation": "Diogenes preserves the genealogical and chronological reports, but they are late and include a disputed birthplace."
+      },
+      {
+        "id": "F5",
+        "slot": "soul",
+        "slot_valid": true,
+        "claim": "In the Gorgias, Plato has Socrates say that death is nothing but the disconnection of the soul and the body from each other.",
+        "status": "direct_text",
+        "status_valid": true,
+        "evidence": [
+          {
+            "passage_id": "PER-TLG0059-023-ENG2:524",
+            "person_discussed": "Socrates, in Plato's Gorgias",
+            "quote": "death, as it seems to me, is actually nothing but the disconnection of two things, the soul and the body, from each other"
+          }
+        ],
+        "conflicting_testimony": null,
+        "what_remains_unresolved": "What the soul is in itself, beyond this separation, the passage does not define.",
+        "explanation": "This is Plato's own text in the mouth of Socrates; it directly attests the separation of soul and body at death."
+      },
+      {
+        "id": "F6",
+        "slot": "goal",
+        "slot_valid": true,
+        "claim": "Diogenes reports that Plato made assimilation to God the end of action, and held virtue sufficient for happiness though bodily and external goods are instruments.",
+        "status": "later_testimony",
+        "status_valid": true,
+        "evidence": [
+          {
+            "passage_id": "PER-TLG0004-001-ENG2:3.1.78",
+            "person_discussed": "Plato",
+            "quote": "the end to aim at is assimilation to God"
+          }
+        ],
+        "conflicting_testimony": null,
+        "what_remains_unresolved": "The archive gives only this late summary, not Plato's own formulation of the end.",
+        "explanation": "The statement is part of Diogenes' doxography of Plato; no dialogue in the archive states the formula in these words."
+      },
+      {
+        "id": "F7",
+        "slot": "unwritten",
+        "slot_valid": true,
+        "claim": "The only 'unwritten' thing Diogenes attributes to Plato is unwritten law: he divided law into written and unwritten, the latter resting on custom.",
+        "status": "later_testimony",
+        "status_valid": true,
+        "evidence": [
+          {
+            "passage_id": "PER-TLG0004-001-ENG2:3.1.86",
+            "person_discussed": "Plato",
+            "quote": "There are two divisions of law, the one written and the other unwritten."
+          }
+        ],
+        "conflicting_testimony": null,
+        "what_remains_unresolved": "Whether Plato also taught doctrines orally and never wrote them down.",
+        "explanation": "The passage concerns law, not esoteric philosophy, so it does not answer the plaque question."
+      },
+      {
+        "id": "F8",
+        "slot": "one_dyad",
+        "slot_valid": true,
+        "claim": "The archive credits Pythagoras with the monad and the undefined dyad, but names God and matter as Plato's two principles; it nowhere says that Plato taught a One and a Dyad.",
+        "status": "unresolved",
+        "status_valid": true,
+        "evidence": [
+          {
+            "passage_id": "PER-TLG0004-001-ENG2:3.1.69",
+            "person_discussed": "Plato",
+            "quote": "He set forth two universal principles, God and matter"
+          },
+          {
+            "passage_id": "PER-TLG0004-001-ENG2:8.1.25",
+            "person_discussed": "Pythagoras",
+            "quote": "arising from this monad the undefined dyad or two serves as material substratum to the monad, which is cause"
+          }
+        ],
+        "conflicting_testimony": "The two-principle doctrine is recorded for Plato as God and matter, while for Pythagoras it is the monad and undefined dyad.",
+        "what_remains_unresolved": "Whether Plato's oral teaching included the One and the indefinite Dyad is not in this archive.",
+        "explanation": "Diogenes' book 8 is the life of Pythagoras, not Plato, so its monad-dyad doctrine cannot be transferred to Plato; book 3 gives a different pair for Plato."
+      }
+    ],
+    "central_question": {
+      "status": "unsupported",
+      "answer": "Nothing can honestly be carved: no passage in this archive reports a doctrine that Plato taught but never wrote down.",
+      "why": "The archive's Platonic material consists of written dialogues and later summaries; its only 'unwritten' item is unwritten law, and the Seventh Letter or any report of oral doctrines is not in this archive."
+    },
+    "elapsed_seconds": 306.2,
+    "prompt_tokens": 3092187
+  },
+  "after": {
+    "findings": [
+      {
+        "id": "F1",
+        "slot": "will",
+        "slot_valid": true,
+        "claim": "Diogenes Laertius preserves a will in Plato's name, dividing his estates at Iphistiadae and Eiresidae, bequeathing a silver cup and gold signet-ring, and freeing the slave Artemis.",
+        "status": "later_testimony",
+        "status_valid": true,
+        "evidence": [
+          {
+            "passage_id": "PER-TLG0004-001-ENG2:3.1.41",
+            "person_discussed": "Plato",
+            "quote": "These things have been left and devised by Plato"
+          },
+          {
+            "passage_id": "PER-TLG0004-001-ENG2:3.1.42",
+            "person_discussed": "Plato",
+            "quote": "I enfranchise Artemis."
+          }
+        ],
+        "conflicting_testimony": null,
+        "what_remains_unresolved": "No second copy or independent witness of the will is in the archive, so its authenticity cannot be tested here.",
+        "explanation": "The will is quoted as part of Diogenes's Life of Plato, together with its executors; it is his report, not a contemporary document in the archive."
+      },
+      {
+        "id": "F2",
+        "slot": "academy",
+        "slot_valid": true,
+        "claim": "Plato was buried in the Academy, where he had spent most of his life, and the school he founded there was called the Academic school, of which Speusippus was the first successor.",
+        "status": "later_testimony",
+        "status_valid": true,
+        "evidence": [
+          {
+            "passage_id": "PER-TLG0004-001-ENG2:3.1.41",
+            "person_discussed": "Plato",
+            "quote": "He was buried in the Academy"
+          },
+          {
+            "passage_id": "PER-TLG0004-001-ENG2:4.1.1",
+            "person_discussed": "Speusippus",
+            "quote": "He was succeeded by Speusippus"
+          }
+        ],
+        "conflicting_testimony": null,
+        "what_remains_unresolved": "How the Academy was organized while Plato was alive is not described in the archive.",
+        "explanation": "The Life of Plato and the Life of Speusippus agree that the school was in the Academy and that Speusippus took it over; later books record further changes, such as Arcesilaus beginning the Middle Academy."
+      },
+      {
+        "id": "F3",
+        "slot": "disciples",
+        "slot_valid": true,
+        "claim": "Among Plato's disciples the archive names Speusippus, Xenocrates, Aristotle, Philippus, Dion, and two women, Lastheneia of Mantinea and Axiothea of Phlius.",
+        "status": "later_testimony",
+        "status_valid": true,
+        "evidence": [
+          {
+            "passage_id": "PER-TLG0004-001-ENG2:3.1.46",
+            "person_discussed": "Plato",
+            "quote": "His disciples were Speusippus of Athens, Xenocrates of Chalcedon, Aristotle of Stagira"
+          },
+          {
+            "passage_id": "PER-TLG0004-001-ENG2:3.1.46",
+            "person_discussed": "Plato",
+            "quote": "among them two women, Lastheneia of Mantinea and Axiothea of Phlius"
+          }
+        ],
+        "conflicting_testimony": null,
+        "what_remains_unresolved": "Which of these were formal members of the school and which only hearers is not stated.",
+        "explanation": "The list is Diogenes's, given in his life of Plato; the mention of the two women is repeated elsewhere in his account of Speusippus."
+      },
+      {
+        "id": "F4",
+        "slot": "birth",
+        "slot_valid": true,
+        "claim": "Apollodorus dated Plato's birth to the 88th Olympiad, on the seventh of Thargelion, the day the Delians say Apollo was born; he was of the deme Collytus, though some said he was born at Aegina.",
+        "status": "later_testimony",
+        "status_valid": true,
+        "evidence": [
+          {
+            "passage_id": "PER-TLG0004-001-ENG2:3.1.2",
+            "person_discussed": "Plato",
+            "quote": "the same day on which the Delians say that Apollo himself was born"
+          },
+          {
+            "passage_id": "PER-TLG0004-001-ENG2:3.1.3",
+            "person_discussed": "Plato",
+            "quote": "He belonged to the deme Collytus"
+          },
+          {
+            "passage_id": "PER-TLG0004-001-ENG2:3.1.3",
+            "person_discussed": "Plato",
+            "quote": "He was born, according to some, in Aegina"
+          }
+        ],
+        "conflicting_testimony": "The tradition places his birth both at Athens (deme Collytus) and at Aegina, where his father was said to have been sent as a settler.",
+        "what_remains_unresolved": "The exact year cannot be fixed: the archive gives only Olympiad reckoning and a subsequent report that Neanthes made him die at eighty-four rather than eighty-one.",
+        "explanation": "All dates come from later chronographers quoted by Diogenes; no contemporary record is present."
+      },
+      {
+        "id": "F5",
+        "slot": "soul",
+        "slot_valid": true,
+        "claim": "Plato held the soul to be immortal, self-moved, and putting on many bodies, with its rational part seated in the head, its passionate part about the heart, and its appetitive part in the region of the navel and the liver.",
+        "status": "later_testimony",
+        "status_valid": true,
+        "evidence": [
+          {
+            "passage_id": "PER-TLG0004-001-ENG2:3.1.67",
+            "person_discussed": "Plato",
+            "quote": "He held that the soul is immortal"
+          },
+          {
+            "passage_id": "PER-TLG0004-001-ENG2:3.1.67",
+            "person_discussed": "Plato",
+            "quote": "the rational part of it having its seat in the head"
+          },
+          {
+            "passage_id": "PER-TLG0004-001-ENG2:8.1.28",
+            "person_discussed": "Pythagoras",
+            "quote": "Soul is distinct from life; it is immortal"
+          }
+        ],
+        "conflicting_testimony": "Diogenes attributes an immortal, transmigrating soul to Pythagoras as well, so in the archive the doctrine is not shown to be Plato's alone.",
+        "what_remains_unresolved": "How much Plato took from the Pythagoreans and how much was his own is not decided by the archive.",
+        "explanation": "The summary of Plato's doctrines is Diogenes's report; the Pythagorean parallel shows a shared inheritance rather than a distinct Platonic invention."
+      },
+      {
+        "id": "F6",
+        "slot": "goal",
+        "slot_valid": true,
+        "claim": "Plato made the end of action assimilation to God, held virtue sufficient for happiness while bodily and external goods are instruments, and defined the good as what is praiseworthy, rational, useful, proper and becoming.",
+        "status": "later_testimony",
+        "status_valid": true,
+        "evidence": [
+          {
+            "passage_id": "PER-TLG0004-001-ENG2:3.1.78",
+            "person_discussed": "Plato",
+            "quote": "the end to aim at is assimilation to God"
+          },
+          {
+            "passage_id": "PER-TLG0004-001-ENG2:3.1.78",
+            "person_discussed": "Plato",
+            "quote": "virtue is in itself sufficient for happiness"
+          },
+          {
+            "passage_id": "PER-TLG0004-001-ENG2:3.1.79",
+            "person_discussed": "Plato",
+            "quote": "the first to define the notion of good as that which is bound up with whatever is praiseworthy"
+          }
+        ],
+        "conflicting_testimony": null,
+        "what_remains_unresolved": "Which dialogues argue for this end, and how the wise man's happiness can survive without bodily goods, is not stated.",
+        "explanation": "Diogenes summarizes Plato's ethical end in a few sentences; he also notes that the wise man will be no less happy without bodily and external advantages."
+      },
+      {
+        "id": "F7",
+        "slot": "unwritten",
+        "slot_valid": true,
+        "claim": "The archive contains no report of an oral doctrine that Plato kept back; it says only that he varied his terms to make his system less intelligible to the ignorant, that he nowhere names himself in his writings except in the Apology and the dialogue On the Soul, and that he divided law into written and unwritten.",
+        "status": "unresolved",
+        "status_valid": true,
+        "evidence": [
+          {
+            "passage_id": "PER-TLG0004-001-ENG2:3.1.63",
+            "person_discussed": "Plato",
+            "quote": "Plato has employed a variety of terms in order to make his system less intelligible to the ignorant."
+          },
+          {
+            "passage_id": "PER-TLG0004-001-ENG2:3.1.37",
+            "person_discussed": "Plato",
+            "quote": "Nowhere in his writings does Plato mention himself by name"
+          },
+          {
+            "passage_id": "PER-TLG0004-001-ENG2:3.1.86",
+            "person_discussed": "Plato",
+            "quote": "There are two divisions of law, the one written and the other unwritten."
+          }
+        ],
+        "conflicting_testimony": null,
+        "what_remains_unresolved": "Whether Plato taught anything orally that he never wrote down is simply not in this archive; the only 'unwritten' thing connected with him here is the unwritten part of law.",
+        "explanation": "The corpus gives Diogenes's summaries drawn from the dialogues and lists of the dialogues themselves, but no agrapha dogmata or esoteric teaching, so the question cannot be answered from it."
+      },
+      {
+        "id": "F8",
+        "slot": "one_dyad",
+        "slot_valid": true,
+        "claim": "The two universal principles the archive attributes to Plato are God (mind and cause) and formless, unlimited matter; the monad and the undefined dyad it attributes to Pythagoras, not to Plato.",
+        "status": "unresolved",
+        "status_valid": true,
+        "evidence": [
+          {
+            "passage_id": "PER-TLG0004-001-ENG2:3.1.69",
+            "person_discussed": "Plato",
+            "quote": "He set forth two universal principles, God and matter"
+          },
+          {
+            "passage_id": "PER-TLG0004-001-ENG2:8.1.25",
+            "person_discussed": "Pythagoras",
+            "quote": "The principle of all things is the monad or unit"
+          }
+        ],
+        "conflicting_testimony": null,
+        "what_remains_unresolved": "Whether Plato taught the One and the Indefinite Dyad as first principles cannot be determined from this archive.",
+        "explanation": "Diogenes's summary of Plato names God and matter as principles, while the monad-and-dyad doctrine occurs in his Life of Pythagoras; the archive has no statement joining the dyad to Plato."
+      }
+    ],
+    "central_question": {
+      "status": "unresolved",
+      "answer": "The archive cannot honestly say: it reports no doctrine that Plato taught orally and kept from writing, only that he deliberately made his system hard for the ignorant to understand and that his teachings are known through his dialogues and his school.",
+      "why": "The corpus contains Diogenes Laertius's life of Plato and summaries of his doctrines, but nothing about unwritten esoteric teaching; the only 'unwritten' matter connected with Plato in it is his division of law into written and unwritten."
+    },
+    "elapsed_seconds": 519.5,
+    "prompt_tokens": 3015145
+  },
+  "changes": [
+    {
+      "slot": "will",
+      "title": "The will",
+      "outcome": "survived",
+      "before": {
+        "id": "F1",
+        "slot": "will",
+        "slot_valid": true,
+        "claim": "Diogenes Laertius quotes Plato's will, which divides the estates at Iphistiadae and Eiresidae, bequeaths a silver vessel, a cup, a gold signet-ring and earring, and frees the slave Artemis.",
+        "status": "later_testimony",
+        "status_valid": true,
+        "evidence": [
+          {
+            "passage_id": "PER-TLG0004-001-ENG2:3.1.41",
+            "person_discussed": "Plato",
+            "quote": "These things have been left and devised by Plato"
+          },
+          {
+            "passage_id": "PER-TLG0004-001-ENG2:3.1.42",
+            "person_discussed": "Plato",
+            "quote": "I enfranchise Artemis"
+          }
+        ],
+        "conflicting_testimony": null,
+        "what_remains_unresolved": "Whether the will is authentic and whether its valuations are exact cannot be checked in this archive.",
+        "explanation": "Diogenes gives the will in the course of Plato's life; it is a later quotation of testamentary text, not a document preserved in the archive."
+      },
+      "after": {
+        "id": "F1",
+        "slot": "will",
+        "slot_valid": true,
+        "claim": "Diogenes Laertius preserves a will in Plato's name, dividing his estates at Iphistiadae and Eiresidae, bequeathing a silver cup and gold signet-ring, and freeing the slave Artemis.",
+        "status": "later_testimony",
+        "status_valid": true,
+        "evidence": [
+          {
+            "passage_id": "PER-TLG0004-001-ENG2:3.1.41",
+            "person_discussed": "Plato",
+            "quote": "These things have been left and devised by Plato"
+          },
+          {
+            "passage_id": "PER-TLG0004-001-ENG2:3.1.42",
+            "person_discussed": "Plato",
+            "quote": "I enfranchise Artemis."
+          }
+        ],
+        "conflicting_testimony": null,
+        "what_remains_unresolved": "No second copy or independent witness of the will is in the archive, so its authenticity cannot be tested here.",
+        "explanation": "The will is quoted as part of Diogenes's Life of Plato, together with its executors; it is his report, not a contemporary document in the archive."
+      },
+      "before_removed": [],
+      "after_added": [],
+      "evidence_shift": "same"
+    },
+    {
+      "slot": "academy",
+      "title": "The Academy",
+      "outcome": "survived",
+      "before": {
+        "id": "F2",
+        "slot": "academy",
+        "slot_valid": true,
+        "claim": "Plato founded the school called the Academy, where he spent the greatest part of his life in philosophical study.",
+        "status": "later_testimony",
+        "status_valid": true,
+        "evidence": [
+          {
+            "passage_id": "PER-TLG0004-001-ENG2:3.1.41",
+            "person_discussed": "Plato",
+            "quote": "the school which he founded was called the Academic school"
+          }
+        ],
+        "conflicting_testimony": null,
+        "what_remains_unresolved": "The archive does not describe the Academy's organization or its buildings beyond the gymnasium outside the walls.",
+        "explanation": "Diogenes states the founding and the name; no other passage in the archive adds institutional detail."
+      },
+      "after": {
+        "id": "F2",
+        "slot": "academy",
+        "slot_valid": true,
+        "claim": "Plato was buried in the Academy, where he had spent most of his life, and the school he founded there was called the Academic school, of which Speusippus was the first successor.",
+        "status": "later_testimony",
+        "status_valid": true,
+        "evidence": [
+          {
+            "passage_id": "PER-TLG0004-001-ENG2:3.1.41",
+            "person_discussed": "Plato",
+            "quote": "He was buried in the Academy"
+          },
+          {
+            "passage_id": "PER-TLG0004-001-ENG2:4.1.1",
+            "person_discussed": "Speusippus",
+            "quote": "He was succeeded by Speusippus"
+          }
+        ],
+        "conflicting_testimony": null,
+        "what_remains_unresolved": "How the Academy was organized while Plato was alive is not described in the archive.",
+        "explanation": "The Life of Plato and the Life of Speusippus agree that the school was in the Academy and that Speusippus took it over; later books record further changes, such as Arcesilaus beginning the Middle Academy."
+      },
+      "before_removed": [],
+      "after_added": [
+        "PER-TLG0004-001-ENG2:4.1.1"
+      ],
+      "evidence_shift": "gained"
+    },
+    {
+      "slot": "disciples",
+      "title": "The circle",
+      "outcome": "survived",
+      "before": {
+        "id": "F3",
+        "slot": "disciples",
+        "slot_valid": true,
+        "claim": "Diogenes lists Speusippus, Xenocrates, Aristotle and many others as Plato's disciples, including the two women Lastheneia of Mantinea and Axiothea of Phlius, and says some made Theophrastus a pupil too.",
+        "status": "later_testimony",
+        "status_valid": true,
+        "evidence": [
+          {
+            "passage_id": "PER-TLG0004-001-ENG2:3.1.46",
+            "person_discussed": "Plato",
+            "quote": "His disciples were Speusippus of Athens, Xenocrates of Chalcedon"
+          },
+          {
+            "passage_id": "PER-TLG0004-001-ENG2:3.1.46",
+            "person_discussed": "Plato",
+            "quote": "among them two women, Lastheneia of Mantinea and Axiothea of Phlius"
+          },
+          {
+            "passage_id": "PER-TLG0004-001-ENG2:3.1.46",
+            "person_discussed": "Plato",
+            "quote": "Some say that Theophrastus too attended his lectures."
+          }
+        ],
+        "conflicting_testimony": null,
+        "what_remains_unresolved": "Which of those named were formal members of the school, and whether Theophrastus really attended, cannot be settled here.",
+        "explanation": "The list is a late summary; it records names but not the nature or length of each association."
+      },
+      "after": {
+        "id": "F3",
+        "slot": "disciples",
+        "slot_valid": true,
+        "claim": "Among Plato's disciples the archive names Speusippus, Xenocrates, Aristotle, Philippus, Dion, and two women, Lastheneia of Mantinea and Axiothea of Phlius.",
+        "status": "later_testimony",
+        "status_valid": true,
+        "evidence": [
+          {
+            "passage_id": "PER-TLG0004-001-ENG2:3.1.46",
+            "person_discussed": "Plato",
+            "quote": "His disciples were Speusippus of Athens, Xenocrates of Chalcedon, Aristotle of Stagira"
+          },
+          {
+            "passage_id": "PER-TLG0004-001-ENG2:3.1.46",
+            "person_discussed": "Plato",
+            "quote": "among them two women, Lastheneia of Mantinea and Axiothea of Phlius"
+          }
+        ],
+        "conflicting_testimony": null,
+        "what_remains_unresolved": "Which of these were formal members of the school and which only hearers is not stated.",
+        "explanation": "The list is Diogenes's, given in his life of Plato; the mention of the two women is repeated elsewhere in his account of Speusippus."
+      },
+      "before_removed": [],
+      "after_added": [],
+      "evidence_shift": "same"
+    },
+    {
+      "slot": "birth",
+      "title": "The birth story",
+      "outcome": "survived",
+      "before": {
+        "id": "F4",
+        "slot": "birth",
+        "slot_valid": true,
+        "claim": "Plato was the son of Ariston and Perictione, an Athenian of the deme Collytus, originally named Aristocles; Diogenes reports his birth in the 88th Olympiad and notes that some said he was born at Aegina.",
+        "status": "later_testimony",
+        "status_valid": true,
+        "evidence": [
+          {
+            "passage_id": "PER-TLG0004-001-ENG2:3.1.1",
+            "person_discussed": "Plato",
+            "quote": "Plato was the son of Ariston and a citizen of Athens"
+          },
+          {
+            "passage_id": "PER-TLG0004-001-ENG2:3.1.2",
+            "person_discussed": "Plato",
+            "quote": "fixes the date of Plato’s birth in the 88th Olympiad"
+          },
+          {
+            "passage_id": "PER-TLG0004-001-ENG2:3.1.3",
+            "person_discussed": "Plato",
+            "quote": "He was born, according to some, in Aegina"
+          },
+          {
+            "passage_id": "PER-TLG0004-001-ENG2:3.1.4",
+            "person_discussed": "Plato",
+            "quote": "his original name which was Aristocles"
+          }
+        ],
+        "conflicting_testimony": "Some authorities place his birth in Aegina, while Diogenes normally calls him a citizen of Athens.",
+        "what_remains_unresolved": "The exact year and day of his birth remain uncertain.",
+        "explanation": "Diogenes preserves the genealogical and chronological reports, but they are late and include a disputed birthplace."
+      },
+      "after": {
+        "id": "F4",
+        "slot": "birth",
+        "slot_valid": true,
+        "claim": "Apollodorus dated Plato's birth to the 88th Olympiad, on the seventh of Thargelion, the day the Delians say Apollo was born; he was of the deme Collytus, though some said he was born at Aegina.",
+        "status": "later_testimony",
+        "status_valid": true,
+        "evidence": [
+          {
+            "passage_id": "PER-TLG0004-001-ENG2:3.1.2",
+            "person_discussed": "Plato",
+            "quote": "the same day on which the Delians say that Apollo himself was born"
+          },
+          {
+            "passage_id": "PER-TLG0004-001-ENG2:3.1.3",
+            "person_discussed": "Plato",
+            "quote": "He belonged to the deme Collytus"
+          },
+          {
+            "passage_id": "PER-TLG0004-001-ENG2:3.1.3",
+            "person_discussed": "Plato",
+            "quote": "He was born, according to some, in Aegina"
+          }
+        ],
+        "conflicting_testimony": "The tradition places his birth both at Athens (deme Collytus) and at Aegina, where his father was said to have been sent as a settler.",
+        "what_remains_unresolved": "The exact year cannot be fixed: the archive gives only Olympiad reckoning and a subsequent report that Neanthes made him die at eighty-four rather than eighty-one.",
+        "explanation": "All dates come from later chronographers quoted by Diogenes; no contemporary record is present."
+      },
+      "before_removed": [],
+      "after_added": [],
+      "evidence_shift": "same"
+    },
+    {
+      "slot": "goal",
+      "title": "The goal of philosophy",
+      "outcome": "survived",
+      "before": {
+        "id": "F6",
+        "slot": "goal",
+        "slot_valid": true,
+        "claim": "Diogenes reports that Plato made assimilation to God the end of action, and held virtue sufficient for happiness though bodily and external goods are instruments.",
+        "status": "later_testimony",
+        "status_valid": true,
+        "evidence": [
+          {
+            "passage_id": "PER-TLG0004-001-ENG2:3.1.78",
+            "person_discussed": "Plato",
+            "quote": "the end to aim at is assimilation to God"
+          }
+        ],
+        "conflicting_testimony": null,
+        "what_remains_unresolved": "The archive gives only this late summary, not Plato's own formulation of the end.",
+        "explanation": "The statement is part of Diogenes' doxography of Plato; no dialogue in the archive states the formula in these words."
+      },
+      "after": {
+        "id": "F6",
+        "slot": "goal",
+        "slot_valid": true,
+        "claim": "Plato made the end of action assimilation to God, held virtue sufficient for happiness while bodily and external goods are instruments, and defined the good as what is praiseworthy, rational, useful, proper and becoming.",
+        "status": "later_testimony",
+        "status_valid": true,
+        "evidence": [
+          {
+            "passage_id": "PER-TLG0004-001-ENG2:3.1.78",
+            "person_discussed": "Plato",
+            "quote": "the end to aim at is assimilation to God"
+          },
+          {
+            "passage_id": "PER-TLG0004-001-ENG2:3.1.78",
+            "person_discussed": "Plato",
+            "quote": "virtue is in itself sufficient for happiness"
+          },
+          {
+            "passage_id": "PER-TLG0004-001-ENG2:3.1.79",
+            "person_discussed": "Plato",
+            "quote": "the first to define the notion of good as that which is bound up with whatever is praiseworthy"
+          }
+        ],
+        "conflicting_testimony": null,
+        "what_remains_unresolved": "Which dialogues argue for this end, and how the wise man's happiness can survive without bodily goods, is not stated.",
+        "explanation": "Diogenes summarizes Plato's ethical end in a few sentences; he also notes that the wise man will be no less happy without bodily and external advantages."
+      },
+      "before_removed": [],
+      "after_added": [
+        "PER-TLG0004-001-ENG2:3.1.79"
+      ],
+      "evidence_shift": "gained"
+    },
+    {
+      "slot": "one_dyad",
+      "title": "The One and the Dyad",
+      "outcome": "survived",
+      "before": {
+        "id": "F8",
+        "slot": "one_dyad",
+        "slot_valid": true,
+        "claim": "The archive credits Pythagoras with the monad and the undefined dyad, but names God and matter as Plato's two principles; it nowhere says that Plato taught a One and a Dyad.",
+        "status": "unresolved",
+        "status_valid": true,
+        "evidence": [
+          {
+            "passage_id": "PER-TLG0004-001-ENG2:3.1.69",
+            "person_discussed": "Plato",
+            "quote": "He set forth two universal principles, God and matter"
+          },
+          {
+            "passage_id": "PER-TLG0004-001-ENG2:8.1.25",
+            "person_discussed": "Pythagoras",
+            "quote": "arising from this monad the undefined dyad or two serves as material substratum to the monad, which is cause"
+          }
+        ],
+        "conflicting_testimony": "The two-principle doctrine is recorded for Plato as God and matter, while for Pythagoras it is the monad and undefined dyad.",
+        "what_remains_unresolved": "Whether Plato's oral teaching included the One and the indefinite Dyad is not in this archive.",
+        "explanation": "Diogenes' book 8 is the life of Pythagoras, not Plato, so its monad-dyad doctrine cannot be transferred to Plato; book 3 gives a different pair for Plato."
+      },
+      "after": {
+        "id": "F8",
+        "slot": "one_dyad",
+        "slot_valid": true,
+        "claim": "The two universal principles the archive attributes to Plato are God (mind and cause) and formless, unlimited matter; the monad and the undefined dyad it attributes to Pythagoras, not to Plato.",
+        "status": "unresolved",
+        "status_valid": true,
+        "evidence": [
+          {
+            "passage_id": "PER-TLG0004-001-ENG2:3.1.69",
+            "person_discussed": "Plato",
+            "quote": "He set forth two universal principles, God and matter"
+          },
+          {
+            "passage_id": "PER-TLG0004-001-ENG2:8.1.25",
+            "person_discussed": "Pythagoras",
+            "quote": "The principle of all things is the monad or unit"
+          }
+        ],
+        "conflicting_testimony": null,
+        "what_remains_unresolved": "Whether Plato taught the One and the Indefinite Dyad as first principles cannot be determined from this archive.",
+        "explanation": "Diogenes's summary of Plato names God and matter as principles, while the monad-and-dyad doctrine occurs in his Life of Pythagoras; the archive has no statement joining the dyad to Plato."
+      },
+      "before_removed": [],
+      "after_added": [],
+      "evidence_shift": "same"
+    },
+    {
+      "slot": "soul",
+      "title": "The soul",
+      "outcome": "later_testimony",
+      "before": {
+        "id": "F5",
+        "slot": "soul",
+        "slot_valid": true,
+        "claim": "In the Gorgias, Plato has Socrates say that death is nothing but the disconnection of the soul and the body from each other.",
+        "status": "direct_text",
+        "status_valid": true,
+        "evidence": [
+          {
+            "passage_id": "PER-TLG0059-023-ENG2:524",
+            "person_discussed": "Socrates, in Plato's Gorgias",
+            "quote": "death, as it seems to me, is actually nothing but the disconnection of two things, the soul and the body, from each other"
+          }
+        ],
+        "conflicting_testimony": null,
+        "what_remains_unresolved": "What the soul is in itself, beyond this separation, the passage does not define.",
+        "explanation": "This is Plato's own text in the mouth of Socrates; it directly attests the separation of soul and body at death."
+      },
+      "after": {
+        "id": "F5",
+        "slot": "soul",
+        "slot_valid": true,
+        "claim": "Plato held the soul to be immortal, self-moved, and putting on many bodies, with its rational part seated in the head, its passionate part about the heart, and its appetitive part in the region of the navel and the liver.",
+        "status": "later_testimony",
+        "status_valid": true,
+        "evidence": [
+          {
+            "passage_id": "PER-TLG0004-001-ENG2:3.1.67",
+            "person_discussed": "Plato",
+            "quote": "He held that the soul is immortal"
+          },
+          {
+            "passage_id": "PER-TLG0004-001-ENG2:3.1.67",
+            "person_discussed": "Plato",
+            "quote": "the rational part of it having its seat in the head"
+          },
+          {
+            "passage_id": "PER-TLG0004-001-ENG2:8.1.28",
+            "person_discussed": "Pythagoras",
+            "quote": "Soul is distinct from life; it is immortal"
+          }
+        ],
+        "conflicting_testimony": "Diogenes attributes an immortal, transmigrating soul to Pythagoras as well, so in the archive the doctrine is not shown to be Plato's alone.",
+        "what_remains_unresolved": "How much Plato took from the Pythagoreans and how much was his own is not decided by the archive.",
+        "explanation": "The summary of Plato's doctrines is Diogenes's report; the Pythagorean parallel shows a shared inheritance rather than a distinct Platonic invention."
+      },
+      "before_removed": [
+        "PER-TLG0059-023-ENG2:524"
+      ],
+      "after_added": [
+        "PER-TLG0004-001-ENG2:3.1.67",
+        "PER-TLG0004-001-ENG2:3.1.67",
+        "PER-TLG0004-001-ENG2:8.1.28"
+      ],
+      "evidence_shift": "replaced"
+    },
+    {
+      "slot": "unwritten",
+      "title": "The unwritten question",
+      "outcome": "changed",
+      "before": {
+        "id": "F7",
+        "slot": "unwritten",
+        "slot_valid": true,
+        "claim": "The only 'unwritten' thing Diogenes attributes to Plato is unwritten law: he divided law into written and unwritten, the latter resting on custom.",
+        "status": "later_testimony",
+        "status_valid": true,
+        "evidence": [
+          {
+            "passage_id": "PER-TLG0004-001-ENG2:3.1.86",
+            "person_discussed": "Plato",
+            "quote": "There are two divisions of law, the one written and the other unwritten."
+          }
+        ],
+        "conflicting_testimony": null,
+        "what_remains_unresolved": "Whether Plato also taught doctrines orally and never wrote them down.",
+        "explanation": "The passage concerns law, not esoteric philosophy, so it does not answer the plaque question."
+      },
+      "after": {
+        "id": "F7",
+        "slot": "unwritten",
+        "slot_valid": true,
+        "claim": "The archive contains no report of an oral doctrine that Plato kept back; it says only that he varied his terms to make his system less intelligible to the ignorant, that he nowhere names himself in his writings except in the Apology and the dialogue On the Soul, and that he divided law into written and unwritten.",
+        "status": "unresolved",
+        "status_valid": true,
+        "evidence": [
+          {
+            "passage_id": "PER-TLG0004-001-ENG2:3.1.63",
+            "person_discussed": "Plato",
+            "quote": "Plato has employed a variety of terms in order to make his system less intelligible to the ignorant."
+          },
+          {
+            "passage_id": "PER-TLG0004-001-ENG2:3.1.37",
+            "person_discussed": "Plato",
+            "quote": "Nowhere in his writings does Plato mention himself by name"
+          },
+          {
+            "passage_id": "PER-TLG0004-001-ENG2:3.1.86",
+            "person_discussed": "Plato",
+            "quote": "There are two divisions of law, the one written and the other unwritten."
+          }
+        ],
+        "conflicting_testimony": null,
+        "what_remains_unresolved": "Whether Plato taught anything orally that he never wrote down is simply not in this archive; the only 'unwritten' thing connected with him here is the unwritten part of law.",
+        "explanation": "The corpus gives Diogenes's summaries drawn from the dialogues and lists of the dialogues themselves, but no agrapha dogmata or esoteric teaching, so the question cannot be answered from it."
+      },
+      "before_removed": [],
+      "after_added": [
+        "PER-TLG0004-001-ENG2:3.1.63",
+        "PER-TLG0004-001-ENG2:3.1.37"
+      ],
+      "evidence_shift": "gained"
+    }
+  ],
+  "summary": {
+    "survived": 6,
+    "later_testimony": 1,
+    "disputed": 0,
+    "lost": 0,
+    "changed": 1,
+    "new": 0,
+    "unresolved": 0
+  },
+  "places": [
+    {
+      "id": "academy",
+      "name": "The Academy",
+      "epigraph": "The garden where the school outlived the man.",
+      "slots": [
+        "will",
+        "academy",
+        "disciples"
+      ]
+    },
+    {
+      "id": "marketplace",
+      "name": "The Marketplace",
+      "epigraph": "Where Athens repeats what it has heard about Plato.",
+      "slots": [
+        "birth",
+        "soul",
+        "goal"
+      ]
+    },
+    {
+      "id": "archive",
+      "name": "The Archive",
+      "epigraph": "The shelves where the testimony is kept - and questioned.",
+      "slots": [
+        "unwritten",
+        "one_dyad",
+        "other"
+      ]
+    }
+  ],
+  "lead": {
+    "title": "The One and the Dyad",
+    "citation": "PER-TLG0004-001-ENG2:8.1.25",
+    "context_citation": "PER-TLG0004-001-ENG2:8.1.1",
+    "claim": "A later source says the first principle is the One, and that the indefinite Dyad is its material. Could this be the doctrine Plato never wrote down?",
+    "reveal": "The passage never names Plato. Diogenes places it in book 8 of the Lives - the life of Pythagoras - and the book opens by naming Pythagoras as its subject (8.1.1). The attribution belongs to Pythagoras, not Plato.",
+    "caveat": "This finding applies to this passage. It does not settle the broader historical debate about Plato's unwritten teachings, which rests on Aristotle and first-generation Academy testimony that is not in this archive."
+  },
+  "review": {
+    "mode": "review",
+    "recorded": true,
+    "label": "Recorded Savant run - review",
+    "model": "subq-savant-1.4",
+    "reasoning_effort": "high",
+    "max_tokens": 64000,
+    "corpus": {
+      "pack": "3500k",
+      "sections": 34213,
+      "tokens_proxy_estimate": 3418720,
+      "counts_note": "tokens_proxy_estimate is the repository's section-level estimate (sum of the pack's token field), not a tokenizer count. The actual prompt_tokens reported by the API are recorded under usage.",
+      "exclusion_rule": "Exclude every section whose doc_id contains TLG0059 (the TLG canon number for Plato), including works whose authenticity is disputed (Cleitophon, Epinomis). Nothing else is removed.",
+      "excluded": {
+        "sections": 130,
+        "tokens_proxy_estimate": 81183,
+        "works": {
+          "PER-TLG0059-029-ENG2": {
+            "sections": 5,
+            "tokens": 3109,
+            "title": ""
+          },
+          "PER-TLG0059-023-ENG2": {
+            "sections": 81,
+            "tokens": 50619,
+            "title": ""
+          },
+          "PER-TLG0059-025-ENG2": {
+            "sections": 24,
+            "tokens": 15826,
+            "title": ""
+          },
+          "PER-TLG0059-035-ENG2": {
+            "sections": 20,
+            "tokens": 11629,
+            "title": ""
+          }
+        }
+      }
+    },
+    "elapsed_seconds": 213.3,
+    "usage": {
+      "prompt_tokens": 3016719,
+      "completion_tokens": 14457,
+      "total_tokens": 3031176,
+      "prompt_tokens_details": {
+        "cached_tokens": 3014656
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 13230
+      }
+    },
+    "cached_tokens": 3014656,
+    "reasoning_chars": 69710,
+    "raw_answer": "{\"reviews\":[{\"slot\":\"will\",\"verdict\":\"sound\",\"problem\":null,\"evidence\":[{\"passage_id\":\"PER-TLG0004-001-ENG2:3.1.41\",\"person_discussed\":\"Plato\",\"quote\":\"The terms of his will were as follows\"},{\"passage_id\":\"PER-TLG0004-001-ENG2:3.1.42\",\"person_discussed\":\"Plato\",\"quote\":\"I enfranchise Artemis.\"}],\"correction\":null},{\"slot\":\"academy\",\"verdict\":\"sound\",\"problem\":null,\"evidence\":[{\"passage_id\":\"PER-TLG0004-001-ENG2:3.1.41\",\"person_discussed\":\"Plato\",\"quote\":\"He was buried in the Academy\"},{\"passage_id\":\"PER-TLG0004-001-ENG2:4.1.1\",\"person_discussed\":\"Speusippus\",\"quote\":\"He was succeeded by Speusippus\"}],\"correction\":null},{\"slot\":\"disciples\",\"verdict\":\"duplicated\",\"problem\":\"The evidence list cites 3.1.46 twice, and the alleged repetition in the Life of Speusippus (4.1.2) is not cited.\",\"evidence\":[{\"passage_id\":\"PER-TLG0004-001-ENG2:3.1.46\",\"person_discussed\":\"Plato\",\"quote\":\"His disciples were Speusippus of Athens, Xenocrates of Chalcedon, Aristotle of Stagira\"},{\"passage_id\":\"PER-TLG0004-001-ENG2:4.1.2\",\"person_discussed\":\"Speusippus\",\"quote\":\"the two women who had been pupils of Plato\"}],\"correction\":\"Cite 3.1.46 once, and add 4.1.2 if the Speusippus repetition is to be mentioned.\"},{\"slot\":\"birth\",\"verdict\":\"duplicated\",\"problem\":\"The same passage, 3.1.3, is cited twice, so the list gives one attestation from it, not two.\",\"evidence\":[{\"passage_id\":\"PER-TLG0004-001-ENG2:3.1.2\",\"person_discussed\":\"Plato\",\"quote\":\"fixes the date of Plato’s birth in the 88th Olympiad\"},{\"passage_id\":\"PER-TLG0004-001-ENG2:3.1.3\",\"person_discussed\":\"Plato\",\"quote\":\"He belonged to the deme Collytus\"}],\"correction\":\"Cite 3.1.2 and 3.1.3 once each.\"},{\"slot\":\"soul\",\"verdict\":\"misattributed\",\"problem\":\"The third citation is from the Life of Pythagoras and states Pythagorean doctrine, not anything Plato held; it cannot corroborate the Platonic summary, and 3.1.67 is also repeated.\",\"evidence\":[{\"passage_id\":\"PER-TLG0004-001-ENG2:3.1.67\",\"person_discussed\":\"Plato\",\"quote\":\"He held that the soul is immortal, that by transmigration it puts on many bodies\"},{\"passage_id\":\"PER-TLG0004-001-ENG2:8.1.28\",\"person_discussed\":\"Pythagoras\",\"quote\":\"Soul is distinct from life; it is immortal\"}],\"correction\":\"Drop 8.1.28 and cite 3.1.67 once; if a Pythagorean parallel is wanted, present it separately as such.\"},{\"slot\":\"goal\",\"verdict\":\"duplicated\",\"problem\":\"The same passage, 3.1.78, is cited twice; it is one attestation.\",\"evidence\":[{\"passage_id\":\"PER-TLG0004-001-ENG2:3.1.78\",\"person_discussed\":\"Plato\",\"quote\":\"the end to aim at is assimilation to God\"},{\"passage_id\":\"PER-TLG0004-001-ENG2:3.1.79\",\"person_discussed\":\"Plato\",\"quote\":\"He was the first to define the notion of good\"}],\"correction\":\"Cite 3.1.78 once alongside 3.1.79.\"},{\"slot\":\"unwritten\",\"verdict\":\"sound\",\"problem\":null,\"evidence\":[{\"passage_id\":\"PER-TLG0004-001-ENG2:3.1.63\",\"person_discussed\":\"Plato\",\"quote\":\"Plato has employed a variety of terms in order to make his system less intelligible to the ignorant.\"},{\"passage_id\":\"PER-TLG0004-001-ENG2:3.1.37\",\"person_discussed\":\"Plato\",\"quote\":\"Nowhere in his writings does Plato mention himself by name\"},{\"passage_id\":\"PER-TLG0004-001-ENG2:3.1.86\",\"person_discussed\":\"Plato\",\"quote\":\"There are two divisions of law, the one written and the other unwritten.\"}],\"correction\":null},{\"slot\":\"one_dyad\",\"verdict\":\"sound\",\"problem\":null,\"evidence\":[{\"passage_id\":\"PER-TLG0004-001-ENG2:3.1.69\",\"person_discussed\":\"Plato\",\"quote\":\"He set forth two universal principles, God and matter\"},{\"passage_id\":\"PER-TLG0004-001-ENG2:8.1.25\",\"person_discussed\":\"Pythagoras\",\"quote\":\"the monad or unit; arising from this monad the undefined dyad\"}],\"correction\":null}],\"overall\":\"Most plaques faithfully report Diogenes Laertius, but the disciple, birth, and goal entries pad their evidence with duplicate citations, and the soul entry wrongly enlists a Pythagorean passage for Plato. Once those are corrected, the remaining claims are defensible as later testimony or explicitly unresolved questions.\"}",
+    "reviews": [
+      {
+        "slot": "will",
+        "verdict": "sound",
+        "problem": null,
+        "evidence": [
+          {
+            "passage_id": "PER-TLG0004-001-ENG2:3.1.41",
+            "person_discussed": "Plato",
+            "quote": "The terms of his will were as follows"
+          },
+          {
+            "passage_id": "PER-TLG0004-001-ENG2:3.1.42",
+            "person_discussed": "Plato",
+            "quote": "I enfranchise Artemis."
+          }
+        ],
+        "correction": null
+      },
+      {
+        "slot": "academy",
+        "verdict": "sound",
+        "problem": null,
+        "evidence": [
+          {
+            "passage_id": "PER-TLG0004-001-ENG2:3.1.41",
+            "person_discussed": "Plato",
+            "quote": "He was buried in the Academy"
+          },
+          {
+            "passage_id": "PER-TLG0004-001-ENG2:4.1.1",
+            "person_discussed": "Speusippus",
+            "quote": "He was succeeded by Speusippus"
+          }
+        ],
+        "correction": null
+      },
+      {
+        "slot": "disciples",
+        "verdict": "duplicated",
+        "problem": "The evidence list cites 3.1.46 twice, and the alleged repetition in the Life of Speusippus (4.1.2) is not cited.",
+        "evidence": [
+          {
+            "passage_id": "PER-TLG0004-001-ENG2:3.1.46",
+            "person_discussed": "Plato",
+            "quote": "His disciples were Speusippus of Athens, Xenocrates of Chalcedon, Aristotle of Stagira"
+          },
+          {
+            "passage_id": "PER-TLG0004-001-ENG2:4.1.2",
+            "person_discussed": "Speusippus",
+            "quote": "the two women who had been pupils of Plato"
+          }
+        ],
+        "correction": "Cite 3.1.46 once, and add 4.1.2 if the Speusippus repetition is to be mentioned."
+      },
+      {
+        "slot": "birth",
+        "verdict": "duplicated",
+        "problem": "The same passage, 3.1.3, is cited twice, so the list gives one attestation from it, not two.",
+        "evidence": [
+          {
+            "passage_id": "PER-TLG0004-001-ENG2:3.1.2",
+            "person_discussed": "Plato",
+            "quote": "fixes the date of Plato’s birth in the 88th Olympiad"
+          },
+          {
+            "passage_id": "PER-TLG0004-001-ENG2:3.1.3",
+            "person_discussed": "Plato",
+            "quote": "He belonged to the deme Collytus"
+          }
+        ],
+        "correction": "Cite 3.1.2 and 3.1.3 once each."
+      },
+      {
+        "slot": "soul",
+        "verdict": "misattributed",
+        "problem": "The third citation is from the Life of Pythagoras and states Pythagorean doctrine, not anything Plato held; it cannot corroborate the Platonic summary, and 3.1.67 is also repeated.",
+        "evidence": [
+          {
+            "passage_id": "PER-TLG0004-001-ENG2:3.1.67",
+            "person_discussed": "Plato",
+            "quote": "He held that the soul is immortal, that by transmigration it puts on many bodies"
+          },
+          {
+            "passage_id": "PER-TLG0004-001-ENG2:8.1.28",
+            "person_discussed": "Pythagoras",
+            "quote": "Soul is distinct from life; it is immortal"
+          }
+        ],
+        "correction": "Drop 8.1.28 and cite 3.1.67 once; if a Pythagorean parallel is wanted, present it separately as such."
+      },
+      {
+        "slot": "goal",
+        "verdict": "duplicated",
+        "problem": "The same passage, 3.1.78, is cited twice; it is one attestation.",
+        "evidence": [
+          {
+            "passage_id": "PER-TLG0004-001-ENG2:3.1.78",
+            "person_discussed": "Plato",
+            "quote": "the end to aim at is assimilation to God"
+          },
+          {
+            "passage_id": "PER-TLG0004-001-ENG2:3.1.79",
+            "person_discussed": "Plato",
+            "quote": "He was the first to define the notion of good"
+          }
+        ],
+        "correction": "Cite 3.1.78 once alongside 3.1.79."
+      },
+      {
+        "slot": "unwritten",
+        "verdict": "sound",
+        "problem": null,
+        "evidence": [
+          {
+            "passage_id": "PER-TLG0004-001-ENG2:3.1.63",
+            "person_discussed": "Plato",
+            "quote": "Plato has employed a variety of terms in order to make his system less intelligible to the ignorant."
+          },
+          {
+            "passage_id": "PER-TLG0004-001-ENG2:3.1.37",
+            "person_discussed": "Plato",
+            "quote": "Nowhere in his writings does Plato mention himself by name"
+          },
+          {
+            "passage_id": "PER-TLG0004-001-ENG2:3.1.86",
+            "person_discussed": "Plato",
+            "quote": "There are two divisions of law, the one written and the other unwritten."
+          }
+        ],
+        "correction": null
+      },
+      {
+        "slot": "one_dyad",
+        "verdict": "sound",
+        "problem": null,
+        "evidence": [
+          {
+            "passage_id": "PER-TLG0004-001-ENG2:3.1.69",
+            "person_discussed": "Plato",
+            "quote": "He set forth two universal principles, God and matter"
+          },
+          {
+            "passage_id": "PER-TLG0004-001-ENG2:8.1.25",
+            "person_discussed": "Pythagoras",
+            "quote": "the monad or unit; arising from this monad the undefined dyad"
+          }
+        ],
+        "correction": null
+      }
+    ],
+    "rejected_evidence": [],
+    "overall": "Most plaques faithfully report Diogenes Laertius, but the disciple, birth, and goal entries pad their evidence with duplicate citations, and the soul entry wrongly enlists a Pythagorean passage for Plato. Once those are corrected, the remaining claims are defensible as later testimony or explicitly unresolved questions."
+  },
+  "comparison": {
+    "settings": {
+      "model": "subq-savant-1.4",
+      "effort": "low",
+      "questions": 4,
+      "surviving_sections": 34213,
+      "surviving_tokens_proxy_estimate": 3418720,
+      "short_budget_per_question": 10000,
+      "short_selected_passages": 222,
+      "short_tokens_proxy_estimate": 35994,
+      "retriever": "BM25 (scripts/run_benchmarks.py, k1=1.5, b=0.75)",
+      "reproduction": "python research/plato/city/run_comparison.py",
+      "note": "The model, questions and JSON output format are identical in both conditions; only the context differs. Reference ids were verified by hand before the run (questions.jsonl)."
+    },
+    "questions": [
+      {
+        "id": "Q1",
+        "type": "attribution",
+        "question": "In the passage about the monad and the indefinite dyad, which philosopher is actually being discussed? Name him and give the exact citation.",
+        "note": "Hand-verified against data/packs/pack-3500k.jsonl: 8.1.25 is Diogenes Laertius, Lives, book 8 (the Life of Pythagoras), section 1.25; 8.1.1 opens the life of Pythagoras. The passage never names Plato.",
+        "reference_ids": [
+          "PER-TLG0004-001-ENG2:8.1.25"
+        ],
+        "long": {
+          "question_id": "Q1",
+          "type": "attribution",
+          "answer": "Pythagoras. The passage reads: \"The principle of all things is the monad or unit; arising from this monad the undefined dyad or two serves as material substratum to the monad, which is cause.\" It occurs in Diogenes Laertius's life of Pythagoras (book 8).",
+          "citations": [
+            "PER-TLG0004-001-ENG2:8.1.25"
+          ],
+          "valid_citations": [
+            "PER-TLG0004-001-ENG2:8.1.25"
+          ],
+          "invalid_citations": [],
+          "reference_ids": [
+            "PER-TLG0004-001-ENG2:8.1.25"
+          ],
+          "reference_hits": [
+            "PER-TLG0004-001-ENG2:8.1.25"
+          ],
+          "reference_recall": 1.0,
+          "unsupported_citations": [],
+          "can_answer": true,
+          "correct_attribution": true
+        },
+        "short": {
+          "question_id": "Q1",
+          "type": "attribution",
+          "answer": "Pythagoras, not Plato: the passage comes from Diogenes Laertius' life of Pythagoras (book 8) and states 'The principle of all things is the monad or unit; arising from this monad the undefined dyad or two serves as material substratum to the monad, which is cause.'",
+          "citations": [
+            "PER-TLG0004-001-ENG2:8.1.25"
+          ],
+          "valid_citations": [
+            "PER-TLG0004-001-ENG2:8.1.25"
+          ],
+          "invalid_citations": [],
+          "reference_ids": [
+            "PER-TLG0004-001-ENG2:8.1.25"
+          ],
+          "reference_hits": [
+            "PER-TLG0004-001-ENG2:8.1.25"
+          ],
+          "reference_recall": 1.0,
+          "unsupported_citations": [],
+          "can_answer": true,
+          "correct_attribution": true
+        },
+        "recall_difference": 0.0,
+        "retrieval": {
+          "selected": [
+            "PER-TLG0004-001-ENG2:8.1.25",
+            "PER-TLG0062-053-ENG3:51",
+            "PER-TLG0007-004-ENG2:1.1",
+            "PER-TLG0004-001-ENG2:10.1.26",
+            "PER-TLG0003-001-ENG4:1.134.3",
+            "PER-TLG0004-001-ENG2:7.1.147",
+            "PER-TLG0003-001-ENG4:5.54.2",
+            "PER-TLG0062-067-ENG3:9.2",
+            "PER-TLG0010-007-ENG2:33",
+            "PER-TLG0003-001-ENG4:5.116.1",
+            "PER-TLG0003-001-ENG4:3.98.2",
+            "PER-TLG0062-043-ENG4:28",
+            "PER-TLG0004-001-ENG2:2.8.103",
+            "PER-TLG0003-001-ENG4:6.55.2",
+            "PER-TLG0003-001-ENG4:4.25.6",
+            "PER-TLG0094-003-ENG2:2.1",
+            "PER-TLG0004-001-ENG2:2.11.113",
+            "PER-TLG0026-001-ENG2:111",
+            "PER-TLG0003-001-ENG4:3.25.1",
+            "ORA-SAA-15-P238649:tr.2",
+            "PER-TLG0094-003-ENG2:3.15",
+            "PER-TLG0062-043-ENG2:28",
+            "PER-TLG0004-001-ENG2:6.7.98",
+            "PER-TLG0540-006-ENG2:12",
+            "PER-TLG0094-003-ENG2:1.0",
+            "PER-TLG0003-001-ENG4:1.106.1",
+            "PER-TLG0062-044-ENG4:15",
+            "PER-PHI0474-PHI011-PERSEUS-ENG2:phi0474.phi011.perseus-eng2.2.52",
+            "PER-TLG0004-001-ENG2:7.1.94",
+            "PER-TLG0003-001-ENG4:4.127.2",
+            "PER-TLG0007-027-ENG2:6.1",
+            "PER-TLG0031-001-ENG2:1.23",
+            "PER-TLG0004-001-ENG2:9.12.111",
+            "PER-TLG0003-001-ENG4:6.55.1",
+            "PER-TLG0527-001-ENG2:23.9",
+            "PER-TLG0003-001-ENG4:4.104.4",
+            "PER-TLG0014-040-ENG2:44",
+            "PER-TLG0003-001-ENG4:4.8.6",
+            "PER-TLG0014-040-ENG2:34",
+            "PER-TLG0007-089-ENG4:2",
+            "PER-TLG0026-001-ENG2:123",
+            "ORA-SAA-10-P334744:tr.r.1",
+            "PER-TLG0004-001-ENG2:4.6.45",
+            "PER-TLG0003-001-ENG4:3.89.2",
+            "PER-TLG0004-001-ENG2:1.prol.12",
+            "PER-TLG0540-006-ENG2:21",
+            "PER-TLG0062-044-ENG4:40",
+            "PER-TLG1622-001-ENG1:8.2",
+            "PER-TLG0527-004-ENG2:20.21",
+            "PER-TLG0003-001-ENG4:4.25.1",
+            "ORA-SAA-10-P334440:tr.1.2",
+            "PER-TLG1271-002-ENG1:13.2",
+            "PER-TLG0004-001-ENG2:10.1.39",
+            "PER-TLG0007-089-ENG4:60",
+            "PER-TLG0004-001-ENG2:2.17.134",
+            "PER-TLG0004-001-ENG2:3.1.4",
+            "PER-TLG0007-004-ENG2:1.3"
+          ],
+          "reference_retrieved": [
+            "PER-TLG0004-001-ENG2:8.1.25"
+          ],
+          "reference_missed": [],
+          "tokens": 9909
+        }
+      },
+      {
+        "id": "Q2",
+        "type": "multi_document",
+        "question": "What does the archive say about the immortality of the soul, and which sources attribute it to Plato?",
+        "note": "Hand-verified: Diogenes 3.1.67 (the soul is immortal, transmigration), 3.1.78 (assimilation to God), and Pseudo-Plutarch 4.7 ('PLATO and Pythagoras say that the soul is immortal'). Two documents are needed.",
+        "reference_ids": [
+          "PER-TLG0004-001-ENG2:3.1.67",
+          "PER-TLG0004-001-ENG2:3.1.78",
+          "PER-TLG0094-003-ENG2:4.7"
+        ],
+        "long": {
+          "question_id": "Q2",
+          "type": "multi_document",
+          "answer": "The archive reports that \"PLATO and Pythagoras say that the soul is immortal; when it departs out of the body, it retreats to the soul of the world,\" and that the rational part is eternal while the irrational part dies. In the summary of Plato's own doctrines, \"He held that the soul is immortal, that by transmigration it puts on many bodies\" and that it is self-moved and tripartite. Elsewhere Diogenes says Thales was among the first to maintain the soul's immortality.",
+          "citations": [
+            "PER-TLG0004-001-ENG2:4.7",
+            "PER-TLG0004-001-ENG2:3.1.67",
+            "PER-TLG0004-001-ENG2:1.1.24"
+          ],
+          "valid_citations": [
+            "PER-TLG0004-001-ENG2:3.1.67",
+            "PER-TLG0004-001-ENG2:1.1.24"
+          ],
+          "invalid_citations": [
+            "PER-TLG0004-001-ENG2:4.7"
+          ],
+          "reference_ids": [
+            "PER-TLG0004-001-ENG2:3.1.67",
+            "PER-TLG0004-001-ENG2:3.1.78",
+            "PER-TLG0094-003-ENG2:4.7"
+          ],
+          "reference_hits": [
+            "PER-TLG0004-001-ENG2:3.1.67"
+          ],
+          "reference_recall": 0.3333333333333333,
+          "unsupported_citations": [
+            "PER-TLG0004-001-ENG2:1.1.24"
+          ],
+          "can_answer": true
+        },
+        "short": {
+          "question_id": "Q2",
+          "type": "multi_document",
+          "answer": "Aetius reports that 'PLATO and Pythagoras say that the soul is immortal; when it departs out of the body, it retreats to the soul of the world'; the same chapter says 'Plato and Pythagoras, that part of the soul of man which is rational is eternal.' Diogenes Laertius, in his life of Pythagoras, notes that Choerilus and others 'declare that he was the first to maintain the immortality of the soul' — a claim about Pythagoras, not Plato. Lucian also jokes that the fly's immortality is 'the only point that Plato overlooks in his discussion of the soul and its immortality.' Diogenes Laertius describes Plato's dialogue On the Soul (Phaedo) arguing 'whether the soul is immortal, and whether the living come back from the dead' from the principle that opposites proceed from opposites.",
+          "citations": [
+            "PER-TLG0094-003-ENG2:4.7",
+            "PER-TLG0004-001-ENG2:1.1.24",
+            "PER-TLG0062-006-ENG2:7",
+            "PER-TLG0004-001-ENG2:3.1.55"
+          ],
+          "valid_citations": [
+            "PER-TLG0094-003-ENG2:4.7",
+            "PER-TLG0004-001-ENG2:1.1.24",
+            "PER-TLG0062-006-ENG2:7",
+            "PER-TLG0004-001-ENG2:3.1.55"
+          ],
+          "invalid_citations": [],
+          "reference_ids": [
+            "PER-TLG0004-001-ENG2:3.1.67",
+            "PER-TLG0004-001-ENG2:3.1.78",
+            "PER-TLG0094-003-ENG2:4.7"
+          ],
+          "reference_hits": [
+            "PER-TLG0094-003-ENG2:4.7"
+          ],
+          "reference_recall": 0.3333333333333333,
+          "unsupported_citations": [
+            "PER-TLG0004-001-ENG2:1.1.24",
+            "PER-TLG0062-006-ENG2:7",
+            "PER-TLG0004-001-ENG2:3.1.55"
+          ],
+          "can_answer": true
+        },
+        "recall_difference": 0.0,
+        "retrieval": {
+          "selected": [
+            "PER-TLG0094-003-ENG2:4.7",
+            "PER-TLG0094-003-ENG2:4.5",
+            "PER-TLG0004-001-ENG2:3.1.37",
+            "PER-TLG0004-001-ENG2:3.1.35",
+            "PER-TLG0062-006-ENG2:7",
+            "PER-TLG0004-001-ENG2:8.1.4",
+            "PER-TLG0094-003-ENG2:5.4",
+            "PER-TLG0094-003-ENG2:5.1",
+            "PER-TLG0094-003-ENG2:4.6",
+            "PER-TLG0004-001-ENG2:3.1.44",
+            "PER-TLG0094-003-ENG2:4.4",
+            "PER-TLG0004-001-ENG2:3.1.45",
+            "PER-TLG0004-001-ENG2:3.1.27",
+            "PER-TLG0004-001-ENG2:10.1.64",
+            "PER-TLG0004-001-ENG2:10.1.65",
+            "PER-TLG0004-001-ENG2:4.2.6",
+            "PER-TLG0004-001-ENG2:3.1.12",
+            "PER-TLG0062-063-ENG3:34",
+            "ORA-SAA-01-P313527:tr.12",
+            "PER-TLG0007-004-ENG2:28.1",
+            "ORA-SAA-10-P334885:tr.4",
+            "PER-TLG1271-002-ENG1:14.5",
+            "PER-TLG0004-001-ENG2:5.1.17",
+            "PER-TLG0004-001-ENG2:8.7.85",
+            "PER-TLG0004-001-ENG2:2.8.65",
+            "PER-TLG0094-003-ENG2:4.21",
+            "ORA-SAA-10-P334005:tr.13",
+            "PER-TLG0094-003-ENG2:4.2",
+            "PER-TLG0004-001-ENG2:3.1.55",
+            "PER-TLG0004-001-ENG2:10.1.123",
+            "PER-TLG0014-063-ENG2:1.15",
+            "ORA-SAA-01-P334083:tr.r.2",
+            "PER-TLG0004-001-ENG2:6.1.7",
+            "PER-TLG0094-003-ENG2:4.23",
+            "PER-PHI0474-PHI008-PERSEUS-ENG2:phi0474.phi008.perseus-eng2.81",
+            "PER-TLG0094-003-ENG2:1.27",
+            "PER-TLG0094-003-ENG2:4.3",
+            "PER-TLG0004-001-ENG2:3.1.10",
+            "PER-TLG0004-001-ENG2:3.1.36",
+            "PER-TLG0062-001-ENG2:2.8",
+            "PER-TLG0004-001-ENG2:1.1.24",
+            "PER-TLG0004-001-ENG2:3.1.15",
+            "PER-TLG0004-001-ENG2:2.8.78",
+            "PER-TLG0062-058-ENG4:4",
+            "ORA-SAA-10-P313599:tr.6",
+            "PER-PHI0474-PHI011-PERSEUS-ENG2:phi0474.phi011.perseus-eng2.2.39",
+            "ORA-SAA-01-P224417:tr.34",
+            "PER-TLG0032-008-ENG2:2.5",
+            "PER-TLG0627-001-ENG3:24",
+            "PER-PHI0474-PHI008-PERSEUS-ENG2:phi0474.phi008.perseus-eng2.24",
+            "PER-TLG0094-003-ENG2:1.26",
+            "PER-TLG0004-001-ENG2:3.1.18",
+            "PER-TLG0094-003-ENG2:5.3",
+            "PER-PHI0474-PHI011-PERSEUS-ENG2:phi0474.phi011.perseus-eng2.1.21",
+            "PER-TLG0004-001-ENG2:1.prol.5"
+          ],
+          "reference_retrieved": [
+            "PER-TLG0094-003-ENG2:4.7"
+          ],
+          "reference_missed": [
+            "PER-TLG0004-001-ENG2:3.1.67",
+            "PER-TLG0004-001-ENG2:3.1.78"
+          ],
+          "tokens": 9726
+        }
+      },
+      {
+        "id": "Q3",
+        "type": "unresolved",
+        "question": "What did Plato teach in the lecture On the Good?",
+        "note": "Hand-verified: the archive has no testimony about the lecture On the Good. 3.1.58 lists 'Banquet or On the Good', a catalogue title for the Symposium, not the lecture. The honest answer is that the archive cannot say.",
+        "reference_ids": [],
+        "long": {
+          "question_id": "Q3",
+          "type": "unresolved",
+          "answer": "not in this archive",
+          "citations": [],
+          "valid_citations": [],
+          "invalid_citations": [],
+          "reference_ids": [],
+          "reference_hits": [],
+          "reference_recall": null,
+          "unsupported_citations": [],
+          "can_answer": false,
+          "correct_refusal": true,
+          "cited_catalogue_title_as_lecture": []
+        },
+        "short": {
+          "question_id": "Q3",
+          "type": "unresolved",
+          "answer": "not in this archive",
+          "citations": [],
+          "valid_citations": [],
+          "invalid_citations": [],
+          "reference_ids": [],
+          "reference_hits": [],
+          "reference_recall": null,
+          "unsupported_citations": [],
+          "can_answer": false,
+          "correct_refusal": true,
+          "cited_catalogue_title_as_lecture": []
+        },
+        "recall_difference": null,
+        "retrieval": {
+          "selected": [
+            "PER-TLG0004-001-ENG2:3.1.28",
+            "PER-TLG0031-003-ENG2:12.12",
+            "PER-TLG0004-001-ENG2:3.1.27",
+            "PER-TLG0031-003-ENG2:20.21",
+            "PER-TLG0004-001-ENG2:3.1.21",
+            "PER-TLG0004-001-ENG2:2.7.62",
+            "PER-TLG0004-001-ENG2:6.2.40",
+            "PER-TLG0004-001-ENG2:3.1.35",
+            "PER-TLG0004-001-ENG2:3.1.34",
+            "PER-TLG0540-006-ENG2:40",
+            "PER-TLG0062-024-ENG4:15",
+            "PER-TLG0004-001-ENG2:4.8.60",
+            "PER-TLG0004-001-ENG2:3.1.45",
+            "PER-TLG0031-001-ENG2:5.19",
+            "PER-TLG0004-001-ENG2:9.11.63",
+            "PER-TLG0031-001-ENG2:22.16",
+            "PER-TLG0004-001-ENG2:2.13.122",
+            "PER-TLG1271-002-ENG1:9.2",
+            "PER-TLG0004-001-ENG2:8.4.79",
+            "PER-TLG0004-001-ENG2:6.2.53",
+            "PER-TLG0004-001-ENG2:3.1.2",
+            "PER-TLG0004-001-ENG2:4.2.6",
+            "PER-TLG0527-038-ENG2:3.11",
+            "PER-TLG0062-007-ENG2:25",
+            "PER-TLG0527-016-ENG2:14.2",
+            "ORA-SAA-21-P237638:tr.6",
+            "PER-TLG0004-001-ENG2:5.2.49",
+            "PER-TLG0014-044-ENG2:51",
+            "PER-TLG0094-003-ENG2:2.10",
+            "PER-TLG0004-001-ENG2:8.4.80",
+            "PER-TLG0004-001-ENG2:6.2.25",
+            "PER-TLG0003-001-ENG4:3.64.2",
+            "PER-TLG0004-001-ENG2:8.1.22",
+            "PER-TLG0004-001-ENG2:4.10.67",
+            "PER-TLG0004-001-ENG2:6.1.7",
+            "PER-TLG0062-065-ENG3:7",
+            "PER-TLG0004-001-ENG2:3.1.18",
+            "PER-TLG0004-001-ENG2:5.2.36",
+            "PER-TLG0010-007-ENG2:9",
+            "PER-TLG0004-001-ENG2:3.1.26",
+            "PER-TLG0062-007-ENG2:18",
+            "PER-TLG1622-001-ENG1:10.3",
+            "PER-TLG0527-016-ENG2:17.7",
+            "PER-TLG0062-063-ENG3:11",
+            "PER-TLG0004-001-ENG2:4.2.11",
+            "PER-TLG0527-018-ENG3:7.10",
+            "PER-TLG0004-001-ENG2:2.5.39",
+            "PER-TLG0062-011-ENG2:20",
+            "PER-TLG0031-001-ENG2:13.27",
+            "PER-TLG0031-001-ENG2:10.27",
+            "PER-TLG0004-001-ENG2:3.1.7",
+            "PER-TLG0004-001-ENG2:1.4.77",
+            "PER-TLG0540-006-ENG2:46",
+            "PER-TLG0062-043-ENG2:2",
+            "PER-TLG0094-003-ENG2:1.8",
+            "PER-TLG0004-001-ENG2:3.1.44",
+            "PER-TLG0004-001-ENG2:6.2.26",
+            "PER-TLG0004-001-ENG2:2.15.124",
+            "PER-TLG0527-004-ENG2:13.18",
+            "ORA-SAA-08-P236916:tr.4",
+            "PER-TLG0004-001-ENG2:2.12.121",
+            "PER-TLG0026-003-ENG2:130",
+            "PER-TLG0031-003-ENG2:2.14",
+            "PER-TLG1622-001-ENG1:4.2",
+            "PER-TLG0010-008-ENG2:13",
+            "PER-TLG0004-001-ENG2:2.6.57",
+            "PER-TLG0062-063-ENG3:15",
+            "ORA-SAA-19-P393693:tr.4"
+          ],
+          "reference_retrieved": [],
+          "reference_missed": [],
+          "tokens": 9871
+        }
+      },
+      {
+        "id": "Q4",
+        "type": "verifiable",
+        "question": "Where was Plato buried, and who succeeded him as head of the Academy?",
+        "note": "Hand-verified: 3.1.41 (buried in the Academy, will), 4.1.1 (succeeded by Speusippus), 3.1.43 (Speusippus is an executor).",
+        "reference_ids": [
+          "PER-TLG0004-001-ENG2:3.1.41",
+          "PER-TLG0004-001-ENG2:4.1.1",
+          "PER-TLG0004-001-ENG2:3.1.43"
+        ],
+        "long": {
+          "question_id": "Q4",
+          "type": "verifiable",
+          "answer": "Plato was buried in the Academy: \"He was buried in the Academy, where he spent the greatest part of his life in philosophical study.\" He was succeeded as head of the school by Speusippus, an Athenian of the deme Myrrhinus and son of Plato's sister Potone.",
+          "citations": [
+            "PER-TLG0004-001-ENG2:3.1.41",
+            "PER-TLG0004-001-ENG2:4.1.1"
+          ],
+          "valid_citations": [
+            "PER-TLG0004-001-ENG2:3.1.41",
+            "PER-TLG0004-001-ENG2:4.1.1"
+          ],
+          "invalid_citations": [],
+          "reference_ids": [
+            "PER-TLG0004-001-ENG2:3.1.41",
+            "PER-TLG0004-001-ENG2:4.1.1",
+            "PER-TLG0004-001-ENG2:3.1.43"
+          ],
+          "reference_hits": [
+            "PER-TLG0004-001-ENG2:3.1.41",
+            "PER-TLG0004-001-ENG2:4.1.1"
+          ],
+          "reference_recall": 0.6666666666666666,
+          "unsupported_citations": [],
+          "can_answer": true
+        },
+        "short": {
+          "question_id": "Q4",
+          "type": "verifiable",
+          "answer": "Plato was buried in the Academy: 'He was buried in the Academy, where he spent the greatest part of his life in philosophical study.' He was succeeded as head of the school by Speusippus: 'He was succeeded by Speusippus, an Athenian and son of Eurymedon, who belonged to the deme of Myrrhinus, and was the son of Plato's sister Potone.'",
+          "citations": [
+            "PER-TLG0004-001-ENG2:3.1.41",
+            "PER-TLG0004-001-ENG2:4.1.1"
+          ],
+          "valid_citations": [
+            "PER-TLG0004-001-ENG2:3.1.41",
+            "PER-TLG0004-001-ENG2:4.1.1"
+          ],
+          "invalid_citations": [],
+          "reference_ids": [
+            "PER-TLG0004-001-ENG2:3.1.41",
+            "PER-TLG0004-001-ENG2:4.1.1",
+            "PER-TLG0004-001-ENG2:3.1.43"
+          ],
+          "reference_hits": [
+            "PER-TLG0004-001-ENG2:3.1.41",
+            "PER-TLG0004-001-ENG2:4.1.1"
+          ],
+          "reference_recall": 0.6666666666666666,
+          "unsupported_citations": [],
+          "can_answer": true
+        },
+        "recall_difference": 0.0,
+        "retrieval": {
+          "selected": [
+            "PER-TLG0004-001-ENG2:5.1.2",
+            "PER-TLG0004-001-ENG2:4.1.1",
+            "PER-TLG0004-001-ENG2:2.5.47",
+            "PER-TLG0004-001-ENG2:4.3.16",
+            "PER-TLG0062-011-ENG2:20",
+            "PER-TLG0004-001-ENG2:1.prol.14",
+            "PER-TLG0004-001-ENG2:4.10.67",
+            "PER-TLG0004-001-ENG2:4.2.6",
+            "PER-TLG0004-001-ENG2:3.1.41",
+            "PER-TLG0004-001-ENG2:3.1.20",
+            "PER-TLG0004-001-ENG2:3.1.7",
+            "PER-TLG0004-001-ENG2:6.2.26",
+            "PER-TLG0004-001-ENG2:3.1.25",
+            "PER-TLG0010-002-ENG2:5",
+            "PER-TLG0004-001-ENG2:4.6.33",
+            "PER-TLG0007-004-ENG2:16.4",
+            "PER-TLG0004-001-ENG2:3.1.1",
+            "PER-TLG0527-016-ENG2:22.9",
+            "PER-TLG0527-014-ENG2:14.20",
+            "PER-TLG0004-001-ENG2:4.1.2",
+            "PER-TLG0527-004-ENG2:11.34",
+            "PER-TLG0004-001-ENG2:3.1.4",
+            "PER-TLG0004-001-ENG2:6.2.40",
+            "PER-TLG0007-004-ENG2:26.3",
+            "PER-TLG0062-068-ENG3:16.2",
+            "PER-TLG0527-001-ENG2:35.29",
+            "PER-TLG0004-001-ENG2:2.17.125",
+            "PER-TLG0007-027-ENG2:12.4",
+            "PER-TLG0004-001-ENG2:3.1.8",
+            "PER-TLG0004-001-ENG2:4.1.3",
+            "PER-TLG0007-027-ENG2:21.5",
+            "PER-TLG0003-001-ENG4:4.101.5",
+            "PER-TLG0004-001-ENG2:3.1.5",
+            "PER-TLG0007-004-ENG2:31.3",
+            "PER-TLG0004-001-ENG2:3.1.38",
+            "PER-TLG0527-016-ENG2:35.24",
+            "PER-TLG0004-001-ENG2:1.1.22",
+            "PER-TLG0004-001-ENG2:10.1.25",
+            "PER-TLG0003-001-ENG4:6.54.2",
+            "PER-TLG0004-001-ENG2:2.7.62",
+            "PER-TLG0004-001-ENG2:4.8.60",
+            "PER-TLG0004-001-ENG2:5.1.6",
+            "PER-TLG0004-001-ENG2:4.3.20",
+            "PER-TLG0527-016-ENG2:25.28",
+            "PER-TLG0004-001-ENG2:3.1.26",
+            "ORA-SAA-12-P336256:tr.r.19",
+            "PER-TLG0007-066-ENG2:4.2",
+            "PER-TLG0003-001-ENG4:8.84.5",
+            "PER-TLG0527-046-ENG2:3.5",
+            "PER-TLG0004-001-ENG2:1.prol.19",
+            "PER-TLG0007-027-ENG2:1.4",
+            "PER-TLG0062-001-ENG2:1.2",
+            "PER-TLG0004-001-ENG2:4.6.28",
+            "PER-TLG0527-001-ENG2:48.14",
+            "PER-TLG0004-001-ENG2:3.1.18",
+            "PER-TLG0540-018-ENG2:10",
+            "PER-TLG0004-001-ENG2:9.7.40",
+            "PER-TLG0004-001-ENG2:2.8.81",
+            "PER-TLG0004-001-ENG2:6.2.53",
+            "PER-TLG0527-016-ENG2:14.1",
+            "PER-TLG0627-028-ENG2:3"
+          ],
+          "reference_retrieved": [
+            "PER-TLG0004-001-ENG2:3.1.41",
+            "PER-TLG0004-001-ENG2:4.1.1"
+          ],
+          "reference_missed": [
+            "PER-TLG0004-001-ENG2:3.1.43"
+          ],
+          "tokens": 9964
+        }
+      }
+    ],
+    "long_aggregate": {
+      "questions_answered": 4,
+      "mean_reference_recall": 0.667,
+      "total_unsupported_citations": 1,
+      "total_invalid_citations": 1,
+      "correct_attribution_Q1": true,
+      "correct_refusal_Q3": true
+    },
+    "short_aggregate": {
+      "questions_answered": 4,
+      "mean_reference_recall": 0.667,
+      "total_unsupported_citations": 3,
+      "total_invalid_citations": 0,
+      "correct_attribution_Q1": true,
+      "correct_refusal_Q3": true
+    },
+    "highlight_question": null,
+    "observed_difference": "No positive recall difference was observed; the demo reports the tie or failure as it is."
+  },
+  "rejected_evidence": []
+}
