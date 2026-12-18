@@ -44,4 +44,4 @@ rejected hypotheses. The honest framing is part of the design, not a disclaimer.
 
 ## Link
 
-<https://turbo-plateau-0yfetol-liv-929e.vercel.app>
+<https://turbo-plateau-0yfetol-liv-929e.vercel.app?_vercel_share=YMFnwcbAFTyO6TCyDLIpJ1FRvwCtIilZ>

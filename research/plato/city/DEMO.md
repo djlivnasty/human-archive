@@ -39,11 +39,12 @@ plaque rebuild. Read one survived line and the soul line aloud.
 > each drawer shows both versions and says when it is just a different reading."
 
 **0:46-1:05 - Why long context.** Scroll to the comparison table.
-> "Four questions, same model, same format. The full archive and BM25 retrieval
-> tied on verified evidence: 0.67 mean recall. Retrieval's answers added three
-> unsupported citations; the full-archive answers added one - and one malformed
-> ID. Long context was more conservative here, not more complete. That is the
-> honest result."
+> "Four questions, same model, same format. At low effort the full archive and
+> BM25 retrieval tied on verified evidence, 0.67 mean recall - retrieval's
+> answers added three unsupported citations, the full archive's added one. At
+> high effort the same conditions separate: 0.78 for the full archive against
+> 0.67 for retrieval, and zero unsupported citations against two. The difference
+> is the multi-document question. That is the honest result, both runs kept."
 
 **1:05-1:15 - Close.** The central question line, still stamped UNFINISHED.
 > "The city can keep the man. It cannot recover what he never wrote down. The
@@ -82,3 +83,7 @@ End card: **THE CITY THAT FORGOT PLATO** · `@subquadratic` · `#BuiltWithSavant
 > @subquadratic #BuiltWithSavant #contest
 
 Posting and the entry form are left to the human.
+
+Attach `docs/screenshots/02-one-and-dyad-pythagoras.jpeg`,
+`03-plaque-after-erasure.jpeg` and `04-long-context-comparison.jpeg` to the post;
+`01-city-opening.jpeg` and `05-audit.jpeg` work as follow-up images.

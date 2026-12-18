@@ -162,6 +162,14 @@ def run_condition(name: str, archive: str, available: set[str], questions: list[
 
 
 def main() -> int:
+    import argparse
+
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--effort", default="low", choices=("low", "high", "max"))
+    parser.add_argument("--output", type=Path, default=OUTPUT)
+    args = parser.parse_args()
+    output: Path = args.output
+
     questions = load_questions()
     records = load_records()
     _, surviving = partition(records)
@@ -195,7 +203,7 @@ def main() -> int:
 
     settings = {
         "model": "subq-savant-1.4",
-        "effort": "low",
+        "effort": args.effort,
         "questions": len(questions),
         "surviving_sections": len(surviving),
         "surviving_tokens_proxy_estimate": sum(int(r.get("tokens", 0)) for r in surviving),
@@ -211,8 +219,8 @@ def main() -> int:
         ),
     }
 
-    long_run = run_condition("long", archive_long, set(passages), questions, "low")
-    short_run = run_condition("short", archive_short, available_short, questions, "low")
+    long_run = run_condition("long", archive_long, set(passages), questions, args.effort)
+    short_run = run_condition("short", archive_short, available_short, questions, args.effort)
 
     payload = {
         "settings": settings,
@@ -220,7 +228,7 @@ def main() -> int:
         "long": long_run,
         "short": short_run,
     }
-    write_json(OUTPUT, payload)
+    write_json(output, payload)
 
     lines = [
         "# Long context vs retrieval",
@@ -261,7 +269,7 @@ def main() -> int:
             f"- {qid}: retrieved {len(info['selected'])} passages; reference retrieved "
             f"{info['reference_retrieved']}; missed {info['reference_missed']}"
         )
-    (DATA / "comparison.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
+    (output.with_suffix(".md")).write_text("\n".join(lines) + "\n", encoding="utf-8")
     print("\n".join(lines))
     return 0
 

@@ -8,7 +8,34 @@ lost arguments, testing hypotheses on fragmentary scrolls, and correlating
 records across civilizations. Every claim it makes is tied to a
 `[DOC_ID:SECTION]` citation and audited by a second model before it is shown.
 
+**Judge in two minutes:** `cd web && npm run dev` → `/city` → follow the case
+brief → erase Plato's books → open one changed line → scroll to the comparison.
+
 ---
+
+## The City That Forgot Plato
+
+`/city` is the entry's playable case. Plato's books vanish; you are the
+archivist deciding what Athens can honestly carve about him. You open exact
+passages, remove a tempting One-and-Dyad clue that turns out to be Pythagoras,
+and erase the four Platonic works in the archive. A second whole-archive Savant
+1.4 run rebuilds the plaque from what survives, and every line opens both
+versions. The case records 3,092,187 and 3,015,145 actual prompt tokens, an
+audit pass that flags its own Pythagorean misattribution, and a four-question
+long-context vs BM25 comparison reported honestly: a tie on reference recall
+(0.667 each) at low effort, with long context producing fewer unsupported
+citations (1 vs 3); at high effort the same conditions give **0.778 vs 0.667**
+with **0 vs 2** unsupported citations, the difference being the multi-document
+question.
+The repository's frozen Distributed Evidence Challenge - five questions built
+for dispersed evidence - is the stronger long-context result: **0.564** citation
+recall native at 3.5M vs **0.400** hybrid retrieval (n=3). Full case write-up:
+`research/plato/city/README.md`.
+
+Screenshots for the post: `docs/screenshots/01-city-opening.jpeg`,
+`02-one-and-dyad-pythagoras.jpeg`, `03-plaque-after-erasure.jpeg`,
+`04-long-context-comparison.jpeg`, `05-audit.jpeg`.
+
 
 ## 1. Why this exists
 

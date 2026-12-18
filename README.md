@@ -20,7 +20,7 @@ What makes it more than a demo:
 - **35x dilution, no collapse.** Citation recall stays 0.90-0.97 from 100K to
   3.5M on the scaling ladder.
 
-Try it: <https://turbo-plateau-0yfetol-liv-929e.vercel.app>
+Try it: <https://turbo-plateau-0yfetol-liv-929e.vercel.app?_vercel_share=YMFnwcbAFTyO6TCyDLIpJ1FRvwCtIilZ>
 
 - `/lab` - the four-control benchmark
 - `/workbench` - audited investigations and live queries

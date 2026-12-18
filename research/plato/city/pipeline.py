@@ -399,6 +399,11 @@ def passage_meta(doc_id: str, catalog: dict[str, Any], chronology: dict[str, Any
 
 
 def write_json(path: Path, value: Any) -> None:
+    path = Path(path)
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(value, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-    print(f"wrote {path.relative_to(ROOT)}")
+    try:
+        shown = path.resolve().relative_to(ROOT)
+    except ValueError:
+        shown = path
+    print(f"wrote {shown}")

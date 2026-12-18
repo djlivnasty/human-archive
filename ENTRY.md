@@ -29,6 +29,7 @@ Entries: up to 3 projects. This is one entry.
 > - RAG baseline roughly halves citation recall
 >
 > Built with @subquadratic Savant. Repo: <REPO_URL>
+> Demo: <https://turbo-plateau-0yfetol-liv-929e.vercel.app?_vercel_share=YMFnwcbAFTyO6TCyDLIpJ1FRvwCtIilZ>
 >
 > #BuiltWithSavant #contest
 

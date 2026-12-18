@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import styles from "./CityExperience.module.css";
 
 type Evidence = {
@@ -143,6 +143,12 @@ type CaseData = {
     highlight_question: string | null;
     observed_difference: string;
   } | null;
+  comparison_high: {
+    effort: string;
+    long_aggregate: Record<string, number | boolean | null>;
+    short_aggregate: Record<string, number | boolean | null>;
+    observed_difference: string;
+  } | null;
 };
 
 type LiveCitation = { citation: string; text: string; author: string; work: string };
@@ -210,6 +216,17 @@ const EVIDENCE_LEGEND: Array<[string, string]> = [
   ["unsupported", "Nothing in the archive supports it."],
 ];
 
+// From research/distributed_evidence/RESULTS.md: the repository's own frozen
+// five-question benchmark, n=3 per arm. Not part of tonight's four-question run.
+const DISTRIBUTED_EVIDENCE = {
+  source: "research/distributed_evidence/RESULTS.md",
+  native: "0.564",
+  hybrid: "0.400",
+  nativeNormalized: "0.637",
+  hybridNormalized: "0.472",
+  ladder: "0.00 → 0.07 → 0.35 → 0.54",
+};
+
 function statusBadge(status: string) {
   return (
     <span className={`${styles.badge} ${styles[STATUS_CLASS[status] ?? "stUnresolved"]}`}>
@@ -231,6 +248,10 @@ function shortNumber(value: number | null | undefined) {
   if (value >= 1_000_000) return `${(value / 1_000_000).toFixed(2)}M`;
   if (value >= 1_000) return `${(value / 1_000).toFixed(0)}K`;
   return String(value);
+}
+
+function recall(value: unknown) {
+  return typeof value === "number" ? value.toFixed(2) : "n/a";
 }
 
 function AthensScene({
@@ -407,6 +428,7 @@ export function CityExperience({ data }: { data: CaseData }) {
   const [erased, setErased] = useState(false);
   const [sealed, setSealed] = useState(false);
   const [briefOpen, setBriefOpen] = useState(true);
+  const [tourStep, setTourStep] = useState<number | null>(null);
   const [liveQuestion, setLiveQuestion] = useState("");
   const [liveLoading, setLiveLoading] = useState(false);
   const [liveReply, setLiveReply] = useState<LiveReply | null>(null);
@@ -439,6 +461,20 @@ export function CityExperience({ data }: { data: CaseData }) {
         }))
         .sort((a, b) => b.gap - a.gap)[0]
     : null;
+
+  const plaqueVerdict = [
+    data.summary.survived ? `${data.summary.survived} survived` : null,
+    data.summary.later_testimony
+      ? `${data.summary.later_testimony} now ${
+          data.summary.later_testimony === 1 ? "rests" : "rest"
+        } on later testimony`
+      : null,
+    data.summary.disputed ? `${data.summary.disputed} became disputed` : null,
+    data.summary.lost ? `${data.summary.lost} lost support` : null,
+    data.summary.changed ? `${data.summary.changed} rewritten` : null,
+  ]
+    .filter(Boolean)
+    .join(" · ");
 
   const auditBySlot = useMemo(() => {
     const map: Record<string, Review> = {};
@@ -511,6 +547,98 @@ export function CityExperience({ data }: { data: CaseData }) {
   function openAudit(slot: string) {
     const review = auditBySlot[slot];
     if (review) setDrawer({ kind: "review", review });
+  }
+
+  const soulChange =
+    data.changes.find((change) => change.slot === "soul") ?? data.changes[0];
+
+  const tourSteps = [
+    {
+      delay: 1400,
+      caption:
+        "Athens, after the books. The Academy, the Marketplace and the Archive still hold what was said about Plato.",
+      action: () => {},
+    },
+    {
+      delay: 3200,
+      caption: "The Archive has a tempting lead: the One and the Dyad.",
+      action: () => visit("archive"),
+    },
+    {
+      delay: 3200,
+      caption: "Open it. Read the actual passage before you trust the label.",
+      action: () => setDrawer({ kind: "lead" }),
+    },
+    {
+      delay: 5200,
+      caption:
+        "This is book 8 of Diogenes: the life of Pythagoras. The clue was never Plato's.",
+      action: () => removeLead(),
+    },
+    {
+      delay: 4600,
+      caption: "The Academy can still speak: his will, his school, his circle.",
+      action: () => {
+        visit("academy");
+        setCarved((current) => [...new Set([...current, "will"])]);
+      },
+    },
+    {
+      delay: 3800,
+      caption: "The Marketplace adds the later testimony about the man.",
+      action: () => {
+        visit("marketplace");
+        setCarved((current) => [...new Set([...current, "soul"])]);
+      },
+    },
+    {
+      delay: 3800,
+      caption: "Now erase the four works attributed to Plato.",
+      action: () => erase(),
+    },
+    {
+      delay: 5000,
+      caption:
+        "A second whole-archive run rebuilds the plaque: six lines survived, one now rests on later testimony, one was rewritten.",
+      action: () => {},
+    },
+    {
+      delay: 5200,
+      caption:
+        "Every change opens both versions. The audit even flags a Pythagorean citation inside Plato's line.",
+      action: () => soulChange && setDrawer({ kind: "change", change: soulChange }),
+    },
+    {
+      delay: 6200,
+      caption:
+        "The long-context evidence is below: the full archive vs BM25, plus the repo's distributed-evidence benchmark.",
+      action: () => {
+        setDrawer(null);
+        document.getElementById("comparison")?.scrollIntoView({ behavior: "smooth" });
+      },
+    },
+  ];
+
+  useEffect(() => {
+    if (tourStep === null) return;
+    if (tourStep >= tourSteps.length) {
+      setTourStep(null);
+      return;
+    }
+    const step = tourSteps[tourStep];
+    const timer = window.setTimeout(() => {
+      step.action();
+      setTourStep((current) => (current === null ? null : current + 1));
+    }, step.delay);
+    return () => window.clearTimeout(timer);
+    // tourSteps is rebuilt each render; the tour is driven by its index only.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [tourStep]);
+
+  function startTour() {
+    reset();
+    setBriefOpen(false);
+    setTourStep(0);
   }
 
   async function askLive(event: React.FormEvent) {
@@ -589,6 +717,9 @@ export function CityExperience({ data }: { data: CaseData }) {
                       </li>
                     ))}
                   </ol>
+                  <button className={styles.tourButton} onClick={startTour}>
+                    ▶ Play the guided case
+                  </button>
                 </>
               )}
             </div>
@@ -705,6 +836,9 @@ export function CityExperience({ data }: { data: CaseData }) {
               <span className={styles.plaqueKicker}>{erased ? "The plaque after the erasure" : "The unfinished plaque"}</span>
               <h2>What did Plato teach that he never wrote down?</h2>
             </div>
+            {erased && plaqueVerdict && (
+              <p className={styles.plaqueVerdict}>{plaqueVerdict}.</p>
+            )}
 
             {!erased && (
               <div className={styles.plaqueLines}>
@@ -901,7 +1035,7 @@ export function CityExperience({ data }: { data: CaseData }) {
         </div>
       </section>
 
-      {erased && data.comparison && (
+      {data.comparison && (
         <section id="comparison" className={styles.wideSection}>
           <div className={styles.sectionHead}>
             <span className={styles.sectionKicker}>Why the long context matters</span>
@@ -978,6 +1112,39 @@ export function CityExperience({ data }: { data: CaseData }) {
               <code>research/plato/city/data/comparison.json</code>.
             </p>
           </div>
+          {data.comparison_high && (
+            <p className={styles.muted}>
+              Robustness check at {data.comparison_high.effort} reasoning effort, same two
+              conditions: mean reference recall{" "}
+              {recall(data.comparison_high.long_aggregate.mean_reference_recall)} long-context
+              vs {recall(data.comparison_high.short_aggregate.mean_reference_recall)}{" "}
+              retrieval; unsupported citations{" "}
+              {String(data.comparison_high.long_aggregate.total_unsupported_citations)} vs{" "}
+              {String(data.comparison_high.short_aggregate.total_unsupported_citations)}.{" "}
+              {data.comparison_high.observed_difference}. Both runs are kept in
+              <code> research/plato/city/data</code>; neither replaces the other.
+            </p>
+          )}
+          <div className={styles.widerBenchmark}>
+            <span className={styles.sectionKicker}>Corroboration from the wider repository</span>
+            <p>
+              The repo&apos;s <b>Distributed Evidence Challenge</b> - five frozen questions
+              whose evidence spans distant documents, three samples per arm - is built
+              for exactly this. Native 3.5M context scored <b>{DISTRIBUTED_EVIDENCE.native}</b>{" "}
+              citation recall against <b>{DISTRIBUTED_EVIDENCE.hybrid}</b> for hybrid
+              retrieval ({DISTRIBUTED_EVIDENCE.nativeNormalized} vs{" "}
+              {DISTRIBUTED_EVIDENCE.hybridNormalized} after citation-format
+              normalization). The pilot ladder rises{" "}
+              <b>{DISTRIBUTED_EVIDENCE.ladder}</b> from 100K to 3.5M.
+            </p>
+            <p className={styles.muted}>
+              This is the repository&apos;s existing n=3 pilot, not part of tonight&apos;s
+              four-question run above. On narrower extension questions retrieval is
+              competitive, so the defensible claim is routing by task type - whole-archive
+              reading for synthesis, retrieval for targeted lookup - not universal
+              superiority. Full table: {DISTRIBUTED_EVIDENCE.source}.
+            </p>
+          </div>
         </section>
       )}
 
@@ -1017,7 +1184,7 @@ export function CityExperience({ data }: { data: CaseData }) {
               This field is not recorded. It sends your question to Savant with the
               surviving archive in context - about{" "}
               {(data.meta.corpus.after.prompt_tokens ?? data.meta.corpus.after.tokens_proxy_estimate).toLocaleString()}{" "}
-              tokens. It can take a few minutes.
+              tokens. It took about 90 seconds in our test.
             </p>
           </div>
           <form className={styles.liveForm} onSubmit={askLive}>
@@ -1085,6 +1252,16 @@ export function CityExperience({ data }: { data: CaseData }) {
           texts are not.
         </p>
       </footer>
+
+      {tourStep !== null && tourSteps[tourStep] && (
+        <div className={styles.tourCaption} key={tourStep}>
+          <span className={styles.tourProgress}>
+            {String(tourStep + 1).padStart(2, "0")} / {tourSteps.length}
+          </span>
+          <p>{tourSteps[tourStep].caption}</p>
+          <button onClick={() => setTourStep(null)}>Stop</button>
+        </div>
+      )}
 
       {drawer && (
         <div className={styles.drawerScrim} onClick={() => setDrawer(null)}>

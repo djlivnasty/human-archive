@@ -2,7 +2,7 @@
   "meta": {
     "title": "THE CITY THAT FORGOT PLATO",
     "subtitle": "An archive case for the Contextmaxxing Competition",
-    "built": "2026-12-14",
+    "built": "2026-12-18",
     "model": "subq-savant-1.4",
     "recorded": true,
     "label": "Recorded Savant runs. Playback is labelled; the live follow-up field calls Savant.",
@@ -748,6 +748,123 @@
   },
   "changes": [
     {
+      "slot": "soul",
+      "title": "The soul",
+      "outcome": "later_testimony",
+      "before": {
+        "id": "F5",
+        "slot": "soul",
+        "slot_valid": true,
+        "claim": "In the Gorgias, Plato has Socrates say that death is nothing but the disconnection of the soul and the body from each other.",
+        "status": "direct_text",
+        "status_valid": true,
+        "evidence": [
+          {
+            "passage_id": "PER-TLG0059-023-ENG2:524",
+            "person_discussed": "Socrates, in Plato's Gorgias",
+            "quote": "death, as it seems to me, is actually nothing but the disconnection of two things, the soul and the body, from each other"
+          }
+        ],
+        "conflicting_testimony": null,
+        "what_remains_unresolved": "What the soul is in itself, beyond this separation, the passage does not define.",
+        "explanation": "This is Plato's own text in the mouth of Socrates; it directly attests the separation of soul and body at death."
+      },
+      "after": {
+        "id": "F5",
+        "slot": "soul",
+        "slot_valid": true,
+        "claim": "Plato held the soul to be immortal, self-moved, and putting on many bodies, with its rational part seated in the head, its passionate part about the heart, and its appetitive part in the region of the navel and the liver.",
+        "status": "later_testimony",
+        "status_valid": true,
+        "evidence": [
+          {
+            "passage_id": "PER-TLG0004-001-ENG2:3.1.67",
+            "person_discussed": "Plato",
+            "quote": "He held that the soul is immortal"
+          },
+          {
+            "passage_id": "PER-TLG0004-001-ENG2:3.1.67",
+            "person_discussed": "Plato",
+            "quote": "the rational part of it having its seat in the head"
+          },
+          {
+            "passage_id": "PER-TLG0004-001-ENG2:8.1.28",
+            "person_discussed": "Pythagoras",
+            "quote": "Soul is distinct from life; it is immortal"
+          }
+        ],
+        "conflicting_testimony": "Diogenes attributes an immortal, transmigrating soul to Pythagoras as well, so in the archive the doctrine is not shown to be Plato's alone.",
+        "what_remains_unresolved": "How much Plato took from the Pythagoreans and how much was his own is not decided by the archive.",
+        "explanation": "The summary of Plato's doctrines is Diogenes's report; the Pythagorean parallel shows a shared inheritance rather than a distinct Platonic invention."
+      },
+      "before_removed": [
+        "PER-TLG0059-023-ENG2:524"
+      ],
+      "after_added": [
+        "PER-TLG0004-001-ENG2:3.1.67",
+        "PER-TLG0004-001-ENG2:3.1.67",
+        "PER-TLG0004-001-ENG2:8.1.28"
+      ],
+      "evidence_shift": "replaced"
+    },
+    {
+      "slot": "unwritten",
+      "title": "The unwritten question",
+      "outcome": "changed",
+      "before": {
+        "id": "F7",
+        "slot": "unwritten",
+        "slot_valid": true,
+        "claim": "The only 'unwritten' thing Diogenes attributes to Plato is unwritten law: he divided law into written and unwritten, the latter resting on custom.",
+        "status": "later_testimony",
+        "status_valid": true,
+        "evidence": [
+          {
+            "passage_id": "PER-TLG0004-001-ENG2:3.1.86",
+            "person_discussed": "Plato",
+            "quote": "There are two divisions of law, the one written and the other unwritten."
+          }
+        ],
+        "conflicting_testimony": null,
+        "what_remains_unresolved": "Whether Plato also taught doctrines orally and never wrote them down.",
+        "explanation": "The passage concerns law, not esoteric philosophy, so it does not answer the plaque question."
+      },
+      "after": {
+        "id": "F7",
+        "slot": "unwritten",
+        "slot_valid": true,
+        "claim": "The archive contains no report of an oral doctrine that Plato kept back; it says only that he varied his terms to make his system less intelligible to the ignorant, that he nowhere names himself in his writings except in the Apology and the dialogue On the Soul, and that he divided law into written and unwritten.",
+        "status": "unresolved",
+        "status_valid": true,
+        "evidence": [
+          {
+            "passage_id": "PER-TLG0004-001-ENG2:3.1.63",
+            "person_discussed": "Plato",
+            "quote": "Plato has employed a variety of terms in order to make his system less intelligible to the ignorant."
+          },
+          {
+            "passage_id": "PER-TLG0004-001-ENG2:3.1.37",
+            "person_discussed": "Plato",
+            "quote": "Nowhere in his writings does Plato mention himself by name"
+          },
+          {
+            "passage_id": "PER-TLG0004-001-ENG2:3.1.86",
+            "person_discussed": "Plato",
+            "quote": "There are two divisions of law, the one written and the other unwritten."
+          }
+        ],
+        "conflicting_testimony": null,
+        "what_remains_unresolved": "Whether Plato taught anything orally that he never wrote down is simply not in this archive; the only 'unwritten' thing connected with him here is the unwritten part of law.",
+        "explanation": "The corpus gives Diogenes's summaries drawn from the dialogues and lists of the dialogues themselves, but no agrapha dogmata or esoteric teaching, so the question cannot be answered from it."
+      },
+      "before_removed": [],
+      "after_added": [
+        "PER-TLG0004-001-ENG2:3.1.63",
+        "PER-TLG0004-001-ENG2:3.1.37"
+      ],
+      "evidence_shift": "gained"
+    },
+    {
       "slot": "will",
       "title": "The will",
       "outcome": "survived",
@@ -1089,123 +1206,6 @@
       "before_removed": [],
       "after_added": [],
       "evidence_shift": "same"
-    },
-    {
-      "slot": "soul",
-      "title": "The soul",
-      "outcome": "later_testimony",
-      "before": {
-        "id": "F5",
-        "slot": "soul",
-        "slot_valid": true,
-        "claim": "In the Gorgias, Plato has Socrates say that death is nothing but the disconnection of the soul and the body from each other.",
-        "status": "direct_text",
-        "status_valid": true,
-        "evidence": [
-          {
-            "passage_id": "PER-TLG0059-023-ENG2:524",
-            "person_discussed": "Socrates, in Plato's Gorgias",
-            "quote": "death, as it seems to me, is actually nothing but the disconnection of two things, the soul and the body, from each other"
-          }
-        ],
-        "conflicting_testimony": null,
-        "what_remains_unresolved": "What the soul is in itself, beyond this separation, the passage does not define.",
-        "explanation": "This is Plato's own text in the mouth of Socrates; it directly attests the separation of soul and body at death."
-      },
-      "after": {
-        "id": "F5",
-        "slot": "soul",
-        "slot_valid": true,
-        "claim": "Plato held the soul to be immortal, self-moved, and putting on many bodies, with its rational part seated in the head, its passionate part about the heart, and its appetitive part in the region of the navel and the liver.",
-        "status": "later_testimony",
-        "status_valid": true,
-        "evidence": [
-          {
-            "passage_id": "PER-TLG0004-001-ENG2:3.1.67",
-            "person_discussed": "Plato",
-            "quote": "He held that the soul is immortal"
-          },
-          {
-            "passage_id": "PER-TLG0004-001-ENG2:3.1.67",
-            "person_discussed": "Plato",
-            "quote": "the rational part of it having its seat in the head"
-          },
-          {
-            "passage_id": "PER-TLG0004-001-ENG2:8.1.28",
-            "person_discussed": "Pythagoras",
-            "quote": "Soul is distinct from life; it is immortal"
-          }
-        ],
-        "conflicting_testimony": "Diogenes attributes an immortal, transmigrating soul to Pythagoras as well, so in the archive the doctrine is not shown to be Plato's alone.",
-        "what_remains_unresolved": "How much Plato took from the Pythagoreans and how much was his own is not decided by the archive.",
-        "explanation": "The summary of Plato's doctrines is Diogenes's report; the Pythagorean parallel shows a shared inheritance rather than a distinct Platonic invention."
-      },
-      "before_removed": [
-        "PER-TLG0059-023-ENG2:524"
-      ],
-      "after_added": [
-        "PER-TLG0004-001-ENG2:3.1.67",
-        "PER-TLG0004-001-ENG2:3.1.67",
-        "PER-TLG0004-001-ENG2:8.1.28"
-      ],
-      "evidence_shift": "replaced"
-    },
-    {
-      "slot": "unwritten",
-      "title": "The unwritten question",
-      "outcome": "changed",
-      "before": {
-        "id": "F7",
-        "slot": "unwritten",
-        "slot_valid": true,
-        "claim": "The only 'unwritten' thing Diogenes attributes to Plato is unwritten law: he divided law into written and unwritten, the latter resting on custom.",
-        "status": "later_testimony",
-        "status_valid": true,
-        "evidence": [
-          {
-            "passage_id": "PER-TLG0004-001-ENG2:3.1.86",
-            "person_discussed": "Plato",
-            "quote": "There are two divisions of law, the one written and the other unwritten."
-          }
-        ],
-        "conflicting_testimony": null,
-        "what_remains_unresolved": "Whether Plato also taught doctrines orally and never wrote them down.",
-        "explanation": "The passage concerns law, not esoteric philosophy, so it does not answer the plaque question."
-      },
-      "after": {
-        "id": "F7",
-        "slot": "unwritten",
-        "slot_valid": true,
-        "claim": "The archive contains no report of an oral doctrine that Plato kept back; it says only that he varied his terms to make his system less intelligible to the ignorant, that he nowhere names himself in his writings except in the Apology and the dialogue On the Soul, and that he divided law into written and unwritten.",
-        "status": "unresolved",
-        "status_valid": true,
-        "evidence": [
-          {
-            "passage_id": "PER-TLG0004-001-ENG2:3.1.63",
-            "person_discussed": "Plato",
-            "quote": "Plato has employed a variety of terms in order to make his system less intelligible to the ignorant."
-          },
-          {
-            "passage_id": "PER-TLG0004-001-ENG2:3.1.37",
-            "person_discussed": "Plato",
-            "quote": "Nowhere in his writings does Plato mention himself by name"
-          },
-          {
-            "passage_id": "PER-TLG0004-001-ENG2:3.1.86",
-            "person_discussed": "Plato",
-            "quote": "There are two divisions of law, the one written and the other unwritten."
-          }
-        ],
-        "conflicting_testimony": null,
-        "what_remains_unresolved": "Whether Plato taught anything orally that he never wrote down is simply not in this archive; the only 'unwritten' thing connected with him here is the unwritten part of law.",
-        "explanation": "The corpus gives Diogenes's summaries drawn from the dialogues and lists of the dialogues themselves, but no agrapha dogmata or esoteric teaching, so the question cannot be answered from it."
-      },
-      "before_removed": [],
-      "after_added": [
-        "PER-TLG0004-001-ENG2:3.1.63",
-        "PER-TLG0004-001-ENG2:3.1.37"
-      ],
-      "evidence_shift": "gained"
     }
   ],
   "summary": {
@@ -2012,6 +2012,26 @@
     },
     "highlight_question": null,
     "observed_difference": "No positive recall difference was observed; the demo reports the tie or failure as it is."
+  },
+  "comparison_high": {
+    "effort": "high",
+    "long_aggregate": {
+      "questions_answered": 4,
+      "mean_reference_recall": 0.778,
+      "total_unsupported_citations": 0,
+      "total_invalid_citations": 0,
+      "correct_attribution_Q1": true,
+      "correct_refusal_Q3": true
+    },
+    "short_aggregate": {
+      "questions_answered": 4,
+      "mean_reference_recall": 0.667,
+      "total_unsupported_citations": 2,
+      "total_invalid_citations": 0,
+      "correct_attribution_Q1": true,
+      "correct_refusal_Q3": true
+    },
+    "observed_difference": "Q2: reference recall 0.67 long-context vs 0.33 retrieval"
   },
   "rejected_evidence": []
 }

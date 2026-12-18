@@ -1,0 +1,546 @@
+{
+  "settings": {
+    "model": "subq-savant-1.4",
+    "effort": "high",
+    "questions": 4,
+    "surviving_sections": 34213,
+    "surviving_tokens_proxy_estimate": 3418720,
+    "short_budget_per_question": 10000,
+    "short_selected_passages": 222,
+    "short_tokens_proxy_estimate": 35994,
+    "retriever": "BM25 (scripts/run_benchmarks.py, k1=1.5, b=0.75)",
+    "reproduction": "python research/plato/city/run_comparison.py",
+    "note": "The model, questions and JSON output format are identical in both conditions; only the context differs. Reference ids were verified by hand before the run (questions.jsonl)."
+  },
+  "retrieval": {
+    "Q1": {
+      "selected": [
+        "PER-TLG0004-001-ENG2:8.1.25",
+        "PER-TLG0062-053-ENG3:51",
+        "PER-TLG0007-004-ENG2:1.1",
+        "PER-TLG0004-001-ENG2:10.1.26",
+        "PER-TLG0003-001-ENG4:1.134.3",
+        "PER-TLG0004-001-ENG2:7.1.147",
+        "PER-TLG0003-001-ENG4:5.54.2",
+        "PER-TLG0062-067-ENG3:9.2",
+        "PER-TLG0010-007-ENG2:33",
+        "PER-TLG0003-001-ENG4:5.116.1",
+        "PER-TLG0003-001-ENG4:3.98.2",
+        "PER-TLG0062-043-ENG4:28",
+        "PER-TLG0004-001-ENG2:2.8.103",
+        "PER-TLG0003-001-ENG4:6.55.2",
+        "PER-TLG0003-001-ENG4:4.25.6",
+        "PER-TLG0094-003-ENG2:2.1",
+        "PER-TLG0004-001-ENG2:2.11.113",
+        "PER-TLG0026-001-ENG2:111",
+        "PER-TLG0003-001-ENG4:3.25.1",
+        "ORA-SAA-15-P238649:tr.2",
+        "PER-TLG0094-003-ENG2:3.15",
+        "PER-TLG0062-043-ENG2:28",
+        "PER-TLG0004-001-ENG2:6.7.98",
+        "PER-TLG0540-006-ENG2:12",
+        "PER-TLG0094-003-ENG2:1.0",
+        "PER-TLG0003-001-ENG4:1.106.1",
+        "PER-TLG0062-044-ENG4:15",
+        "PER-PHI0474-PHI011-PERSEUS-ENG2:phi0474.phi011.perseus-eng2.2.52",
+        "PER-TLG0004-001-ENG2:7.1.94",
+        "PER-TLG0003-001-ENG4:4.127.2",
+        "PER-TLG0007-027-ENG2:6.1",
+        "PER-TLG0031-001-ENG2:1.23",
+        "PER-TLG0004-001-ENG2:9.12.111",
+        "PER-TLG0003-001-ENG4:6.55.1",
+        "PER-TLG0527-001-ENG2:23.9",
+        "PER-TLG0003-001-ENG4:4.104.4",
+        "PER-TLG0014-040-ENG2:44",
+        "PER-TLG0003-001-ENG4:4.8.6",
+        "PER-TLG0014-040-ENG2:34",
+        "PER-TLG0007-089-ENG4:2",
+        "PER-TLG0026-001-ENG2:123",
+        "ORA-SAA-10-P334744:tr.r.1",
+        "PER-TLG0004-001-ENG2:4.6.45",
+        "PER-TLG0003-001-ENG4:3.89.2",
+        "PER-TLG0004-001-ENG2:1.prol.12",
+        "PER-TLG0540-006-ENG2:21",
+        "PER-TLG0062-044-ENG4:40",
+        "PER-TLG1622-001-ENG1:8.2",
+        "PER-TLG0527-004-ENG2:20.21",
+        "PER-TLG0003-001-ENG4:4.25.1",
+        "ORA-SAA-10-P334440:tr.1.2",
+        "PER-TLG1271-002-ENG1:13.2",
+        "PER-TLG0004-001-ENG2:10.1.39",
+        "PER-TLG0007-089-ENG4:60",
+        "PER-TLG0004-001-ENG2:2.17.134",
+        "PER-TLG0004-001-ENG2:3.1.4",
+        "PER-TLG0007-004-ENG2:1.3"
+      ],
+      "reference_retrieved": [
+        "PER-TLG0004-001-ENG2:8.1.25"
+      ],
+      "reference_missed": [],
+      "tokens": 9909
+    },
+    "Q2": {
+      "selected": [
+        "PER-TLG0094-003-ENG2:4.7",
+        "PER-TLG0094-003-ENG2:4.5",
+        "PER-TLG0004-001-ENG2:3.1.37",
+        "PER-TLG0004-001-ENG2:3.1.35",
+        "PER-TLG0062-006-ENG2:7",
+        "PER-TLG0004-001-ENG2:8.1.4",
+        "PER-TLG0094-003-ENG2:5.4",
+        "PER-TLG0094-003-ENG2:5.1",
+        "PER-TLG0094-003-ENG2:4.6",
+        "PER-TLG0004-001-ENG2:3.1.44",
+        "PER-TLG0094-003-ENG2:4.4",
+        "PER-TLG0004-001-ENG2:3.1.45",
+        "PER-TLG0004-001-ENG2:3.1.27",
+        "PER-TLG0004-001-ENG2:10.1.64",
+        "PER-TLG0004-001-ENG2:10.1.65",
+        "PER-TLG0004-001-ENG2:4.2.6",
+        "PER-TLG0004-001-ENG2:3.1.12",
+        "PER-TLG0062-063-ENG3:34",
+        "ORA-SAA-01-P313527:tr.12",
+        "PER-TLG0007-004-ENG2:28.1",
+        "ORA-SAA-10-P334885:tr.4",
+        "PER-TLG1271-002-ENG1:14.5",
+        "PER-TLG0004-001-ENG2:5.1.17",
+        "PER-TLG0004-001-ENG2:8.7.85",
+        "PER-TLG0004-001-ENG2:2.8.65",
+        "PER-TLG0094-003-ENG2:4.21",
+        "ORA-SAA-10-P334005:tr.13",
+        "PER-TLG0094-003-ENG2:4.2",
+        "PER-TLG0004-001-ENG2:3.1.55",
+        "PER-TLG0004-001-ENG2:10.1.123",
+        "PER-TLG0014-063-ENG2:1.15",
+        "ORA-SAA-01-P334083:tr.r.2",
+        "PER-TLG0004-001-ENG2:6.1.7",
+        "PER-TLG0094-003-ENG2:4.23",
+        "PER-PHI0474-PHI008-PERSEUS-ENG2:phi0474.phi008.perseus-eng2.81",
+        "PER-TLG0094-003-ENG2:1.27",
+        "PER-TLG0094-003-ENG2:4.3",
+        "PER-TLG0004-001-ENG2:3.1.10",
+        "PER-TLG0004-001-ENG2:3.1.36",
+        "PER-TLG0062-001-ENG2:2.8",
+        "PER-TLG0004-001-ENG2:1.1.24",
+        "PER-TLG0004-001-ENG2:3.1.15",
+        "PER-TLG0004-001-ENG2:2.8.78",
+        "PER-TLG0062-058-ENG4:4",
+        "ORA-SAA-10-P313599:tr.6",
+        "PER-PHI0474-PHI011-PERSEUS-ENG2:phi0474.phi011.perseus-eng2.2.39",
+        "ORA-SAA-01-P224417:tr.34",
+        "PER-TLG0032-008-ENG2:2.5",
+        "PER-TLG0627-001-ENG3:24",
+        "PER-PHI0474-PHI008-PERSEUS-ENG2:phi0474.phi008.perseus-eng2.24",
+        "PER-TLG0094-003-ENG2:1.26",
+        "PER-TLG0004-001-ENG2:3.1.18",
+        "PER-TLG0094-003-ENG2:5.3",
+        "PER-PHI0474-PHI011-PERSEUS-ENG2:phi0474.phi011.perseus-eng2.1.21",
+        "PER-TLG0004-001-ENG2:1.prol.5"
+      ],
+      "reference_retrieved": [
+        "PER-TLG0094-003-ENG2:4.7"
+      ],
+      "reference_missed": [
+        "PER-TLG0004-001-ENG2:3.1.67",
+        "PER-TLG0004-001-ENG2:3.1.78"
+      ],
+      "tokens": 9726
+    },
+    "Q3": {
+      "selected": [
+        "PER-TLG0004-001-ENG2:3.1.28",
+        "PER-TLG0031-003-ENG2:12.12",
+        "PER-TLG0004-001-ENG2:3.1.27",
+        "PER-TLG0031-003-ENG2:20.21",
+        "PER-TLG0004-001-ENG2:3.1.21",
+        "PER-TLG0004-001-ENG2:2.7.62",
+        "PER-TLG0004-001-ENG2:6.2.40",
+        "PER-TLG0004-001-ENG2:3.1.35",
+        "PER-TLG0004-001-ENG2:3.1.34",
+        "PER-TLG0540-006-ENG2:40",
+        "PER-TLG0062-024-ENG4:15",
+        "PER-TLG0004-001-ENG2:4.8.60",
+        "PER-TLG0004-001-ENG2:3.1.45",
+        "PER-TLG0031-001-ENG2:5.19",
+        "PER-TLG0004-001-ENG2:9.11.63",
+        "PER-TLG0031-001-ENG2:22.16",
+        "PER-TLG0004-001-ENG2:2.13.122",
+        "PER-TLG1271-002-ENG1:9.2",
+        "PER-TLG0004-001-ENG2:8.4.79",
+        "PER-TLG0004-001-ENG2:6.2.53",
+        "PER-TLG0004-001-ENG2:3.1.2",
+        "PER-TLG0004-001-ENG2:4.2.6",
+        "PER-TLG0527-038-ENG2:3.11",
+        "PER-TLG0062-007-ENG2:25",
+        "PER-TLG0527-016-ENG2:14.2",
+        "ORA-SAA-21-P237638:tr.6",
+        "PER-TLG0004-001-ENG2:5.2.49",
+        "PER-TLG0014-044-ENG2:51",
+        "PER-TLG0094-003-ENG2:2.10",
+        "PER-TLG0004-001-ENG2:8.4.80",
+        "PER-TLG0004-001-ENG2:6.2.25",
+        "PER-TLG0003-001-ENG4:3.64.2",
+        "PER-TLG0004-001-ENG2:8.1.22",
+        "PER-TLG0004-001-ENG2:4.10.67",
+        "PER-TLG0004-001-ENG2:6.1.7",
+        "PER-TLG0062-065-ENG3:7",
+        "PER-TLG0004-001-ENG2:3.1.18",
+        "PER-TLG0004-001-ENG2:5.2.36",
+        "PER-TLG0010-007-ENG2:9",
+        "PER-TLG0004-001-ENG2:3.1.26",
+        "PER-TLG0062-007-ENG2:18",
+        "PER-TLG1622-001-ENG1:10.3",
+        "PER-TLG0527-016-ENG2:17.7",
+        "PER-TLG0062-063-ENG3:11",
+        "PER-TLG0004-001-ENG2:4.2.11",
+        "PER-TLG0527-018-ENG3:7.10",
+        "PER-TLG0004-001-ENG2:2.5.39",
+        "PER-TLG0062-011-ENG2:20",
+        "PER-TLG0031-001-ENG2:13.27",
+        "PER-TLG0031-001-ENG2:10.27",
+        "PER-TLG0004-001-ENG2:3.1.7",
+        "PER-TLG0004-001-ENG2:1.4.77",
+        "PER-TLG0540-006-ENG2:46",
+        "PER-TLG0062-043-ENG2:2",
+        "PER-TLG0094-003-ENG2:1.8",
+        "PER-TLG0004-001-ENG2:3.1.44",
+        "PER-TLG0004-001-ENG2:6.2.26",
+        "PER-TLG0004-001-ENG2:2.15.124",
+        "PER-TLG0527-004-ENG2:13.18",
+        "ORA-SAA-08-P236916:tr.4",
+        "PER-TLG0004-001-ENG2:2.12.121",
+        "PER-TLG0026-003-ENG2:130",
+        "PER-TLG0031-003-ENG2:2.14",
+        "PER-TLG1622-001-ENG1:4.2",
+        "PER-TLG0010-008-ENG2:13",
+        "PER-TLG0004-001-ENG2:2.6.57",
+        "PER-TLG0062-063-ENG3:15",
+        "ORA-SAA-19-P393693:tr.4"
+      ],
+      "reference_retrieved": [],
+      "reference_missed": [],
+      "tokens": 9871
+    },
+    "Q4": {
+      "selected": [
+        "PER-TLG0004-001-ENG2:5.1.2",
+        "PER-TLG0004-001-ENG2:4.1.1",
+        "PER-TLG0004-001-ENG2:2.5.47",
+        "PER-TLG0004-001-ENG2:4.3.16",
+        "PER-TLG0062-011-ENG2:20",
+        "PER-TLG0004-001-ENG2:1.prol.14",
+        "PER-TLG0004-001-ENG2:4.10.67",
+        "PER-TLG0004-001-ENG2:4.2.6",
+        "PER-TLG0004-001-ENG2:3.1.41",
+        "PER-TLG0004-001-ENG2:3.1.20",
+        "PER-TLG0004-001-ENG2:3.1.7",
+        "PER-TLG0004-001-ENG2:6.2.26",
+        "PER-TLG0004-001-ENG2:3.1.25",
+        "PER-TLG0010-002-ENG2:5",
+        "PER-TLG0004-001-ENG2:4.6.33",
+        "PER-TLG0007-004-ENG2:16.4",
+        "PER-TLG0004-001-ENG2:3.1.1",
+        "PER-TLG0527-016-ENG2:22.9",
+        "PER-TLG0527-014-ENG2:14.20",
+        "PER-TLG0004-001-ENG2:4.1.2",
+        "PER-TLG0527-004-ENG2:11.34",
+        "PER-TLG0004-001-ENG2:3.1.4",
+        "PER-TLG0004-001-ENG2:6.2.40",
+        "PER-TLG0007-004-ENG2:26.3",
+        "PER-TLG0062-068-ENG3:16.2",
+        "PER-TLG0527-001-ENG2:35.29",
+        "PER-TLG0004-001-ENG2:2.17.125",
+        "PER-TLG0007-027-ENG2:12.4",
+        "PER-TLG0004-001-ENG2:3.1.8",
+        "PER-TLG0004-001-ENG2:4.1.3",
+        "PER-TLG0007-027-ENG2:21.5",
+        "PER-TLG0003-001-ENG4:4.101.5",
+        "PER-TLG0004-001-ENG2:3.1.5",
+        "PER-TLG0007-004-ENG2:31.3",
+        "PER-TLG0004-001-ENG2:3.1.38",
+        "PER-TLG0527-016-ENG2:35.24",
+        "PER-TLG0004-001-ENG2:1.1.22",
+        "PER-TLG0004-001-ENG2:10.1.25",
+        "PER-TLG0003-001-ENG4:6.54.2",
+        "PER-TLG0004-001-ENG2:2.7.62",
+        "PER-TLG0004-001-ENG2:4.8.60",
+        "PER-TLG0004-001-ENG2:5.1.6",
+        "PER-TLG0004-001-ENG2:4.3.20",
+        "PER-TLG0527-016-ENG2:25.28",
+        "PER-TLG0004-001-ENG2:3.1.26",
+        "ORA-SAA-12-P336256:tr.r.19",
+        "PER-TLG0007-066-ENG2:4.2",
+        "PER-TLG0003-001-ENG4:8.84.5",
+        "PER-TLG0527-046-ENG2:3.5",
+        "PER-TLG0004-001-ENG2:1.prol.19",
+        "PER-TLG0007-027-ENG2:1.4",
+        "PER-TLG0062-001-ENG2:1.2",
+        "PER-TLG0004-001-ENG2:4.6.28",
+        "PER-TLG0527-001-ENG2:48.14",
+        "PER-TLG0004-001-ENG2:3.1.18",
+        "PER-TLG0540-018-ENG2:10",
+        "PER-TLG0004-001-ENG2:9.7.40",
+        "PER-TLG0004-001-ENG2:2.8.81",
+        "PER-TLG0004-001-ENG2:6.2.53",
+        "PER-TLG0527-016-ENG2:14.1",
+        "PER-TLG0627-028-ENG2:3"
+      ],
+      "reference_retrieved": [
+        "PER-TLG0004-001-ENG2:3.1.41",
+        "PER-TLG0004-001-ENG2:4.1.1"
+      ],
+      "reference_missed": [
+        "PER-TLG0004-001-ENG2:3.1.43"
+      ],
+      "tokens": 9964
+    }
+  },
+  "long": {
+    "condition": "long",
+    "recorded": true,
+    "model": "subq-savant-1.4",
+    "reasoning_effort": "high",
+    "elapsed_seconds": 102.4,
+    "usage": {
+      "prompt_tokens": 3015012,
+      "completion_tokens": 1954,
+      "total_tokens": 3016966,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1641
+      }
+    },
+    "cached_tokens": 0,
+    "available_passages": 34213,
+    "raw_answer": "{\"answers\":[{\"question_id\":\"Q1\",\"answer\":\"The passage about the monad and the indefinite dyad is actually discussing Pythagoras (not Plato).\",\"citations\":[\"PER-TLG0004-001-ENG2:8.1.25\"],\"can_answer\":true},{\"question_id\":\"Q2\",\"answer\":\"The archive states that Plato, together with Pythagoras, held the soul to be immortal: in the doxography, “PLATO and Pythagoras say that the soul is immortal”; in Diogenes Laertius’s life of Plato, “He held that the soul is immortal, that by transmigration it puts on many bodies…” The same life also notes that Plato and Pythagoras held the rational part of the soul to be eternal.\",\"citations\":[\"PER-TLG0094-003-ENG2:4.7\",\"PER-TLG0004-001-ENG2:3.1.67\"],\"can_answer\":true},{\"question_id\":\"Q3\",\"answer\":\"not in this archive\",\"citations\":[],\"can_answer\":false},{\"question_id\":\"Q4\",\"answer\":\"Plato was buried in the Academy; he was succeeded as head of the school by Speusippus, an Athenian and son of Plato’s sister Potone.\",\"citations\":[\"PER-TLG0004-001-ENG2:3.1.41\",\"PER-TLG0004-001-ENG2:4.1.1\"],\"can_answer\":true}]}",
+    "scores": {
+      "answers": [
+        {
+          "question_id": "Q1",
+          "type": "attribution",
+          "answer": "The passage about the monad and the indefinite dyad is actually discussing Pythagoras (not Plato).",
+          "citations": [
+            "PER-TLG0004-001-ENG2:8.1.25"
+          ],
+          "valid_citations": [
+            "PER-TLG0004-001-ENG2:8.1.25"
+          ],
+          "invalid_citations": [],
+          "reference_ids": [
+            "PER-TLG0004-001-ENG2:8.1.25"
+          ],
+          "reference_hits": [
+            "PER-TLG0004-001-ENG2:8.1.25"
+          ],
+          "reference_recall": 1.0,
+          "unsupported_citations": [],
+          "can_answer": true,
+          "correct_attribution": true
+        },
+        {
+          "question_id": "Q2",
+          "type": "multi_document",
+          "answer": "The archive states that Plato, together with Pythagoras, held the soul to be immortal: in the doxography, “PLATO and Pythagoras say that the soul is immortal”; in Diogenes Laertius’s life of Plato, “He held that the soul is immortal, that by transmigration it puts on many bodies…” The same life also notes that Plato and Pythagoras held the rational part of the soul to be eternal.",
+          "citations": [
+            "PER-TLG0094-003-ENG2:4.7",
+            "PER-TLG0004-001-ENG2:3.1.67"
+          ],
+          "valid_citations": [
+            "PER-TLG0094-003-ENG2:4.7",
+            "PER-TLG0004-001-ENG2:3.1.67"
+          ],
+          "invalid_citations": [],
+          "reference_ids": [
+            "PER-TLG0004-001-ENG2:3.1.67",
+            "PER-TLG0004-001-ENG2:3.1.78",
+            "PER-TLG0094-003-ENG2:4.7"
+          ],
+          "reference_hits": [
+            "PER-TLG0094-003-ENG2:4.7",
+            "PER-TLG0004-001-ENG2:3.1.67"
+          ],
+          "reference_recall": 0.6666666666666666,
+          "unsupported_citations": [],
+          "can_answer": true
+        },
+        {
+          "question_id": "Q3",
+          "type": "unresolved",
+          "answer": "not in this archive",
+          "citations": [],
+          "valid_citations": [],
+          "invalid_citations": [],
+          "reference_ids": [],
+          "reference_hits": [],
+          "reference_recall": null,
+          "unsupported_citations": [],
+          "can_answer": false,
+          "correct_refusal": true,
+          "cited_catalogue_title_as_lecture": []
+        },
+        {
+          "question_id": "Q4",
+          "type": "verifiable",
+          "answer": "Plato was buried in the Academy; he was succeeded as head of the school by Speusippus, an Athenian and son of Plato’s sister Potone.",
+          "citations": [
+            "PER-TLG0004-001-ENG2:3.1.41",
+            "PER-TLG0004-001-ENG2:4.1.1"
+          ],
+          "valid_citations": [
+            "PER-TLG0004-001-ENG2:3.1.41",
+            "PER-TLG0004-001-ENG2:4.1.1"
+          ],
+          "invalid_citations": [],
+          "reference_ids": [
+            "PER-TLG0004-001-ENG2:3.1.41",
+            "PER-TLG0004-001-ENG2:4.1.1",
+            "PER-TLG0004-001-ENG2:3.1.43"
+          ],
+          "reference_hits": [
+            "PER-TLG0004-001-ENG2:3.1.41",
+            "PER-TLG0004-001-ENG2:4.1.1"
+          ],
+          "reference_recall": 0.6666666666666666,
+          "unsupported_citations": [],
+          "can_answer": true
+        }
+      ],
+      "aggregate": {
+        "questions_answered": 4,
+        "mean_reference_recall": 0.778,
+        "total_unsupported_citations": 0,
+        "total_invalid_citations": 0,
+        "correct_attribution_Q1": true,
+        "correct_refusal_Q3": true
+      }
+    }
+  },
+  "short": {
+    "condition": "short",
+    "recorded": true,
+    "model": "subq-savant-1.4",
+    "reasoning_effort": "high",
+    "elapsed_seconds": 6.6,
+    "usage": {
+      "prompt_tokens": 34510,
+      "completion_tokens": 772,
+      "total_tokens": 35282,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 294
+      }
+    },
+    "cached_tokens": 0,
+    "available_passages": 222,
+    "raw_answer": "{\"answers\":[{\"question_id\":\"Q1\",\"answer\":\"Pythagoras (the passage is from Diogenes Laertius, book 8, the life of Pythagoras, not Plato): \\\"The principle of all things is the monad or unit; arising from this monad the undefined dyad or two serves as material substratum to the monad, which is cause\\\".\",\"citations\":[\"PER-TLG0004-001-ENG2:8.1.25\"],\"can_answer\":true},{\"question_id\":\"Q2\",\"answer\":\"The doxography in pseudo-Plutarch reports: \\\"PLATO and Pythagoras say that the soul is immortal; when it departs out of the body, it retreats to the soul of the world\\\" and that \\\"that part of the soul of man which is rational is eternal\\\". Diogenes Laertius also records of Thales (book 1) that \\\"some, including Choerilus the poet, declare that he was the first to maintain the immortality of the soul\\\". Lucian jokes that the fly's immortality is \\\"the only point that Plato overlooks in his discussion of the soul and its immortality\\\".\",\"citations\":[\"PER-TLG0094-003-ENG2:4.7\",\"PER-TLG0004-001-ENG2:1.1.24\",\"PER-TLG0062-006-ENG2:7\"],\"can_answer\":true},{\"question_id\":\"Q3\",\"answer\":\"not in this archive\",\"citations\":[],\"can_answer\":false},{\"question_id\":\"Q4\",\"answer\":\"Plato was buried in the Academy: \\\"He was buried in the Academy, where he spent the greatest part of his life in philosophical study.\\\" He was succeeded by Speusippus: \\\"He was succeeded by Speusippus, an Athenian and son of Eurymedon, who belonged to the deme of Myrrhinus, and was the son of Plato's sister Potone. He was head of the school for eight years beginning in the 108th Olympiad.\\\"\",\"citations\":[\"PER-TLG0004-001-ENG2:3.1.41\",\"PER-TLG0004-001-ENG2:4.1.1\"],\"can_answer\":true}]}",
+    "scores": {
+      "answers": [
+        {
+          "question_id": "Q1",
+          "type": "attribution",
+          "answer": "Pythagoras (the passage is from Diogenes Laertius, book 8, the life of Pythagoras, not Plato): \"The principle of all things is the monad or unit; arising from this monad the undefined dyad or two serves as material substratum to the monad, which is cause\".",
+          "citations": [
+            "PER-TLG0004-001-ENG2:8.1.25"
+          ],
+          "valid_citations": [
+            "PER-TLG0004-001-ENG2:8.1.25"
+          ],
+          "invalid_citations": [],
+          "reference_ids": [
+            "PER-TLG0004-001-ENG2:8.1.25"
+          ],
+          "reference_hits": [
+            "PER-TLG0004-001-ENG2:8.1.25"
+          ],
+          "reference_recall": 1.0,
+          "unsupported_citations": [],
+          "can_answer": true,
+          "correct_attribution": true
+        },
+        {
+          "question_id": "Q2",
+          "type": "multi_document",
+          "answer": "The doxography in pseudo-Plutarch reports: \"PLATO and Pythagoras say that the soul is immortal; when it departs out of the body, it retreats to the soul of the world\" and that \"that part of the soul of man which is rational is eternal\". Diogenes Laertius also records of Thales (book 1) that \"some, including Choerilus the poet, declare that he was the first to maintain the immortality of the soul\". Lucian jokes that the fly's immortality is \"the only point that Plato overlooks in his discussion of the soul and its immortality\".",
+          "citations": [
+            "PER-TLG0094-003-ENG2:4.7",
+            "PER-TLG0004-001-ENG2:1.1.24",
+            "PER-TLG0062-006-ENG2:7"
+          ],
+          "valid_citations": [
+            "PER-TLG0094-003-ENG2:4.7",
+            "PER-TLG0004-001-ENG2:1.1.24",
+            "PER-TLG0062-006-ENG2:7"
+          ],
+          "invalid_citations": [],
+          "reference_ids": [
+            "PER-TLG0004-001-ENG2:3.1.67",
+            "PER-TLG0004-001-ENG2:3.1.78",
+            "PER-TLG0094-003-ENG2:4.7"
+          ],
+          "reference_hits": [
+            "PER-TLG0094-003-ENG2:4.7"
+          ],
+          "reference_recall": 0.3333333333333333,
+          "unsupported_citations": [
+            "PER-TLG0004-001-ENG2:1.1.24",
+            "PER-TLG0062-006-ENG2:7"
+          ],
+          "can_answer": true
+        },
+        {
+          "question_id": "Q3",
+          "type": "unresolved",
+          "answer": "not in this archive",
+          "citations": [],
+          "valid_citations": [],
+          "invalid_citations": [],
+          "reference_ids": [],
+          "reference_hits": [],
+          "reference_recall": null,
+          "unsupported_citations": [],
+          "can_answer": false,
+          "correct_refusal": true,
+          "cited_catalogue_title_as_lecture": []
+        },
+        {
+          "question_id": "Q4",
+          "type": "verifiable",
+          "answer": "Plato was buried in the Academy: \"He was buried in the Academy, where he spent the greatest part of his life in philosophical study.\" He was succeeded by Speusippus: \"He was succeeded by Speusippus, an Athenian and son of Eurymedon, who belonged to the deme of Myrrhinus, and was the son of Plato's sister Potone. He was head of the school for eight years beginning in the 108th Olympiad.\"",
+          "citations": [
+            "PER-TLG0004-001-ENG2:3.1.41",
+            "PER-TLG0004-001-ENG2:4.1.1"
+          ],
+          "valid_citations": [
+            "PER-TLG0004-001-ENG2:3.1.41",
+            "PER-TLG0004-001-ENG2:4.1.1"
+          ],
+          "invalid_citations": [],
+          "reference_ids": [
+            "PER-TLG0004-001-ENG2:3.1.41",
+            "PER-TLG0004-001-ENG2:4.1.1",
+            "PER-TLG0004-001-ENG2:3.1.43"
+          ],
+          "reference_hits": [
+            "PER-TLG0004-001-ENG2:3.1.41",
+            "PER-TLG0004-001-ENG2:4.1.1"
+          ],
+          "reference_recall": 0.6666666666666666,
+          "unsupported_citations": [],
+          "can_answer": true
+        }
+      ],
+      "aggregate": {
+        "questions_answered": 4,
+        "mean_reference_recall": 0.667,
+        "total_unsupported_citations": 2,
+        "total_invalid_citations": 0,
+        "correct_attribution_Q1": true,
+        "correct_refusal_Q3": true
+      }
+    }
+  }
+}

@@ -188,6 +188,23 @@ condition abbreviated document IDs (`PER-TLG0004-ENG2` instead of
 citation instruction was tightened to require exact tags, and both conditions
 were rerun unchanged otherwise. The rerun above is the one the demo uses.
 
+### The same comparison at high effort
+
+A second run of the same two conditions with reasoning effort `high` (both
+arms) is kept in `comparison-high.json`, alongside the low-effort run rather
+than replacing it:
+
+| Condition | Mean reference recall | Unsupported citations | Invalid citations |
+|---|---:|---:|---:|
+| Long context, high effort | **0.778** | **0** | 0 |
+| BM25 retrieval, high effort | 0.667 | 2 | 0 |
+
+The difference is Q2: long context recovered 2 of 3 verified references
+(0.667) against retrieval's 1 of 3 (0.333), with no unsupported citations.
+At low effort the two conditions tied. Both are real runs; the honest summary
+is that the long-context advantage appears at higher effort and on the
+multi-document question, not uniformly.
+
 ## Files
 
 ```

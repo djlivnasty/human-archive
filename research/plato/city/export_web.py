@@ -123,6 +123,9 @@ def classify(before: dict | None, after: dict | None) -> str:
 
 OUTCOME_ORDER = ["survived", "later_testimony", "disputed", "lost", "changed", "new", "unresolved"]
 
+# The plaque leads with what changed; the summary strip keeps OUTCOME_ORDER.
+DISPLAY_ORDER = ["later_testimony", "disputed", "lost", "changed", "survived", "new", "unresolved"]
+
 
 def main() -> int:
     before = load("before.json")
@@ -215,7 +218,7 @@ def main() -> int:
             change["evidence_shift"] = "same"
         if change["outcome"] == "survived" and change["evidence_shift"] == "lost":
             change["outcome"] = "lost"
-    changes.sort(key=lambda c: OUTCOME_ORDER.index(c["outcome"]))
+    changes.sort(key=lambda c: DISPLAY_ORDER.index(c["outcome"]))
     summary = {outcome: sum(1 for c in changes if c["outcome"] == outcome) for outcome in OUTCOME_ORDER}
 
     excluded = [r for r in records if "TLG0059" in r["doc_id"]]
@@ -234,6 +237,7 @@ def main() -> int:
         entry["tokens"] += int(record.get("tokens", 0))
 
     comparison_out = None
+    comparison_high_out = None
     if comparison:
         questions = [
             json.loads(line)
@@ -278,12 +282,38 @@ def main() -> int:
             "short_aggregate": short_scores.get("aggregate"),
             "highlight_question": highlight["id"] if highlight else None,
             "observed_difference": (
-                f"{highlight['id']}: reference recall {highlight['long'].get('reference_recall')} long-context "
-                f"vs {highlight['short'].get('reference_recall')} retrieval"
+                f"{highlight['id']}: reference recall {highlight['long'].get('reference_recall'):.2f} long-context "
+                f"vs {highlight['short'].get('reference_recall'):.2f} retrieval"
                 if highlight
                 else "No positive recall difference was observed; the demo reports the tie or failure as it is."
             ),
         }
+
+        # A second, high-effort run of the same two conditions is kept alongside
+        # the pre-registered low-effort one; neither replaces the other.
+        high_path = DATA / "comparison-high.json"
+        if high_path.exists():
+            high = json.loads(high_path.read_text(encoding="utf-8"))
+            high_long = high["long"]["scores"]
+            high_short = high["short"]["scores"]
+            high_diffs = []
+            for question in questions:
+                qid = question["id"]
+                long_recall = row(high_long, qid).get("reference_recall")
+                short_recall = row(high_short, qid).get("reference_recall")
+                if long_recall is not None and short_recall is not None:
+                    high_diffs.append((qid, long_recall, short_recall))
+            best = max(high_diffs, key=lambda item: item[1] - item[2]) if high_diffs else None
+            comparison_high_out = {
+                "effort": high["settings"]["effort"],
+                "long_aggregate": high_long.get("aggregate"),
+                "short_aggregate": high_short.get("aggregate"),
+                "observed_difference": (
+                    f"{best[0]}: reference recall {best[1]:.2f} long-context vs {best[2]:.2f} retrieval"
+                    if best and best[1] > best[2]
+                    else "No positive recall difference was observed."
+                ),
+            }
 
     corpus = {
         "before": {
@@ -337,6 +367,7 @@ def main() -> int:
         "lead": LEAD,
         "review": review,
         "comparison": comparison_out,
+        "comparison_high": comparison_high_out,
         "rejected_evidence": (before.get("rejected_evidence") or []) + (after.get("rejected_evidence") or []),
     }
     WEB_DATA.parent.mkdir(parents=True, exist_ok=True)
