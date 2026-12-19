@@ -157,20 +157,12 @@ export default function WorkbenchPage() {
 
       <section className="rounded-2xl border border-zinc-800 bg-zinc-900/30 p-6">
         <h2 className="text-xl font-semibold">Live query</h2>
-        {process.env.ALLOW_PUBLIC_API === "1" ? (
-          <>
-            <p className="mt-2 text-sm text-zinc-400">
-              Runs against a server-side topic slice. Long-context answers can
-              take a few minutes; the request is not streamed in V1.
-            </p>
-            <QueryForm packs={["herculaneum", "100k", "500k", "1500k"]} />
-          </>
-        ) : (
-          <p className="mt-2 text-sm text-zinc-400">
-            Live model calls are disabled in this public demo to protect API
-            credits. The precomputed investigations above are fully available.
-          </p>
-        )}
+        <p className="mt-2 text-sm text-zinc-400">
+          Runs against a server-side topic slice. Live queries use the SubQ API
+          key you provide below; this demo never uses the owner&apos;s key. Long
+          answers can take a few minutes and are streamed.
+        </p>
+        <QueryForm packs={["herculaneum", "100k", "500k", "1500k"]} />
       </section>
     </div>
   );
