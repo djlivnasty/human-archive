@@ -9,9 +9,9 @@ npm install
 npm run dev
 ```
 
-`next.config.ts` loads the repo-root `.env` in development, so
-`SUBQ_API_KEY` does not need to be duplicated. In production, set it in the
-Vercel dashboard.
+The web app never uses a server-side SubQ key. Live queries require the
+visitor's own key, sent per request as the `x-subq-api-key` header and never
+stored. The CLI research scripts read `SUBQ_API_KEY` from the repo-root `.env`.
 
 ## Data (server-side only)
 

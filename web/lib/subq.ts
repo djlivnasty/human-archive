@@ -17,14 +17,9 @@ export class SubqError extends Error {
   }
 }
 
-/** Visitor keys always win; the deployment key only if explicitly enabled. */
+/** Only a visitor-supplied key is ever used by the web app. */
 export function resolveApiKey(request: Request): string {
-  const visitor = (request.headers.get("x-subq-api-key") ?? "").trim();
-  if (visitor) return visitor;
-  if (process.env.ALLOW_PUBLIC_API === "1") {
-    return (process.env.SUBQ_API_KEY ?? "").trim();
-  }
-  return "";
+  return (request.headers.get("x-subq-api-key") ?? "").trim();
 }
 
 async function post(
