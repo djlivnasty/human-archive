@@ -433,6 +433,7 @@ export function CityExperience({ data }: { data: CaseData }) {
   const [liveLoading, setLiveLoading] = useState(false);
   const [liveReply, setLiveReply] = useState<LiveReply | null>(null);
   const [liveError, setLiveError] = useState<string | null>(null);
+  const [cityApiKey, setCityApiKey] = useState("");
 
   const beforeBySlot = useMemo(() => {
     const map: Record<string, Finding> = {};
@@ -651,7 +652,10 @@ export function CityExperience({ data }: { data: CaseData }) {
     try {
       const response = await fetch("/api/city/ask", {
         method: "POST",
-        headers: { "Content-Type": "application/json" },
+        headers: {
+          "Content-Type": "application/json",
+          ...(cityApiKey.trim() ? { "x-subq-api-key": cityApiKey.trim() } : {}),
+        },
         body: JSON.stringify({ question }),
       });
       const payload = await response.json();
@@ -1188,6 +1192,14 @@ export function CityExperience({ data }: { data: CaseData }) {
             </p>
           </div>
           <form className={styles.liveForm} onSubmit={askLive}>
+            <input
+              type="password"
+              value={cityApiKey}
+              onChange={(event) => setCityApiKey(event.target.value)}
+              placeholder="Your SubQ API key (live questions only; not stored)"
+              autoComplete="off"
+              aria-label="SubQ API key"
+            />
             <input
               value={liveQuestion}
               onChange={(event) => setLiveQuestion(event.target.value)}
