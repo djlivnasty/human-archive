@@ -51,6 +51,12 @@ function aggregateBadge(results: GateResult[]): string {
 }
 
 export async function POST(request: Request) {
+  if (process.env.ALLOW_PUBLIC_API !== "1") {
+    return NextResponse.json(
+      { error: "live model calls are disabled in this public demo" },
+      { status: 503 },
+    );
+  }
   const limit = rateLimit(
     `gate:${clientKey(request)}`,
     limitFromEnv("SUBQ_GATE_LIMIT", 30),

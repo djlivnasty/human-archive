@@ -30,6 +30,12 @@ function parseObject(text: string): Record<string, unknown> | null {
 }
 
 export async function POST(request: Request) {
+  if (process.env.ALLOW_PUBLIC_API !== "1") {
+    return NextResponse.json(
+      { error: "live model calls are disabled in this public demo" },
+      { status: 503 },
+    );
+  }
   let body: { question?: unknown };
   try {
     body = (await request.json()) as { question?: unknown };
