@@ -10,10 +10,10 @@ entry form.
 | Requirement | Status |
 |---|---|
 | Uses SubQ Savant for core long-context work | done (`subq-savant-1.4` over 3.5M-token packs) |
-| Public code repository | **needs your GitHub account** |
+| Public code repository | done: https://github.com/djlivnasty/human-archive |
 | README explains how Savant is used | `README.md` + `SUBMISSION.md` |
-| X post: repo link, demo, `@subquadratic`, `#BuiltWithSavant #contest` | **needs your X account** |
-| Entry form (name, email, X handle, country, post, repo) | **needs you** |
+| X post: repo link, demo, `@subquadratic`, `#BuiltWithSavant #contest` | posted: https://x.com/OliviaJust45659/status/2134083073121615967 |
+| Entry form (name, email, X handle, country, post, repo) | **pending** |
 | 18+ and eligible (not Quebec / Italy / Brazil / sanctioned regions) | **confirm** |
 
 Entries: up to 3 projects. This is one entry.
@@ -28,7 +28,7 @@ Entries: up to 3 projects. This is one entry.
 > - counterfactual control: answers survive renaming every entity
 > - RAG baseline roughly halves citation recall
 >
-> Built with @subquadratic Savant. Repo: <REPO_URL>
+> Built with @subquadratic Savant. Repo: github.com/djlivnasty/human-archive
 > Demo: <https://turbo-plateau-0yfetol-liv-929e.vercel.app?_vercel_share=YMFnwcbAFTyO6TCyDLIpJ1FRvwCtIilZ>
 >
 > #BuiltWithSavant #contest
@@ -43,14 +43,14 @@ Attach 2–3 screenshots from `docs/screenshots/`.
   antiquity is held in one Savant request for keyword-free inference, with a
   four-control benchmark (zero-context, counterfactual entity swap, RAG
   baseline, 100K→3.5M ladder) and a Snap citation gate that badges every
-  hypothesis. Repo: <REPO_URL>
-- **Public repo link:** <REPO_URL>
-- **X post link:** <POST_URL>
+  hypothesis.
+- **Public repo link:** https://github.com/djlivnasty/human-archive
+- **X post link:** https://x.com/OliviaJust45659/status/2134083073121615967
 - **Country of residence:** you
 
 ## What still needs a human
 
-1. Create a public GitHub repo and push (`git remote add origin …`).
-2. Post on X with the screenshots.
-3. Fill the form at subq.ai/contextmax.
+1. ~~Create a public GitHub repo and push~~ - done.
+2. ~~Post on X with the screenshots~~ - done.
+3. Fill the form at subq.ai/contextmax (the only remaining contest step).
 4. Confirm eligibility in your country.
