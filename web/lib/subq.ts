@@ -17,9 +17,23 @@ export class SubqError extends Error {
   }
 }
 
-async function post(path: string, payload: unknown): Promise<Record<string, unknown>> {
-  const key = process.env.SUBQ_API_KEY;
-  if (!key) throw new SubqError(401, "SUBQ_API_KEY is not set");
+/** Visitor keys always win; the deployment key only if explicitly enabled. */
+export function resolveApiKey(request: Request): string {
+  const visitor = (request.headers.get("x-subq-api-key") ?? "").trim();
+  if (visitor) return visitor;
+  if (process.env.ALLOW_PUBLIC_API === "1") {
+    return (process.env.SUBQ_API_KEY ?? "").trim();
+  }
+  return "";
+}
+
+async function post(
+  path: string,
+  payload: unknown,
+  apiKey: string,
+): Promise<Record<string, unknown>> {
+  const key = apiKey.trim();
+  if (!key) throw new SubqError(401, "an API key is required for live calls");
 
   for (let attempt = 0; attempt <= 4; attempt += 1) {
     const response = await fetch(`${BASE_URL}${path}`, {
@@ -53,9 +67,10 @@ export type ChatOptions = {
 export async function chat(
   messages: Message[],
   options: ChatOptions = {},
+  apiKey: string,
 ): Promise<Record<string, any>> {
   const payload = chatPayload(messages, options);
-  return post("/chat/completions", payload);
+  return post("/chat/completions", payload, apiKey);
 }
 
 function chatPayload(messages: Message[], options: ChatOptions): Record<string, unknown> {
@@ -83,9 +98,10 @@ function chatPayload(messages: Message[], options: ChatOptions): Record<string, 
 export async function* streamChat(
   messages: Message[],
   options: ChatOptions = {},
+  apiKey: string,
 ): AsyncGenerator<string> {
-  const key = process.env.SUBQ_API_KEY;
-  if (!key) throw new SubqError(401, "SUBQ_API_KEY is not set");
+  const key = apiKey.trim();
+  if (!key) throw new SubqError(401, "an API key is required for live calls");
   const payload = { ...chatPayload(messages, options), stream: true };
   const response = await fetch(`${BASE_URL}/chat/completions`, {
     method: "POST",
@@ -136,12 +152,17 @@ export type Question =
 export async function systemone(
   state: Record<string, unknown>,
   questions: Record<string, Question>,
+  apiKey: string,
 ): Promise<Record<string, any>> {
   // Snap 1.3 ignores `input`; context must live in `state`.
-  return post("/systemone", {
-    model: SNAP_MODEL,
-    input: "",
-    state,
-    questions,
-  });
+  return post(
+    "/systemone",
+    {
+      model: SNAP_MODEL,
+      input: "",
+      state,
+      questions,
+    },
+    apiKey,
+  );
 }

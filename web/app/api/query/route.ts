@@ -3,7 +3,7 @@ import { loadSlice, renderArchive } from "@/lib/archive";
 import { extractCitations } from "@/lib/citations";
 import { buildMessages } from "@/lib/prompt";
 import { clientKey, limitFromEnv, rateLimit } from "@/lib/rateLimit";
-import { streamChat } from "@/lib/subq";
+import { resolveApiKey, streamChat } from "@/lib/subq";
 
 export const runtime = "nodejs"; // never Edge: 25s TTFT limit breaks at 4M tokens
 // Hobby plan caps functions at 300s; raise to 800 on Pro for 3.5M live queries.
@@ -12,10 +12,11 @@ export const maxDuration = 300;
 const EFFORTS = new Set(["low", "high", "max"]);
 
 export async function POST(request: Request) {
-  if (process.env.ALLOW_PUBLIC_API !== "1") {
+  const apiKey = resolveApiKey(request);
+  if (!apiKey) {
     return NextResponse.json(
-      { error: "live model calls are disabled in this public demo" },
-      { status: 503 },
+      { error: "Add your own SubQ API key to run live queries." },
+      { status: 401 },
     );
   }
   const limit = rateLimit(
@@ -62,6 +63,7 @@ export async function POST(request: Request) {
         for await (const delta of streamChat(
           buildMessages(renderArchive(sections), query),
           { reasoningEffort: effort, maxTokens: 16_000, promptCacheKey: `slice:${pack}` },
+          apiKey,
         )) {
           answer += delta;
           send({ type: "delta", text: delta });

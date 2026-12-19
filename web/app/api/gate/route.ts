@@ -1,7 +1,7 @@
 import { NextResponse } from "next/server";
 import { loadPassages } from "@/lib/archive";
 import { clientKey, limitFromEnv, rateLimit } from "@/lib/rateLimit";
-import { systemone, type Question } from "@/lib/subq";
+import { resolveApiKey, systemone, type Question } from "@/lib/subq";
 
 export const runtime = "nodejs";
 export const maxDuration = 300;
@@ -51,10 +51,11 @@ function aggregateBadge(results: GateResult[]): string {
 }
 
 export async function POST(request: Request) {
-  if (process.env.ALLOW_PUBLIC_API !== "1") {
+  const apiKey = resolveApiKey(request);
+  if (!apiKey) {
     return NextResponse.json(
-      { error: "live model calls are disabled in this public demo" },
-      { status: 503 },
+      { error: "Add your own SubQ API key to run the citation audit." },
+      { status: 401 },
     );
   }
   const limit = rateLimit(
@@ -97,6 +98,7 @@ export async function POST(request: Request) {
       const response = await systemone(
         { claim, citation: `[${citation}] ${passage}` },
         QUESTIONS,
+        apiKey,
       );
       const answers = response.answers as Record<string, any>;
       const support = Number(answers.supported.noul);

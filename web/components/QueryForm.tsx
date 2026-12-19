@@ -19,6 +19,7 @@ type DoneEvent = {
 
 export function QueryForm({ packs }: { packs: string[] }) {
   const [query, setQuery] = useState("");
+  const [apiKey, setApiKey] = useState("");
   const [pack, setPack] = useState(packs[0] ?? "100k");
   const [effort, setEffort] = useState("low");
   const [loading, setLoading] = useState(false);
@@ -60,7 +61,10 @@ export function QueryForm({ packs }: { packs: string[] }) {
     try {
       const response = await fetch("/api/query", {
         method: "POST",
-        headers: { "Content-Type": "application/json" },
+        headers: {
+          "Content-Type": "application/json",
+          ...(apiKey.trim() ? { "x-subq-api-key": apiKey.trim() } : {}),
+        },
         body: JSON.stringify({ query, pack, effort }),
       });
       if (!response.ok) {
@@ -110,7 +114,10 @@ export function QueryForm({ packs }: { packs: string[] }) {
         setStage("Auditing citations with Snap 1.3…");
         const gateResponse = await fetch("/api/gate", {
           method: "POST",
-          headers: { "Content-Type": "application/json" },
+          headers: {
+            "Content-Type": "application/json",
+            ...(apiKey.trim() ? { "x-subq-api-key": apiKey.trim() } : {}),
+          },
           body: JSON.stringify({
             claim: doneEvent.answer ?? accumulated,
             citations: doneEvent.citations,
@@ -151,6 +158,14 @@ export function QueryForm({ packs }: { packs: string[] }) {
           </button>
         ))}
       </div>
+      <input
+        type="password"
+        value={apiKey}
+        onChange={(event) => setApiKey(event.target.value)}
+        placeholder="Your SubQ API key - required for live queries, sent per request and never stored"
+        autoComplete="off"
+        className="w-full rounded-xl border border-zinc-800 bg-zinc-950/70 px-4 py-2.5 text-sm text-zinc-200 outline-none placeholder:text-zinc-600 focus:border-emerald-500/60"
+      />
       <div className="flex flex-wrap items-center gap-3 text-sm">
         <label className="flex items-center gap-2 text-zinc-400">
           Slice

@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
 import { loadCatalog, loadPack, renderArchive } from "@/lib/archive";
-import { chat } from "@/lib/subq";
+import { chat, resolveApiKey } from "@/lib/subq";
 
 export const runtime = "nodejs";
 export const maxDuration = 300; // Hobby plan cap; 800 needs Pro
@@ -30,10 +30,11 @@ function parseObject(text: string): Record<string, unknown> | null {
 }
 
 export async function POST(request: Request) {
-  if (process.env.ALLOW_PUBLIC_API !== "1") {
+  const apiKey = resolveApiKey(request);
+  if (!apiKey) {
     return NextResponse.json(
-      { error: "live model calls are disabled in this public demo" },
-      { status: 503 },
+      { error: "Add your own SubQ API key to ask the city archivist." },
+      { status: 401 },
     );
   }
   let body: { question?: unknown };
@@ -67,12 +68,16 @@ export async function POST(request: Request) {
   ];
 
   try {
-    const response = await chat(messages, {
-      reasoningEffort: "low",
-      maxTokens: 16_000,
-      promptCacheKey: "city:surviving-live",
-      metadata: { case: "city-that-forgot-plato", run: "live-followup" },
-    });
+    const response = await chat(
+      messages,
+      {
+        reasoningEffort: "low",
+        maxTokens: 16_000,
+        promptCacheKey: "city:surviving-live",
+        metadata: { case: "city-that-forgot-plato", run: "live-followup" },
+      },
+      apiKey,
+    );
     const text = response.choices?.[0]?.message?.content ?? "";
     const parsed = parseObject(text) ?? {};
     const rawCitations = Array.isArray(parsed.citations) ? parsed.citations : [];
