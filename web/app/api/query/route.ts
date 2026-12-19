@@ -12,6 +12,12 @@ export const maxDuration = 300;
 const EFFORTS = new Set(["low", "high", "max"]);
 
 export async function POST(request: Request) {
+  if (process.env.ALLOW_PUBLIC_API !== "1") {
+    return NextResponse.json(
+      { error: "live model calls are disabled in this public demo" },
+      { status: 503 },
+    );
+  }
   const limit = rateLimit(
     `query:${clientKey(request)}`,
     limitFromEnv("SUBQ_QUERY_LIMIT", 6),
